@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <controls>
+    <!-- MULTI-IMAGE BACKGROUNDS -->
+    <control>
+      <description>Item1 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>weatherbg</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.BackgroundFolder, )+[control.isvisible(1000)|control.isvisible(10000)|control.isvisible(110100)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item2 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>TV</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.BackgroundFolder, )+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item3 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>TVSeries</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.BackgroundFolder, )+[control.isvisible(1002)|control.isvisible(30000)|control.isvisible(110300)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item4 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>Videos</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.BackgroundFolder, )+[control.isvisible(1003)|control.isvisible(40000)|control.isvisible(110400)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item5 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>plugins</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.BackgroundFolder, )+[control.isvisible(1004)|control.isvisible(50000)|control.isvisible(110500)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item6 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>settings</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.BackgroundFolder, )+[control.isvisible(1005)|control.isvisible(60000)|control.isvisible(110600)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item7 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>pictures</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.BackgroundFolder, )+[control.isvisible(1006)|control.isvisible(70000)|control.isvisible(110700)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item8 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>music</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.BackgroundFolder, )+[control.isvisible(1007)|control.isvisible(80000)|control.isvisible(110800)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item9 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>Movies</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.BackgroundFolder, )+[control.isvisible(1008)|control.isvisible(90000)|control.isvisible(110900)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item10 MultiImage Background</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <imagepath>
+      </imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>250</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.BackgroundFolder, )+[control.isvisible(1009)|control.isvisible(100000)|control.isvisible(111000)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Weather Backgrounds</description>
+      <id>12030</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>weather/backgrounds/#WorldWeather.TodayIconNumber.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>control.isvisible(110000)+skin.hassetting(#skin.weatherbg.inbasichome)</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+    </control>
+  </controls>
+</window>

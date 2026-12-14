@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Time Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1725</posX>
+      <posY>3</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>migenie.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour (24-hour format)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1732</posX>
+      <posY>19</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#SkinInfo.Hour</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,24-hour)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour (12-hour format)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1732</posX>
+      <posY>16</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#(switch(eq(cint(#SkinInfo.Hour),0),12,and(gte(cint(#SkinInfo.Hour),1),lte(cint(#SkinInfo.Hour),12)),cint(#SkinInfo.Hour),and(gte(cint(#SkinInfo.Hour),13),lte(cint(#SkinInfo.Hour),23)),sub(cint(#SkinInfo.Hour),12)))</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,12-hour)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute (24-hour format)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1807</posX>
+      <posY>19</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,24-hour)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute (12-hour format)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1807</posX>
+      <posY>16</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,12-hour)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>AM/PM Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1888</posX>
+      <posY>71</posY>
+      <label>#(iif(and(eq(#skin.clock.timeformat,'12-hour'),gte(cint(#SkinInfo.Hour),12),lt(cint(#SkinInfo.Hour),24)),'PM','AM'))</label>
+      <font>font8</font>
+      <align>right</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,12-hour)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1725</posX>
+      <posY>13</posY>
+      <width>180</width>
+      <label>#date</label>
+      <font>font8</font>
+      <align>center</align>
+      <textcolor>eeb0b0b0</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

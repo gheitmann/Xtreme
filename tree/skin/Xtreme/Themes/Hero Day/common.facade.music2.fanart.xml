@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>635</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>610</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.album</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="300" delay="300">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="200">WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control style="NoShadow">
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>760</posX>
+          <posY>645</posY>
+          <width>1145</width>
+          <height>405</height>
+          <onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <textYOff>0</textYOff>
+          <textYOff2>0</textYOff2>
+          <font>font14</font>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff6B4000</selectedColor>
+          <selectedColor2>ff7D4B00</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <scrollOffset>2</scrollOffset>
+          <folderPrefix/>
+          <folderSuffix/>
+          <textXOff>66</textXOff>
+          <IconXOff>70</IconXOff>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1020</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff1F1F1F</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <explicitlyEnableScrollLabel>yes</explicitlyEnableScrollLabel>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>album view listcontrol</description>
+          <type>listcontrol</type>
+          <subtype>album</subtype>
+          <id>50</id>
+          <posX>715</posX>
+          <posY>620</posY>
+          <width>1182</width>
+          <height>465</height>
+          <font>font12tc</font>
+          <font2>font13</font2>
+          <selectedColor>80000000</selectedColor>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <selectedColor2>ffffffff</selectedColor2>
+          <textcolor2>ff04506E</textcolor2>
+          <textXOff>137</textXOff>
+          <textYOff>28</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>7</textYOff2>
+          <itemWidth>90</itemWidth>
+          <itemHeight>90</itemHeight>
+          <IconXOff>118</IconXOff>
+          <IconYOff>5</IconYOff>
+          <explicitlyEnableScrollLabel>yes</explicitlyEnableScrollLabel>
+          <spaceBetweenItems>0</spaceBetweenItems>
+          <textureHeight>100</textureHeight>
+          <scrollOffset>1</scrollOffset>
+          <textureFocus>list_sub_focus_arrow2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <folderPrefix/>
+          <folderSuffix/>
+          <onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <onup>2</onup>
+          <ondown>2</ondown>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1030</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff1F1F1F</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>600</posX>
+          <posY>580</posY>
+          <width>1400</width>
+          <height>525</height>
+          <scrollOffset>0</scrollOffset>
+          <onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <textureWidthBig>168</textureWidthBig>
+          <textureHeightBig>168</textureHeightBig>
+          <itemWidthBig>188</itemWidthBig>
+          <itemHeightBig>200</itemHeightBig>
+          <itemWidth>146</itemWidth>
+          <itemHeight>142</itemHeight>
+          <thumbWidthBig>165</thumbWidthBig>
+          <thumbHeightBig>165</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <thumbWidth>118</thumbWidth>
+          <thumbHeight>118</thumbHeight>
+          <textureWidth>121</textureWidth>
+          <textureHeight>121</textureHeight>
+          <thumbPosX>3</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <thumbZoom>no</thumbZoom>
+          <enableFocusZoom>no</enableFocusZoom>
+          <zoomXPixels>10</zoomXPixels>
+          <zoomYPixels>10</zoomYPixels>
+          <hideUnfocusTexture>yes</hideUnfocusTexture>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <showFrame>true</showFrame>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>-</imageFolderFocus>
+          <textureMask>Picturethumbmask.png</textureMask>
+          <frameNoFocus>mayacdborder.png</frameNoFocus>
+          <frameFocus>mayacdborder_focus.png</frameFocus>
+          <keepaspectratio>yes</keepaspectratio>
+          <font>font13</font>
+          <textcolor>ff1F1F1F</textcolor>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1025</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+          <spinCanFocus>no</spinCanFocus>
+					<spinColor>ff1F1F1F</spinColor>
+          <folderPrefix/>
+          <folderSuffix/>
+          <dimColor>eeffffff</dimColor>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <scrollOffset>2</scrollOffset>
+          <posX>45</posX>
+          <posY>577</posY>
+          <width>1950</width>
+          <height>1080</height>
+          <onup>2</onup>
+          <onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <thumbWidth>279</thumbWidth>
+          <thumbHeight>285</thumbHeight>
+          <thumbPosX>45</thumbPosX>
+          <thumbPosY>15</thumbPosY>
+          <itemWidth>375</itemWidth>
+          <itemHeight>375</itemHeight>
+          <textureWidth>337</textureWidth>
+          <textureHeight>300</textureHeight>
+          <imageFolder>CDcase1b.png</imageFolder>
+          <imageFolderFocus>CDcase1b.png</imageFolderFocus>
+          <frame>CDcase2.png</frame>
+          <frameFocus>CDcase2.png</frameFocus>
+          <textureMask>Thumb_Mask.png</textureMask>
+          <thumbs flipY="true" diffuse="Thumb_Mask2.png"/> 
+          <background>emtpy.png</background>
+          <InfoImage flipY="true" diffuse="Thumb_Mask2.png"/>
+          <showFolder>yes</showFolder>
+          <showFrame>yes</showFrame>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <keepaspectratio>no</keepaspectratio>
+          <spinPosX>883</spinPosX>
+          <spinPosY>1025</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+          <spinAlign>center</spinAlign>
+					<spinColor>ff1F1F1F</spinColor>
+          <dimColor>80ffffff</dimColor>
+          <folderPrefix/>
+          <folderSuffix/>
+          <thumbAnimation effect="zoom" start="100,100" end="130,130" time="70">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="130,130" end="100,100" time="70">unfocus</thumbAnimation>
+        </control>
+        <control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>0</posX>
+          <posY>610</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <onup>2</onup>
+          <onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <selectedCard>0</selectedCard>
+          <cardWidth>540</cardWidth>
+          <cardHeight>540</cardHeight>
+          <angle>75</angle>
+          <sideShift>570</sideShift>
+          <sideGap>135</sideGap>
+          <sideDepth>825</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>-180</selectedOffsetY>
+          <speed>8</speed>
+          <backgroundHeight>1083</backgroundHeight>
+          <backgroundWidth>1922</backgroundWidth>
+          <backgroundX>0</backgroundX>
+          <backgroundY>0</backgroundY>
+          <backgroundDiffuse>FF000000</backgroundDiffuse>
+          <background>filmstrip_overlay2.png</background>
+          <showBackground>yes</showBackground>
+          <foregroundHeight>1080</foregroundHeight>
+          <foregroundWidth>1920</foregroundWidth>
+          <foregroundX>0</foregroundX>
+          <foregroundY>0</foregroundY>
+          <foregroundDiffuse>FF000000</foregroundDiffuse>
+          <foreground>coverflow_foreground.png</foreground>
+          <showForeground>no</showForeground>
+          <showFrame>no</showFrame>
+          <frame>Picture_cover2.png</frame>
+          <frameFocus>Picture_cover2.png</frameFocus>
+          <frameWidth>540</frameWidth>
+          <frameHeight>540</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix/>
+          <folderSuffix/>
+          <font1>font16tc</font1>
+          <font2>font13b</font2>
+          <label1>#selecteditem</label1>
+          <label2>#selecteditem2</label2>
+          <textColor>FF1F1F1F</textColor>
+          <textcolor2>ff06729D</textcolor2>
+          <remoteColor>FFFF0000</remoteColor>
+          <playedColor>FFA0D0FF</playedColor>
+          <downloadColor>FF00FF00</downloadColor>
+          <selectedColor>FFFFFFFF</selectedColor>
+          <shadowAngle>45</shadowAngle>
+          <shadowDistance>0</shadowDistance>
+          <shadowColor>FF000000</shadowColor>
+          <label1YOff>420</label1YOff>
+          <label2YOff>455</label2YOff>
+          <pageSize>5</pageSize>
+          <keepaspectratio>yes</keepaspectratio>
+          <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+          <scrollbarWidth>550</scrollbarWidth>
+          <scrollbarHeight>20</scrollbarHeight>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>375</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <cards flipY="yes" diffuse="Thumb_Mask.png">Picturethumbmask.png</cards>
+          <subitems>
+            <subitem>
+              <![CDATA[                 <controls>
+              <control>
+                <description>background</description>
+                <type>image</type>
+                <posX>0</posX>
+                <posY>0</posY>
+                <width>540</width>
+                <height>540</height>
+                <texture flipY="yes" diffuse="Thumb_Mask.png" mask="Picturethumbmask.png">Picturethumbmask.png</texture>
+              </control>
+              <control>
+              <description>Music Details</description>
+              <type>label</type>
+              <posX>30</posX>
+              <posY>15</posY>
+              <width>480</width>
+              <label>102001</label>
+              <font>font10</font>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>48</posY>
+              <width>480</width>
+              <label>#(L(171)) #music.albumArtist</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>81</posY>
+              <width>480</width>
+              <label>#(L(170)) #music.album</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>114</posY>
+              <width>480</width>
+              <label>#(L(179)): #music.title</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>147</posY>
+              <width>480</width>
+              <label>#(L(178)) # #music.track</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>180</posY>
+              <width>480</width>
+              <label>#(L(437)) #music.duration</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>213</posY>
+              <width>480</width>
+              <label>Filetype: #music.filetype</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>249</posY>
+              <width>480</width>
+              <label>Codec: #music.codec</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>282</posY>
+              <width>480</width>
+              <label>Bitrate: #music.bitrate</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>315</posY>
+              <width>480</width>
+              <label>BPM: #music.bpm</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>348</posY>
+              <width>480</width>
+              <label>#(L(627)) #music.channels</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>381</posY>
+              <width>480</width>
+              <label>Samplerate: #music.samplerate</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>414</posY>
+              <width>480</width>
+              <label>Date added: #music.dateadded</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+            <control>
+              <description>General Info</description>
+              <type>fadelabel</type>
+              <posX>30</posX>
+              <posY>446</posY>
+              <width>480</width>
+              <label>Last played: #music.datelastplayed</label>
+              <font>font10</font>
+              <align>left</align>
+              <textcolor>gainsboro</textcolor>
+              <shadowAngle>0</shadowAngle>
+              <shadowDistance>0</shadowDistance>
+            </control>
+          </controls>]]></subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>playlist listcontrol</description>
+      <type>playlistcontrol</type>
+      <id>50</id>
+      <posX>780</posX>
+      <posY>640</posY>
+      <height>450</height>
+      <upBtnXOffset>912</upBtnXOffset>
+      <downBtnXOffset>985</downBtnXOffset>
+      <deleteBtnXOffset>1058</deleteBtnXOffset>
+      <upBtnYOffset>2</upBtnYOffset>
+      <downBtnYOffset>2</downBtnYOffset>
+      <deleteBtnYOffset>2</deleteBtnYOffset>
+      <onleft>2</onleft>
+      <onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+      <scrollOffset>2</scrollOffset>
+      <itemWidth>48</itemWidth>
+      <itemHeight>48</itemHeight>
+      <IconXOff>18</IconXOff>
+      <IconYOff>6</IconYOff>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <spinPosX>1790</spinPosX>
+      <spinPosY>1030</spinPosY>
+			<spinColor>ff1F1F1F</spinColor>
+      <spinCanFocus>no</spinCanFocus>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+  </control>
+</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>955</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>1025</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.album</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+
+</controls>
+</window>

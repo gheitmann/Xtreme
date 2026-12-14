@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>false</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>70ffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay for List View</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>mainoverlay.png</texture>
+      <posX>0</posX>
+      <posY>225</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay for album View</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>mainoverlay.png</texture>
+      <posX>0</posX>
+      <posY>200</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <visible>facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay for Thumbnails Views</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>mainoverlay.png</texture>
+      <posX>0</posX>
+      <posY>150</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay for Thumbnails Views</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>mainoverlay.png</texture>
+      <posX>0</posX>
+      <posY>250</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <visible>facadeview.filmstrip</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>48</posX>
+      <posY>480</posY>
+      <width>523</width>
+      <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <visible>[facadeview.list|facadeview.album]+!window.isvisible(2011)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(564)+!control.hasthumb(565)]]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>117</posX>
+      <posY>501</posY>
+      <width>429</width>
+      <height>429</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">missing_Coverart.png</texture>
+      <visible>[facadeview.list|facadeview.album]+string.equals(#selectedthumb,DefaultFolderBig.png)+!window.isvisible(2011)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(564)+!control.hasthumb(565)]]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>501</id>
+      <posX>117</posX>
+      <posY>501</posY>
+      <width>429</width>
+      <height>429</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(9)+!Control.HasFocus(10)+!Control.HasFocus(11)+!Control.HasFocus(12)+!Control.HasFocus(16)+!Control.HasFocus(104)+!Control.HasFocus(105)+!Control.HasFocus(106)]]+!window.isvisible(2011)+!string.equals(#selectedthumb,DefaultFolderBig.png)+!string.equals(#selectedthumb,DefaultFolderBackBig.png)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(564)+!control.hasthumb(565)]]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>1</id>
+      <posX>117</posX>
+      <posY>501</posY>
+      <width>500</width>
+      <height>508</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>[facadeview.list|facadeview.album]+!window.isvisible(2011)+string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>1</id>
+      <posX>48</posX>
+      <posY>480</posY>
+      <width>523</width>
+      <height>460</height>
+      <texture>CDcase2.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(564)+!control.hasthumb(565)]]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>48</posX>
+      <posY>520</posY>
+      <width>523</width>
+      <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">CDcase1.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!window.isvisible(2011)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(566)+!control.hasthumb(567)]]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>117</posX>
+      <posY>541</posY>
+      <width>429</width>
+      <height>429</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">missing_Coverart.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.hasthumb(502)+!window.isvisible(2011)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(566)+!control.hasthumb(567)]]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>502</id>
+      <posX>117</posX>
+      <posY>541</posY>
+      <width>429</width>
+      <height>429</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!window.isvisible(2011)+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(566)+!control.hasthumb(567)]]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>1</id>
+      <posX>177</posX>
+      <posY>501</posY>
+      <width>500</width>
+      <height>508</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!window.isvisible(2011)+string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>1</id>
+      <posX>48</posX>
+      <posY>520</posY>
+      <width>523</width>
+      <height>460</height>
+      <texture>CDcase2.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+[string.equals(#skin.UseCDArt.myMusic,False)|[string.equals(#skin.UseCDArt.myMusic,True)+!string.equals(#itemtype,#(L(1052)))]|[string.equals(#skin.UseCDArt.myMusic,True)+string.equals(#itemtype,#(L(1052)))+!control.hasthumb(566)+!control.hasthumb(567)]]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>592</posY>
+      <width>532</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <visible>facadeview.list+string.equals(#selectedindex)+string.equals(#itemcount)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>567</posY>
+      <width>532</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <visible>facadeview.album+string.equals(#selectedindex)+string.equals(#itemcount)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>510</posY>
+      <width>532</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#selectedindex)+string.equals(#itemcount)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1895</posX>
+      <posY>1020</posY>
+      <width>532</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <visible>facadeview.filmstrip+string.equals(#selectedindex)+string.equals(#itemcount)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>545</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list+!string.equals(#itemtype,#(L(132)))+!string.equals(#itemtype,#(L(135)))+!string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>523</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.album+!string.equals(#itemtype,#(L(132)))+!string.equals(#itemtype,#(L(135)))+!string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>475</posY>
+      <width>1790</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!string.equals(#itemtype,#(L(132)))+!string.equals(#itemtype,#(L(135)))+!string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Album)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>545</posY>
+      <width>1320</width>
+      <label>#music.albumArtist - #selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list+string.equals(#itemtype,#(L(132)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Album)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>523</posY>
+      <width>1320</width>
+      <label>#music.albumArtist - #selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.album+string.equals(#itemtype,#(L(132)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Album)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>475</posY>
+      <width>1790</width>
+      <label>#music.albumArtist - #selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#itemtype,#(L(132)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Genres)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>545</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list+string.equals(#itemtype,#(L(135)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Genres)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>523</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.album+string.equals(#itemtype,#(L(135)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Genres)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>645</posX>
+      <posY>480</posY>
+      <width>1260</width>
+      <label>#selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#itemtype,#(L(135)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Artists)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>545</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list+string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Artists)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>523</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.album+string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label (Artists)</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>475</posY>
+      <width>1790</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected Item Label Filmstrip View</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>955</posY>
+      <width>1920</width>
+      <font>font14tc</font>
+      <align>center</align>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>450</posX>
+      <posY>553</posY>
+      <width>1500</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+<!-- ClearArt MePoTools-->
+		<control>
+			<description>ClearArt</description>
+			<type>image</type>
+			<id>444</id>
+			<posX>40</posX>
+			<posY>940</posY>
+			<width>530</width>
+			<height>140</height>
+			<texture>..\..\..\Thumbs\ClearArt\Music\#(string.trim(#music.albumArtist)).png</texture>
+			<align>center</align>
+			<valign>middle</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[facadeview.list|facadeview.album|facadeview.filmstrip]+string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>ClearArt</description>
+			<type>image</type>
+			<id>446</id>
+			<posX>1380</posX>
+			<posY>320</posY>
+			<width>530</width>
+			<height>140</height>
+			<texture>..\..\..\Thumbs\ClearArt\Music\#(string.trim(#music.albumArtist)).png</texture>
+			<align>right</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#itemtype,#(L(528)))</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+<!-- ClearArt m3rcury-->
+		<control>
+			<description>ClearArt</description>
+			<type>image</type>
+			<id>445</id>
+			<posX>40</posX>
+			<posY>940</posY>
+			<width>530</width>
+			<height>140</height>
+   		<texture>..\..\..\thumbs\Music\ClearLogo\FullSize\#(string.trim(#music.albumArtist)).png</texture>
+			<align>center</align>
+			<valign>middle</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[facadeview.list|facadeview.album|facadeview.filmstrip]+string.equals(#itemtype,#(L(528)))+!control.hasthumb(444)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>ClearArt</description>
+			<type>image</type>
+			<id>447</id>
+			<posX>1380</posX>
+			<posY>320</posY>
+			<width>530</width>
+			<height>140</height>
+   		<texture>..\..\..\thumbs\Music\ClearLogo\FullSize\#(string.trim(#music.albumArtist)).png</texture>
+			<align>right</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#itemtype,#(L(528)))+!control.hasthumb(446)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+<!-- Banners MePoTools-->
+		<control>
+			<description>Banner</description>
+			<type>image</type>
+			<id>777</id>
+			<posX>80</posX>
+			<posY>990</posY>
+			<width>600</width>
+			<height>85</height>
+			<texture flipY="true" diffuse="Thumb_Mask2.png" mask="TVSeriesMask.png">..\..\..\Thumbs\Banner\Music\#(string.trim(#music.albumArtist)).png</texture>
+			<align>left</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>![facadeview.coverflow]+[string.equals(#itemtype,#(L(132)))|string.equals(#itemtype,#(L(1052)))]+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+<!-- Banners m3rcury-->
+		<control>
+			<description>Banner</description>
+			<type>image</type>
+			<id>778</id>
+			<posX>80</posX>
+			<posY>990</posY>
+			<width>600</width>
+			<height>85</height>
+			<texture>..\..\..\Thumbs\Music\Banner\FullSize\#(string.trim(#music.albumArtist)).png</texture>
+			<align>left</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>![facadeview.coverflow]+[string.equals(#itemtype,#(L(132)))|string.equals(#itemtype,#(L(1052)))]+!control.hasthumb(777)+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+<!-- CDArt MePoTools-->
+   	<control>
+   		<description>Rotating Movie disc</description>
+   		<type>image</type>
+   		<id>564</id>
+   		<posX>80</posX>
+   		<posY>490</posY>
+   		<width>460</width>
+   		<height>460</height>
+   		<texture>..\..\..\Thumbs\CDArt\Music\#(string.trim(#music.albumArtist)) - #(string.trim(#music.album)).png</texture>
+   		<keepaspectratio>yes</keepaspectratio>
+   		<visible>[facadeview.list|facadeview.album] + Control.IsVisible(50)]+!string.equals(#selecteditem,..)+string.equals(#itemtype,#(L(1052)))+!Control.HasFocus(80)+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="370,620" time="3000" loop="true" condition="string.equals(#skin.CDRotation.myMusic,True)">Conditional</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+
+<!-- m3rcury : Rotating DVDArt --> 
+		<control>
+   		<description>Rotating Movie disc</description>
+   		<type>image</type>
+   		<id>565</id>
+   		<posX>80</posX>
+   		<posY>490</posY>
+   		<width>460</width>
+   		<height>460</height>
+   		<texture>..\..\..\thumbs\Music\cdArt\#(string.trim(#music.albumArtist))-#(string.trim(#music.album)).jpg</texture>
+   		<keepaspectratio>yes</keepaspectratio>
+   		<visible>[facadeview.list|facadeview.album] + Control.IsVisible(50)]+!string.equals(#selecteditem,..)+string.equals(#itemtype,#(L(1052)))+!Control.HasFocus(80)+!control.hasthumb(564)+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="370,620" time="3000" loop="true" condition="string.equals(#skin.CDRotation.myMusic,True)">Conditional</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+<!-- CDArt MePoTools-->
+   	<control>
+   		<description>Rotating Movie disc</description>
+   		<type>image</type>
+   		<id>566</id>
+   		<posX>80</posX>
+   		<posY>525</posY>
+   		<width>460</width>
+   		<height>460</height>
+   		<texture>..\..\..\Thumbs\CDArt\Music\#(string.trim(#music.albumArtist)) - #(string.trim(#music.album)).png</texture>
+   		<keepaspectratio>yes</keepaspectratio>
+   		<visible>[facadeview.smallicons|facadeview.largeicons] + Control.IsVisible(50)]+!string.equals(#selecteditem,..)+string.equals(#itemtype,#(L(1052)))+!Control.HasFocus(80)+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="370,620" time="3000" loop="true" condition="string.equals(#skin.CDRotation.myMusic,True)">Conditional</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+
+<!-- m3rcury : Rotating DVDArt --> 
+		<control>
+   		<description>Rotating Movie disc</description>
+   		<type>image</type>
+   		<id>567</id>
+   		<posX>80</posX>
+   		<posY>525</posY>
+   		<width>460</width>
+   		<height>460</height>
+   		<texture>..\..\..\thumbs\Music\cdArt\#(string.trim(#music.albumArtist))-#(string.trim(#music.album)).jpg</texture>
+   		<keepaspectratio>yes</keepaspectratio>
+   		<visible>[facadeview.smallicons|facadeview.largeicons] + Control.IsVisible(50)]+!string.equals(#selecteditem,..)+string.equals(#itemtype,#(L(1052)))+!Control.HasFocus(80)+!control.hasthumb(564)+string.equals(#skin.UseCDArt.myMusic,True)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="370,620" time="3000" loop="true" condition="string.equals(#skin.CDRotation.myMusic,True)">Conditional</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>1015</posY>
+      <width>2000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+![string.equals(#itemtype,#(L(132)))|string.equals(#itemtype,#(L(1052)))]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>450</posX>
+      <posY>1015</posY>
+      <width>1500</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+[string.equals(#itemtype,#(L(132)))|string.equals(#itemtype,#(L(1052)))]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>500</posX>
+      <posY>1015</posY>
+      <width>1450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

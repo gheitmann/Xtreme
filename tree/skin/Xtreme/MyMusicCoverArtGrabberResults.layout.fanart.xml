@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>false</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>BG Overlay for List View</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>mainoverlay.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>22</posX>
+      <posY>35</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>ffffffff</textcolor>
+      <label>#(L(4514))</label>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

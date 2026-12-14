@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<define>#Skin.barback.texture:#(iif(#(eq(#skin.barback.transparent,'True')),'Barback_tr.png','Barback.png'))</define>
+<controls>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback.png</texture>
+      <colordiffuse>efffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noTopbar.png</texture>
+      <colordiffuse>efffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noTopbar.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noClocks.png</texture>
+      <colordiffuse>efffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+[!skin.hassetting(#skin.toprightWclock.show)|!skin.hassetting(#skin.smallAnaclock.show)]</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noClocks.png</texture>
+      <colordiffuse>80ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+[!skin.hassetting(#skin.toprightWclock.show)|!skin.hassetting(#skin.smallAnaclock.show)]</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>165</posX>
+      <posY>0</posY>
+      <width>360</width>
+      <height>60</height>
+      <texture>#header.image</texture>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>31</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#header.label</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>!window.isvisible(500)+!window.isvisible(504)+!string.equals(#view,#(L(1219)))</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#header.label</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>[window.isvisible(500)|window.isvisible(504)]+!string.equals(#view,#(L(528)))+!string.equals(#view,#(L(132)))+!string.equals(#view,#(L(135)))+!string.equals(#view,#(L(1052)))+!string.equals(#view,#(L(987)))</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>31</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#header.label</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>[window.isvisible(500)|window.isvisible(504)]+[string.equals(#view,#(L(528)))|string.equals(#view,#(L(132)))|string.equals(#view,#(L(135)))|string.equals(#view,#(L(1052)))|string.equals(#view,#(L(987)))]</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1866</posX>
+      <posY>112</posY>
+      <label>#selectedindex/#itemcount #(iif(and(neq(L(102012), #currentmodule), neq(L(102002), #currentmodule), neq(L(100100), #currentmodule), neq(L(102015), #currentmodule)), #currentmodule, ' '))</label>
+      <align>right</align>
+      <textcolor>White</textcolor>
+      <font>font10</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)+!string.equals(#tvseries)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

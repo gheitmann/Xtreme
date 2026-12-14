@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>[facadeview.list|facadeview.filmstrip|facadeview.coverflow]</allowoverlay>
+  <define>#header.image:programs_logo.png</define>
+  <define>#header.label:#currentmodule</define>
+  <define>#header.hover:hover_my programs.png</define>
+  <autohidetopbar>no</autohidetopbar>
+  <controls>
+	<control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>-195</buttonY>
+      <buttonwidth>144</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <width>852</width>
+      <height>1350</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>72</posY>
+        <width>540</width>
+        <height>720</height>
+        <texture>Backslide2.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+        <visible>!Control.HasFocus(50)</visible>
+        <control>
+          <description>caption of the selected item</description>
+          <type>label</type>
+          <overlay>yes</overlay>
+          <id>0</id>
+          <posX>106</posX>
+          <posY>893</posY>
+          <width>427</width>
+          <height>139</height>
+          <font>font11</font>
+          <label>#Play.Current.Title</label>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>caption of the selected item</description>
+          <type>label</type>
+          <overlay>yes</overlay>
+          <id>0</id>
+          <posX>106</posX>
+          <posY>819</posY>
+          <width>427</width>
+          <height>139</height>
+          <font>font11</font>
+          <label>#Play.Current.Artist</label>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>caption of the selected item</description>
+          <type>label</type>
+          <overlay>yes</overlay>
+          <id>0</id>
+          <posX>106</posX>
+          <posY>856</posY>
+          <width>427</width>
+          <height>139</height>
+          <font>font11</font>
+          <label>#Play.Current.Album</label>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>caption of the selected item2</description>
+          <allowoverlay>yes</allowoverlay>
+          <type>label</type>
+          <overlay>yes</overlay>
+          <id>0</id>
+          <posX>325</posX>
+          <posY>709</posY>
+          <width>532</width>
+          <height>130</height>
+          <font>font16</font>
+          <align>left</align>
+          <textcolor>80ffffff</textcolor>
+          <label>#currentplaytime</label>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>music logo</description>
+          <type>image</type>
+          <overlay>yes</overlay>
+          <id>600</id>
+          <posX>106</posX>
+          <posY>639</posY>
+          <width>181</width>
+          <height>181</height>
+          <keepaspectratio>no</keepaspectratio>
+          <centered>yes</centered>
+          <texture flipY="true" diffuse="Thumb_Mask.png" mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>music logo</description>
+          <type>image</type>
+          <overlay>yes</overlay>
+          <id>1</id>
+          <posX>106</posX>
+          <posY>639</posY>
+          <width>181</width>
+          <height>181</height>
+          <texture flipY="true" diffuse="Thumb_Mask.png" mask="Picturethumbmask.png">Picturethumbframe.png</texture>
+          <visible>!Control.HasFocus(50) + player.hasmedia + control.hasthumb(600)</visible>
+        </control>
+        <control>
+          <description>Progress background</description>
+          <type>image</type>
+          <id>1</id>
+          <posX>90</posX>
+          <posY>939</posY>
+          <width>375</width>
+          <height>40</height>
+          <texture>osd_progress_background.png</texture>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>progress bar</description>
+          <type>progress</type>
+          <id>0</id>
+          <posX>93</posX>
+          <posY>946</posY>
+          <width>375</width>
+          <height>30</height>
+          <offset>0</offset>
+          <height>30</height>
+          <innerheight>20</innerheight>
+          <texturebg>-</texturebg>
+          <lefttexture>-</lefttexture>
+          <midtexture>osd_progress_mid.png</midtexture>
+          <righttexture>-</righttexture>
+          <label>#percentage</label>
+          <visible>!Control.HasFocus(50)+player.hasmedia</visible>
+        </control>
+        <control>
+          <description>group element</description>
+          <type>group</type>
+          <animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+          <animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+          <posX>37</posX>
+          <posY>181</posY>
+          <layout>StackLayout</layout>
+          <visible>!Control.HasFocus(50)</visible>
+          <control>
+            <description>View-As</description>
+            <type>button</type>
+            <id>2</id>
+            <label>100</label>
+            <onright>50</onright>
+            <onup>17</onup>
+            <ondown>5</ondown>
+          </control>
+          <control>
+            <description>Switch View</description>
+            <type>button</type>
+            <id>5</id>
+            <label>457</label>
+            <onright>50</onright>
+            <ondown>4</ondown>
+            <onup>2</onup>
+          </control>
+					<control>
+        <description>Refresh</description>
+        <type>button</type>
+        <id>4</id>
+        <label>184</label>
+        <onright>50</onright>
+				<onup>5</onup>
+        <ondown>2</ondown>
+      </control>
+        </control>
+      </control>
+    </control>
+    <control>
+      <description>Screenshot</description>
+      <type>image</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-450,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="0,-450">WindowClose</animation>
+      <id>6</id>
+      <posX>169</posX>
+      <posY>399</posY>
+      <width>379</width>
+      <height>379</height>
+      <texture/>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+			<visible>facadeview.list+control.hasfocus(50)</visible>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <import>common.facade.pictures.xml</import>
+  </controls>
+</window>

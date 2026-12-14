@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentmodule:#currentmodule   #TV.View.channel</define>
+  <define>#header.image:</define>
+  <define>#header.label:605</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,2,215))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onright:#(iif(#skin.NaviDock.hyde,2,99000))</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background2.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when TV is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>75</posY>
+      <width>727</width>
+      <height>1005</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>187</posX>
+      <posY>216</posY>
+      <width>439</width>
+      <height>49</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <layout>StackLayout(0,Vertical,true)</layout>
+      <description>group element</description>
+      <posX>150</posX>
+      <posY>292</posY>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 450" delay="230">WindowClose</animation>
+      <control>
+        <description>TVGuide</description>
+        <type>button</type>
+        <id>2</id>
+        <width>517</width>
+        <height>60</height>
+        <label>600</label>
+        <onup>#Skin.Navi.Onup</onup>
+        <ondown>3</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',2))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Search TVGuide</description>
+        <type>button</type>
+        <id>3</id>
+        <width>517</width>
+        <height>60</height>
+        <label>137</label>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',3))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Recordings</description>
+        <type>button</type>
+        <id>4</id>
+        <width>517</width>
+        <height>60</height>
+        <label>604</label>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',4))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Channel button</description>
+        <type>button</type>
+        <id>5</id>
+        <width>517</width>
+        <height>60</height>
+        <label>602</label>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',5))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>TV On/Off button</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <width>517</width>
+        <height>60</height>
+        <font>font14b</font>
+        <textXOff>18</textXOff>
+        <textYOff>10</textYOff>
+        <textcolor>White</textcolor>
+        <colordiffuse>White</colordiffuse>
+        <disabledcolor>#60ffffff</disabledcolor>
+        <label>707</label>
+        <onup>5</onup>
+        <ondown>34</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',6))</onfocus>
+        <markWidth>60</markWidth>
+        <markHeight>60</markHeight>
+        <markXOff>30</markXOff>
+        <markYOff>10</markYOff>
+        <textureCheckmark>check-box1.png</textureCheckmark>
+        <textureCheckmarkNoFocus>check-boxNF1.png</textureCheckmarkNoFocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Channel Manager</description>
+        <type>button</type>
+        <id>34</id>
+        <width>517</width>
+        <height>60</height>
+        <label>Channel Manager</label>
+        <hyperlink>49856</hyperlink>
+        <font>font14b</font>
+        <textcolor>White</textcolor>
+        <colordiffuse>White</colordiffuse>
+        <onup>6</onup>
+        <ondown>7</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',34))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>UpcomingPrograms</description>
+        <type>button</type>
+        <id>7</id>
+        <width>517</width>
+        <height>60</height>
+        <label>Upcoming Programs</label>
+        <font>font14b</font>
+        <textcolor>White</textcolor>
+        <colordiffuse>White</colordiffuse>
+        <onup>34</onup>
+        <ondown>8</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',7))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>ActiveRecordings</description>
+        <type>button</type>
+        <id>8</id>
+        <width>517</width>
+        <height>60</height>
+        <label>200052</label>
+        <onup>7</onup>
+        <ondown>9</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',8))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Teletext</description>
+        <type>button</type>
+        <id>9</id>
+        <width>517</width>
+        <height>60</height>
+        <label>1441</label>
+        <onup>8</onup>
+        <ondown>76</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',9))</onfocus>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>TV Shows</description>
+        <type>button</type>
+        <id>76</id>
+        <width>517</width>
+        <height>60</height>
+        <hyperlink>9811</hyperlink>
+        <label>1300</label>
+        <onup>9</onup>
+        <ondown>2</ondown>
+        <onright>99</onright>
+        <onleft>#Skin.Navi.Onright</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',76))</onfocus>
+        <visible>plugin.IsEnabled(MP-TV Series)</visible>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <control>
+      <description>LCD image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>825</posX>
+      <posY>132</posY>
+      <width>997</width>
+      <height>652</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">LCD_TV3.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>834</posX>
+      <posY>141</posY>
+      <width>979</width>
+      <height>550</height>
+      <onleft>2</onleft>
+      <onright>99</onright>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Info background</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>720</posX>
+		  <posY>802</posY>
+		  <width>1198</width>
+		  <height>280</height>
+      <texture>panel3.png</texture>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program title</description>
+      <type>fadelabel</type>
+      <id>131</id>
+      <posX>860</posX>
+      <posY>805</posY>
+      <width>1045</width>
+      <height>30</height>
+      <label>#TV.View.title</label>
+      <font>font14tc</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Seperator</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>795</posX>
+      <posY>847</posY>
+      <width>997</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>15</id>
+      <posX>860</posX>
+      <posY>849</posY>
+      <width>962</width>
+      <height>170</height>
+      <label>#TV.View.description</label>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <textcolor>Ivory</textcolor>
+		  <seperator>__________________________________________________________________</seperator>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Seperator</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>682</posX>
+      <posY>1018</posY>
+      <width>1267</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program start time</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>895</posX>
+      <posY>1026</posY>
+      <width>180</width>
+      <height>30</height>
+      <label>#TV.View.start</label>
+      <font>font12tc</font>
+      <align>right</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>902</posX>
+      <posY>1031</posY>
+      <width>842</width>
+      <height>30</height>
+      <label>#TV.View.Percentage</label>
+      <texturebg>CoverflowScrollbar.png</texturebg>
+      <onlymidtexture>yes</onlymidtexture>
+      <midwidth>802</midwidth>
+      <midheight>28</midheight>
+      <midoffsetX>20</midoffsetX>
+      <midoffsetY>1</midoffsetY>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <visible>!string.equals(#TV.View.start,)+!string.equals(#TV.View.stop,)</visible>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program end time</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1750</posX>
+      <posY>1026</posY>
+      <width>180</width>
+      <height>30</height>
+      <label>#TV.View.stop</label>
+      <font>font12tc</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Playing Channel</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>743</posX>
+      <posY>804</posY>
+      <width>127</width>
+      <height>97</height>
+      <align>left</align>
+      <valign>top</valign>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#TV.View.thumb</texture>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>record pin</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>743</posX>
+      <posY>920</posY>
+      <texture>tvguide_record_button.png</texture>
+      <visible>no</visible>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Dummy label to hold global settings for this skin!</description>
+      <type>label</type>
+      <id>420</id>
+      <label>#settings:logo-icon-size=84,84;guide_time=Center</label>
+      <visible>no</visible>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.left.xml</include>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>0</posY>
+      <width>337</width>
+      <height>66</height>
+      <texture>Argus_logo.png</texture>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>0</posY>
+      <width>337</width>
+      <height>66</height>
+      <texture>Argus_logo.png</texture>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- *** HTPC Machine Info labels *** -->
+    <control>
+      <description>Machine</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>330</posY>
+      <width>105</width>
+      <height>105</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_computer.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Machine</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>150</posX>
+      <posY>330</posY>
+      <label>#HTPCInfo.TranslationMachine</label>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Machine Name</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationMachineName:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>375</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationMachineModel:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>415</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>BIOS</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationMachineBIOS:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>480</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationProcessor:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>545</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>User Name</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationUserName:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>575</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <!-- *** HTPC Machine Info values *** -->
+    <control>
+      <description>Machine Name Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <label>#HTPCInfo.MachineName</label>
+      <posX>420</posX>
+      <posY>370</posY>
+      <width>900</width>
+      <height>30</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Model Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>410</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.Model</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Model Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>438</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.MotherboardManufacturer - #HTPCInfo.SystemType</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>BIOS Manufacturer Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>475</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.BIOSManufacturer</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BIOS Description Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>503</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.BIOSDescription</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Processor Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>540</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorManufacturer #HTPCInfo.ProcessorCount Processor(s), #HTPCInfo.ProcessorDescription</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>User Name Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>570</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.UserName</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>615</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** OS Information labels *** -->
+    <control>
+      <description>OS</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>620</posY>
+      <width>90</width>
+      <height>90</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.OSVersionImage</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>OS</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>150</posX>
+      <posY>620</posY>
+      <label>#HTPCInfo.TranslationOS</label>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>OS Version</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationOSVersion:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>665</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <!-- *** OS Information values*** -->
+    <control>
+      <description>OS Version Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>660</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.OSDescription</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>705</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** System Information labels *** -->
+    <control>
+      <description>System Info</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>720</posY>
+      <width>105</width>
+      <height>105</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_client.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>150</posX>
+      <posY>710</posY>
+      <label>#HTPCInfo.TranslationSystem</label>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Uptime</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>180</posX>
+      <posY>755</posY>
+      <width>270</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationUpTime:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>CPU Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>180</posX>
+      <posY>785</posY>
+      <width>270</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationProcessorUsage:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationMemoryUsage:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>815</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Disk Read</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationDriveRead:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>845</posY>
+      <width>270</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Disk Write</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationDriveWrite:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <posX>180</posX>
+      <posY>875</posY>
+      <width>270</width>
+      <height>27</height>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <!-- *** System Information values*** -->
+    <control>
+      <description>Uptime Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <label>#HTPCInfo.Uptime</label>
+      <posX>420</posX>
+      <posY>750</posY>
+      <width>900</width>
+      <height>30</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>CPU Usage Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>420</posX>
+      <posY>780</posY>
+      <width>900</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCurrentClock / #HTPCInfo.ProcessorMaximumClock / #HTPCInfo.ProcessorUsage%</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>810</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#HTPCInfo.MemoryAvailable / #HTPCInfo.MemoryPhysical (#HTPCInfo.PagefileUsed% #HTPCInfo.TranslationMemoryPagefileUsage)</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Disk Usage Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>840</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#HTPCInfo.DiskRead%</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Disk Usage Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>870</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#HTPCInfo.DiskWrite%</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>915</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Network Information labels *** -->
+    <control>
+      <description>Network</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>920</posY>
+      <width>105</width>
+      <height>105</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_networkcard.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Network</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>150</posX>
+      <posY>920</posY>
+      <label>#HTPCInfo.TranslationNetwork</label>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Network</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#HTPCInfo.TranslationNetworkGroup:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <posX>180</posX>
+      <posY>965</posY>
+      <width>300</width>
+      <height>27</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Internal/External IP</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>183</posX>
+      <posY>1000</posY>
+      <width>320</width>
+      <height>20</height>
+      <label>#HTPCInfo.TranslationNetworkIPAddress/#HTPCInfo.TranslationNetworkExternalIPAddress:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Network Traffic</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>178</posX>
+      <posY>1035</posY>
+      <width>270</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationNetworkTraffic:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="120,120" time="0">WindowClose</animation>
+    </control>
+    <!-- *** Network Information values *** -->
+    <control>
+      <description>Network Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>520</posX>
+      <posY>960</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>Server Mode #HTPCInfo.NetworkServerModeIsEnabled, #HTPCInfo.NetworkWorkgroup</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Internal/External Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>520</posX>
+      <posY>995</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#HTPCInfo.NetworkIPv4Address1 / #HTPCInfo.NetworkExternalIPAddress (IPv6 support #HTPCInfo.NetworkIPv6Enabled)</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Network Traffic Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>520</posX>
+      <posY>1030</posY>
+      <width>900</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#HTPCInfo.NetworkSent #HTPCInfo.TranslationNetworkSent / #HTPCInfo.NetworkReceived #HTPCInfo.TranslationNetworkReceived</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Local Sensor Informations labels *** -->
+    <control>
+      <description>Panel BG Right</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1327</posX>
+      <posY>180</posY>
+      <width>645</width>
+      <height>757</height>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2d.png</texture>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Sensor</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1425</posX>
+      <posY>282</posY>
+      <width>52</width>
+      <height>52</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_sensor.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Sensor</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1402</posX>
+      <posY>292</posY>
+      <width>424</width>
+      <height>30</height>
+      <label>#HTPCInfo.TranslationSensor</label>
+      <font>font16tc</font>
+      <align>center</align>
+      <textcolor>ffc6c6c6</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>375</posY>
+      <label>#HTPCInfo.TranslationSensorTypeProcessor:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>GPU Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>412</posY>
+      <label>#HTPCInfo.TranslationSensorTypeGraphicProcessor:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>HD1 Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>450</posY>
+      <label>#HTPCInfo.TranslationSensorTypeHarddisk:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1339</posX>
+      <posY>502</posY>
+      <width>540</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Fan Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1342</posX>
+      <posY>525</posY>
+      <width>537</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationSensorFan:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>center</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1339</posX>
+      <posY>607</posY>
+      <width>540</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>630</posY>
+      <label>Vcore1:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>667</posY>
+      <label>Vcore2:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>705</posY>
+      <label>+5V:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>742</posY>
+      <label>+12V:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1530</posX>
+      <posY>780</posY>
+      <label>+3.3V:</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- *** Local Sensor Informations values *** -->
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>375</posY>
+      <width>320</width>
+      <label>#HTPCInfo.SensorTemperatureCPU (Max #HTPCInfo.SensorTemperatureCPUPeak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorTemperatureCPU,#)+!string.equals(#HTPCInfo.SensorTemperatureCPU,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>375</posY>
+      <width>320</width>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorTemperatureCPU,#)|string.equals(#HTPCInfo.SensorTemperatureCPU,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>412</posY>
+      <width>320</width>
+      <label>#HTPCInfo.GPUSensorTemperature0 (Max #HTPCInfo.GPUSensorTemperature0Peak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.GPUSensorTemperature0,#)+!string.equals(#HTPCInfo.GPUSensorTemperature0,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>412</posY>
+      <width>320</width>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.GPUSensorTemperature0,#)|string.equals(#HTPCInfo.GPUSensorTemperature0,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>450</posY>
+      <width>320</width>
+      <label>#HTPCInfo.SensorTemperatureHDD (Max #HTPCInfo.SensorTemperatureHDDPeak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorTemperatureHDD,#)+!string.equals(#HTPCInfo.SensorTemperatureHDD,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1545</posX>
+      <posY>450</posY>
+      <width>320</width>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorTemperatureHDD,#)|string.equals(#HTPCInfo.SensorTemperatureHDD,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Fan Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1342</posX>
+      <posY>562</posY>
+      <width>537</width>
+      <height>27</height>
+      <align>center</align>
+      <label>#HTPCInfo.SensorFanFan1, #HTPCInfo.SensorFanFan2</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorFanFan2,#)+!string.equals(#HTPCInfo.SensorFanFan2,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Fan Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <font>font12</font>
+      <posX>1342</posX>
+      <posY>562</posY>
+      <width>537</width>
+      <height>27</height>
+      <align>center</align>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorFanFan2,#)|string.equals(#HTPCInfo.SensorFanFan2,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>630</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#HTPCInfo.SensorVoltageVcore1 (Max #HTPCInfo.SensorVoltageVcore1Peak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorVoltageVcore1,#)+!string.equals(#HTPCInfo.SensorVoltageVcore1,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>630</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorVoltageVcore1,#)|string.equals(#HTPCInfo.SensorVoltageVcore1,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>667</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#HTPCInfo.SensorVoltageVcore2 (Max #HTPCInfo.SensorVoltageVcore2Peak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorVoltageVcore2,#)+!string.equals(#HTPCInfo.SensorVoltageVcore2,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>667</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorVoltageVcore2,#)|string.equals(#HTPCInfo.SensorVoltageVcore2,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>705</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#HTPCInfo.SensorVoltage5V (Max #HTPCInfo.SensorVoltage5VPeak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorVoltage5V,#)+!string.equals(#HTPCInfo.SensorVoltage5V,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>705</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorVoltage5V,#)|string.equals(#HTPCInfo.SensorVoltage5V,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>742</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#HTPCInfo.SensorVoltage12V (Max #HTPCInfo.SensorVoltage12VPeak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorVoltage12V,#)+!string.equals(#HTPCInfo.SensorVoltage12V,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>742</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorVoltage12V,#)|string.equals(#HTPCInfo.SensorVoltage12V,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>780</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#HTPCInfo.SensorVoltage3V (Max #HTPCInfo.SensorVoltage3VPeak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+!string.starts(#HTPCInfo.SensorVoltage3V,#)+!string.equals(#HTPCInfo.SensorVoltage3V,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Voltage Sensors Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1545</posX>
+      <posY>780</posY>
+      <width>320</width>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>ffFFA280</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)+[string.starts(#HTPCInfo.SensorVoltage3V,#)|string.equals(#HTPCInfo.SensorVoltage3V,)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="slide" start="3000,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="3000,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

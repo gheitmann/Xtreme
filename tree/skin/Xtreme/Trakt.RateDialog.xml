@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87300</id>
+  <defaultcontrol>100</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.bmp</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>433</posX>
+      <posY>351</posY>
+      <width>1018</width>
+      <height>546</height>
+      <texture>dialog_background.png</texture>
+      <colordiffuse>f6ffffff</colordiffuse>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1327</posX>
+      <posY>376</posY>
+      <width>75</width>
+			<height>75</height>
+			<keepaspectratio>yes</keepaspectratio>
+      <texture>logos\trakt.png</texture>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>dialog Heading</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>510</posX>
+      <posY>388</posY>
+      <width>730</width>
+      <label>-</label>
+      <font>font12tc</font>
+      <textcolor>ff373737</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>dialog line 1</description>
+      <type>textbox</type>
+      <id>2</id>
+      <posX>555</posX>
+      <posY>510</posY>
+      <label>-</label>
+      <width>750</width>
+      <height>90</height>
+      <font>font14tc</font>
+      <textcolor>khaki</textcolor>
+      <lineSpacing>0.8</lineSpacing>
+      <textalign>center</textalign>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+
+    <!-- Rate Buttons -->
+    <control>
+      <description>Love</description>
+      <type>button</type>
+      <id>100</id>
+      <posX>855</posX>
+      <posY>600</posY>
+      <width>75</width>
+      <height>54</height>
+      <onup>101</onup>
+      <textureFocus>rate.love.on.png</textureFocus>
+      <textureNoFocus>rate.love.off.png</textureNoFocus>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="200">windowclose</animation>
+    </control>
+    <control>
+      <description>Hate</description>
+      <type>button</type>
+      <id>101</id>
+      <posX>952</posX>
+      <posY>600</posY>
+      <width>75</width>
+      <height>54</height>
+      <onup>102</onup>
+      <textureFocus>rate.hate.on.png</textureFocus>
+      <textureNoFocus>rate.hate.off.png</textureNoFocus>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="200">windowclose</animation>
+    </control>
+    
+    <control>
+      <description>Rating Description</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>570</posX>
+      <posY>682</posY>
+      <width>750</width>
+      <height>28</height>
+			<font>font14</font>
+      <align>center</align>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="200">windowclose</animation>
+    </control>
+
+		<!-- 10 Heart Ratings -->
+    <control>
+      <type>group</type>
+      <description>10 Heart Ratings</description>
+      <posX>574</posX>
+      <posY>570</posY>
+      <width>499</width>
+      <height>568</height>
+      <layout>StackLayout(26,Horizontal,false)</layout>
+      <control>
+        <description>1 Heart</description>
+        <type>checkmark</type>
+        <id>1001</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1002</onup>
+				<textureCheckmark>heart-1.png</textureCheckmark>
+				<textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>2 Heart</description>
+        <type>checkmark</type>
+        <id>1002</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1003</onup>
+        <textureCheckmark>heart-2.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>3 Heart</description>
+        <type>checkmark</type>
+        <id>1003</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1004</onup>
+        <textureCheckmark>heart-3.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>4 Heart</description>
+        <type>checkmark</type>
+        <id>1004</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1005</onup>
+        <textureCheckmark>heart-4.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>5 Heart</description>
+        <type>checkmark</type>
+        <id>1005</id>
+        <width>45</width>
+        <height>45</height>
+        <onup>1006</onup>
+        <textureCheckmark>heart-5.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>6 Heart</description>
+        <type>checkmark</type>
+        <id>1006</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1007</onup>
+        <textureCheckmark>heart-6.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>7 Heart</description>
+        <type>checkmark</type>
+        <id>1007</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1008</onup>
+        <textureCheckmark>heart-7.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>8 Heart</description>
+        <type>checkmark</type>
+        <id>1008</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1009</onup>
+        <textureCheckmark>heart-8.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>9 Heart</description>
+        <type>checkmark</type>
+        <id>1009</id>
+        <width>48</width>
+        <height>45</height>
+        <onup>1010</onup>
+        <textureCheckmark>heart-9.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>10 Heart</description>
+        <type>checkmark</type>
+        <id>1010</id>
+        <width>48</width>
+        <height>45</height>
+        <textureCheckmark>heart-10.png</textureCheckmark>
+        <textureCheckmarkNoFocus>heart-off.png</textureCheckmarkNoFocus>
+      </control>
+    </control>
+		
+    <control>
+      <description>Selected Rating</description>
+      <type>label</type>
+      <id>11</id>
+      <posX>570</posX>
+      <posY>660</posY>
+      <width>747</width>
+      <height>28</height>
+      <font>font14</font>
+      <align>center</align>
+    </control>
+  </controls>
+</window>

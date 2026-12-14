@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- Show backdrop (fanart) -->
+     <control>
+      <description>Default background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background_moving.jpg</texture>
+    </control>
+   <control>
+      <description>fanart</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <texture>#st_backdrop</texture>
+      <width>1922</width>
+      <height>1083</height>
+      <visible>yes</visible>
+  </control>
+	<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+	</control>
+  <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <visible>!facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+  </control>
+  <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>!facadeview.coverflow+!control.isvisible(24)</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+  </control>
+  <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+  </control>
+  <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>filmstrip_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>facadeview.coverflow|facadeview.filmstrip</visible>
+  </control>
+  <control>
+    <description>text background image</description>
+    <type>image</type>
+    <id>1</id>
+    <posX>0</posX>
+    <posY>0</posY>
+    <width>1920</width>
+    <height>1080</height>
+    <texture>black.bmp</texture>
+    <colordiffuse>80ffffff</colordiffuse>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <!-- Show poster in listview -->
+  <control>
+    <id>1</id>
+    <type>image</type>
+    <posX>80</posX>
+    <posY>470</posY>
+    <width>350</width>
+    <height>550</height>
+    <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">NoCover.png</texture>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="50">WindowClose</animation>
+  </control>
+  <control>
+    <id>988</id>
+    <type>image</type>
+    <posX>80</posX>
+    <posY>470</posY>
+    <width>350</width>
+    <height>550</height>
+    <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#st_poster</texture>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <id>1</id>
+    <type>image</type>
+    <posX>30</posX>
+    <posY>460</posY>
+    <width>417</width>
+    <height>580</height>
+    <texture flipY="true" diffuse="Thumb_Mask2.png">DVDCase.png</texture>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>text background image</description>
+    <type>image</type>
+    <id>1</id>
+    <posX>525</posX>
+    <posY>97</posY>
+    <width>885</width>
+    <height>60</height>
+    <texture>TW_Bg.png</texture>
+    <colordiffuse>80ffffff</colordiffuse>
+    <visible>control.hastext(46)+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>Movie Label</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <posX>585</posX>
+    <posY>98</posY>
+    <font>font14</font>
+    <width>770</width>
+    <label>#st_theater - #st_moviedate  #st_showtimes</label>
+    <textcolor>ivory</textcolor>
+    <wrapString/>
+    <visible>control.hastext(46)+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <type>fadelabel</type>
+    <description>Showtimes</description>
+    <id>46</id>
+    <posX>3342</posX>
+    <posY>3375</posY>
+  </control>
+
+  <control>
+    <description>Item Count</description>
+    <type>label</type>
+    <label>#itemcount #(L(507))</label>
+    <id>0</id>
+    <posX>1895</posX>
+    <posY>362</posY>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <align>right</align>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+    <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    <visible>!control.isvisible(24)+[facadeview.list|facadeview.smallicons|facadeview.largeicons]</visible>
+  </control>
+  <control>
+    <description>Item Count</description>
+    <type>label</type>
+    <label>#itemcount #(L(507))</label>
+    <id>0</id>
+    <posX>1895</posX>
+    <posY>387</posY>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <align>right</align>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+    <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    <visible>!control.isvisible(24)+facadeview.filmstrip</visible>
+  </control>
+  <control>
+    <description>Item Count coverflow view</description>
+    <type>label</type>
+    <label>#itemcount #(L(507))</label>
+    <id>0</id>
+    <posX>1890</posX>
+    <posY>1020</posY>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <align>right</align>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+    <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    <visible>!control.isvisible(24)+facadeview.coverflow</visible>
+  </control>
+
+  <control>
+    <description>Movie Title</description>
+    <type>fadelabel</type>
+    <id>25</id>
+    <posX>50</posX>
+    <posY>320</posY>
+    <width>1860</width>
+    <height>20</height>
+    <label>#selecteditem</label>
+    <align>left</align>
+    <textcolor>ff1F1F1F</textcolor>
+    <font>font16tc</font>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Movie Title filmstrip view</description>
+    <type>fadelabel</type>
+    <id>25</id>
+    <posX>50</posX>
+    <posY>320</posY>
+    <width>1920</width>
+    <height>36</height>
+    <label>#selecteditem</label>
+    <align>left</align>
+    <textcolor>ff1F1F1F</textcolor>
+    <font>font14tc</font>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Genre</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <label>#st_genre</label>
+    <font>font14</font>
+    <posX>50</posX>
+    <posY>356</posY>
+    <width>1250</width>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Genre</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <label>#st_genre</label>
+    <font>font14</font>
+    <posX>50</posX>
+    <posY>348</posY>
+    <width>1250</width>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <type>imagelist</type>
+    <id>32</id>
+    <posX>50</posX>
+    <posY>408</posY>
+    <width>360</width>
+    <height>37</height>
+    <textureWidth>33</textureWidth>
+    <textureHeight>33</textureHeight>
+    <subitems>
+      <subitem>greystar.png</subitem>
+      <subitem>star.png</subitem>
+    </subitems>
+    <orientation>horizontal</orientation>
+    <align>left</align>
+    <percentage>#st_userrating</percentage>
+    <imagesToDraw>10</imagesToDraw>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <type>imagelist</type>
+    <id>32</id>
+    <posX>795</posX>
+    <posY>982</posY>
+    <width>360</width>
+    <height>37</height>
+    <textureWidth>33</textureWidth>
+    <textureHeight>33</textureHeight>
+    <subitems>
+      <subitem>greystar.png</subitem>
+      <subitem>star.png</subitem>
+    </subitems>
+    <orientation>horizontal</orientation>
+    <align>left</align>
+    <percentage>#st_userrating</percentage>
+    <imagesToDraw>10</imagesToDraw>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.coverflow+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <type>imagelist</type>
+    <id>32</id>
+    <posX>50</posX>
+    <posY>395</posY>
+    <width>360</width>
+    <height>37</height>
+    <textureWidth>33</textureWidth>
+    <textureHeight>33</textureHeight>
+    <subitems>
+      <subitem>greystar.png</subitem>
+      <subitem>star.png</subitem>
+    </subitems>
+    <orientation>horizontal</orientation>
+    <align>left</align>
+    <percentage>#st_userrating</percentage>
+    <imagesToDraw>10</imagesToDraw>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Star Rating Value</description>
+    <id>0</id>
+    <type>label</type>
+    <label>#(string.format('{0:0.0} / 10', cflt(#st_userrating)))</label>
+    <posX>405</posX>
+    <posY>400</posY>
+    <width>300</width>
+    <align>left</align>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <shadowAngle>0</shadowAngle>
+    <shadowDistance>0</shadowDistance>
+    <shadowColor>ff222222</shadowColor>
+    <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>Star Rating Value</description>
+    <id>0</id>
+    <type>label</type>
+    <label>#(string.format('{0:0.0} / 10', cflt(#st_userrating)))</label>
+    <posX>405</posX>
+    <posY>387</posY>
+    <width>300</width>
+    <align>left</align>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <shadowAngle>0</shadowAngle>
+    <shadowDistance>0</shadowDistance>
+    <shadowColor>ff222222</shadowColor>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>-80</posX>
+	  <posY>445</posY>
+    <width>1100</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Plot value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>465</posX>
+    <posY>452</posY>
+    <width>625</width>
+    <height>341</height>
+    <label>#st_plot</label>
+    <font>font14</font>
+    <lineSpacing>0.66</lineSpacing>
+	  <seperator>_________________________________________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>400</posX>
+	  <posY>795</posY>
+    <width>700</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Runtime txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>299</label>
+    <font>font13b</font>
+    <posX>465</posX>
+    <posY>802</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Runtime value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_runtime #(L(3004))</label>
+    <font>font13</font>
+    <posX>660</posX>
+    <posY>800</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Votes txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>205</label>
+    <font>font13b</font>
+    <posX>465</posX>
+    <posY>837</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Votes value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_userrating</label>
+    <font>font13</font>
+    <posX>660</posX>
+    <posY>835</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>MPAA txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>173</label>
+    <font>font13b</font>
+    <posX>465</posX>
+    <posY>872</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>MPAA value</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <width>690</width>
+    <label>#st_rating</label>
+    <font>font13</font>
+    <posX>660</posX>
+    <posY>870</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Director txt</description>
+    <type>label</type>
+    <id>1</id>
+    <posX>465</posX>
+    <posY>905</posY>
+    <label>199</label>
+    <font>font13b</font>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Director value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>465</posX>
+    <posY>935</posY>
+    <width>625</width>
+    <height>80</height>
+    <label>#st_director</label>
+    <font>font13</font>
+    <lineSpacing>0.65</lineSpacing>
+    <seperator>__________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Cast txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#(L(344)):</label>
+    <font>font13b</font>
+    <posX>465</posX>
+    <posY>995</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Cast value</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <posX>465</posX>
+    <posY>1025</posY>
+    <width>1160</width>
+    <height>79</height>
+    <label>#st_starring</label>
+    <font>font13</font>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.list+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <type>fadelabel</type>
+    <description>Theater</description>
+    <id>44</id>
+    <posX>3285</posX>
+    <posY>105</posY>
+    <width>450</width>
+    <align>left</align>
+    <font>font14</font>
+    <label>#st_theater</label>
+    <textcolor>eeb0b0b0</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>control.hastext(46)</visible>
+  </control>
+  <control>
+    <type>fadelabel</type>
+    <description>BoxOffice</description>
+    <id>99999</id>
+    <posX>3585</posX>
+    <posY>3115</posY>
+    <label>#st_extra</label>
+    <textcolor>eeb0b0b0</textcolor>
+    <width>765</width>
+    <height>30</height>
+    <font>font14</font>
+    <align>left</align>
+    <valign>middle</valign>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <!-- Thumbnails views -->
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>-80</posX>
+	  <posY>445</posY>
+    <width>700</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Plot value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>50</posX>
+    <posY>452</posY>
+    <width>595</width>
+    <height>493</height>
+    <label>#st_plot</label>
+    <font>font14</font>
+    <lineSpacing>0.65</lineSpacing>
+	  <seperator>_________________________________________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>-80</posX>
+	  <posY>950</posY>
+    <width>700</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Votes txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>205</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>957</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Votes value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_userrating</label>
+    <font>font13</font>
+    <posX>320</posX>
+    <posY>955</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>MPAA txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>173</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>992</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>MPAA value</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <width>690</width>
+    <label>#st_rating</label>
+    <font>font13</font>
+    <posX>320</posX>
+    <posY>990</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Runtime txt</description>
+    <type>label</type>
+    <id>1</id>
+    <posX>50</posX>
+    <posY>1027</posY>
+    <label>299</label>
+    <font>font13b</font>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Runtime value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_runtime #(L(3004))</label>
+    <font>font13</font>
+    <posX>320</posX>
+    <posY>1025</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(24)</visible>
+  </control>
+
+  <!-- Filmstrip views -->
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>-40</posX>
+	  <posY>427</posY>
+    <width>2000</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <colordiffuse>ffffffff</colordiffuse>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Runtime txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>299</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>427</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Runtime value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_runtime #(L(3004))</label>
+    <font>font13</font>
+    <posX>245</posX>
+    <posY>425</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Votes txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>205</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>462</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Votes value</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#st_userrating</label>
+    <font>font13</font>
+    <posX>245</posX>
+    <posY>460</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>MPAA txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>173</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>497</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>MPAA value</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <width>690</width>
+    <label>#st_rating</label>
+    <font>font13</font>
+    <posX>245</posX>
+    <posY>495</posY>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Director txt</description>
+    <type>label</type>
+    <id>1</id>
+    <posX>50</posX>
+    <posY>535</posY>
+    <label>199</label>
+    <font>font13b</font>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Director value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>245</posX>
+    <posY>535</posY>
+    <width>600</width>
+    <height>80</height>
+    <label>#st_director</label>
+    <font>font13</font>
+    <lineSpacing>0.65</lineSpacing>
+    <seperator>__________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Cast txt</description>
+    <type>label</type>
+    <id>1</id>
+    <label>#(L(344)):</label>
+    <font>font13b</font>
+    <posX>50</posX>
+    <posY>620</posY>
+    <textcolor>ff06729D</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+  <control>
+    <description>Cast value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>245</posX>
+    <posY>620</posY>
+    <width>600</width>
+    <height>120</height>
+    <label>#st_starring</label>
+    <font>font13</font>
+    <lineSpacing>0.65</lineSpacing>
+    <seperator>__________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>850</posX>
+	  <posY>400</posY>
+    <width>4</width>
+    <height>360</height>
+    <texture>Vseparator.png</texture>
+    <colordiffuse>eeffffff</colordiffuse>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Plot value</description>
+    <type>textboxscrollup</type>
+    <id>1</id>
+    <posX>865</posX>
+    <posY>440</posY>
+    <width>1055</width>
+    <height>291</height>
+    <label>#st_plot</label>
+    <font>font14</font>
+    <lineSpacing>0.64</lineSpacing>
+	  <seperator>_________________________________________________________________________</seperator>
+    <textcolor>ff1F1F1F</textcolor>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+  </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>735</posY>
+      <width>2000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    <visible>facadeview.filmstrip+!Control.IsVisible(24)</visible>
+    </control>
+
+  <!-- Facade controls -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>940</posX>
+			<posY>403</posY>
+      <width>1040</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list+!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="Slide" end="1200,0" time="450" condition="facadeview.list">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.smallicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.largeicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.filmstrip">WindowClose</animation>
+    <control>
+    <description>composite control consisting of a list control and a thumbnail panel</description>
+    <type>facadeview</type>
+    <id>50</id>
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>50</id>
+      <posX>1100</posX>
+      <posY>410</posY>
+      <width>810</width>
+      <height>650</height>
+      <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+      <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+      <textcolor2>ff04506E</textcolor2>
+      <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+      <textcolor3>ff06729D</textcolor3>
+      <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+      <selectedColor>ff6B4000</selectedColor>
+      <selectedColor2>ff7D4B00</selectedColor2>
+      <remoteColor>ff4D4D4D</remoteColor>
+      <remoteColor2>ffB26B00</remoteColor2>
+      <playedColor>ff0b5b44</playedColor>
+      <playedColor2>ff0b5b44</playedColor2>
+      <textureFocus>list_sub_focus_arrow_large2.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <textXOff>0</textXOff>
+      <textYOff>0</textYOff>
+      <spaceBetweenItems>0</spaceBetweenItems>
+      <scrollOffset>2</scrollOffset>
+      <folderPrefix/>
+      <folderSuffix/>
+      <spinCanFocus>no</spinCanFocus>
+      <scrollbarHeight>400</scrollbarHeight>
+      <scrollbarbg>bar_vert.png</scrollbarbg>
+      <scrollbartop>mouse_left_horizontal.png</scrollbartop>
+      <scrollbarbottom>mouse_right_horizontal.png</scrollbarbottom>
+      <scrollbarXOff>-635</scrollbarXOff>
+      <scrollbarYOff>0</scrollbarYOff>
+      <showScrollbar>no</showScrollbar>
+      <scrollbarwidth>20</scrollbarwidth>
+      <onleft>2</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+      <spinPosX>1790</spinPosX>
+      <spinPosY>1028</spinPosY>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+			<spinColor>ff1F1F1F</spinColor>
+      <unfocusedAlpha>0xFF</unfocusedAlpha>
+      <dimColor>ffffffff</dimColor>
+    </control>
+    <control>
+      <description>Thumbnail Panel</description>
+      <type>thumbnailpanel</type>
+      <id>50</id>
+      <posX>650</posX>
+      <posY>415</posY>
+      <width>1350</width>
+      <height>645</height>
+      <itemWidth>140</itemWidth>
+      <itemHeight>200</itemHeight>
+      <thumbWidth>125</thumbWidth>
+      <thumbHeight>180</thumbHeight>
+      <textureWidth>126</textureWidth>
+      <textureHeight>181</textureHeight>
+      <thumbPosX>0</thumbPosX>
+      <thumbPosY>0</thumbPosY>
+      <imageFolder>-</imageFolder>
+      <imageFolderFocus>-</imageFolderFocus>
+      <showFrame>true</showFrame>
+      <frameNoFocus>mayacdborder3.png</frameNoFocus>
+      <frameFocus>mayacdborder3_focus.png</frameFocus>
+      <font>font13</font>
+      <folderPrefix/>
+      <folderSuffix/>
+      <itemWidthBig>210</itemWidthBig>
+      <itemHeightBig>295</itemHeightBig>
+      <thumbWidthBig>190</thumbWidthBig>
+      <thumbHeightBig>265</thumbHeightBig>
+      <textureWidthBig>191</textureWidthBig>
+      <textureHeightBig>266</textureHeightBig>
+      <thumbPosXBig>0</thumbPosXBig>
+      <thumbPosYBig>0</thumbPosYBig>
+      <textureMask>dvdcase_mask.png</textureMask>
+      <spinCanFocus>no</spinCanFocus>
+      <spinPosX>1790</spinPosX>
+      <spinPosY>1030</spinPosY>
+			<spinColor>ff1F1F1F</spinColor>
+      <folderPrefix/>
+      <folderSuffix/>
+      <keepaspectratio>no</keepaspectratio>
+      <onleft>2</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+      <unfocusedAlpha>130</unfocusedAlpha>
+      <enableFocusZoom>yes</enableFocusZoom>
+      <zoomXPixels>10</zoomXPixels>
+      <zoomYPixels>10</zoomYPixels>
+      <hideUnfocusTexture>no</hideUnfocusTexture>
+      <renderFocusText>no</renderFocusText>
+      <renderUnfocusText>no</renderUnfocusText>
+      <scrollbarHeight>400</scrollbarHeight>
+      <scrollbarbg>bar_vert.png</scrollbarbg>
+      <scrollbartop>mouse_left_horizontal.png</scrollbartop>
+      <scrollbarbottom>mouse_right_horizontal.png</scrollbarbottom>
+      <scrollbarXOff>-45</scrollbarXOff>
+      <scrollbarYOff>0</scrollbarYOff>
+      <showScrollbar>no</showScrollbar>
+      <scrollbarwidth>20</scrollbarwidth>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Filmstrip view</description>
+      <type>filmstrip</type>
+      <dimColor>90ffffff</dimColor>
+      <id>50</id>
+			<posX>120</posX>
+			<posY>766</posY>
+			<width>1920</width>
+      <onup>2</onup>
+      <onleft>2</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+			<textXOff>0</textXOff>
+			<textYOff>2250</textYOff>
+			<scrollOffset>4</scrollOffset>
+			<spinPosX>2800</spinPosX>
+			<spinPosY>2045</spinPosY>
+			<spinWidth>36</spinWidth>
+			<spinHeight>33</spinHeight>
+			<spinAlign>Right</spinAlign>
+			<spinColor>ffffffff</spinColor>
+			<spinCanFocus>no</spinCanFocus>
+			<itemWidth>243</itemWidth>
+			<itemHeight>264</itemHeight>
+			<textureWidth>210</textureWidth>
+			<textureHeight>285</textureHeight>
+			<thumbWidth>180</thumbWidth>
+			<thumbHeight>270</thumbHeight>
+			<thumbPosX>25</thumbPosX>
+			<thumbPosY>4</thumbPosY>
+			<thumbs flipY="true" diffuse="Thumb_Mask2.png"/>
+			<font>font12</font>
+			<InfoImage/>
+			<imageFolder flipY="true" diffuse="Thumb_Mask2.png">DVDcase.png</imageFolder>
+			<imageFolderFocus>-</imageFolderFocus>
+			<frame>-</frame>
+			<frameFocus flipY="true" diffuse="Thumb_Mask2.png">DVDcase.png</frameFocus>
+			<showFrame>yes</showFrame>
+			<showFolder>yes</showFolder>
+			<showBackGround>no</showBackGround>
+			<showInfoImage>no</showInfoImage>
+      <keepaspectratio>no</keepaspectratio>
+      <thumbAnimation effect="zoom" start="100,100" end="120,120" time="200">focus</thumbAnimation>
+    </control>
+    <control>
+      <description>Cover Flow view</description>
+      <type>coverflow</type>
+      <dimColor>90ffffff</dimColor>
+      <id>50</id>
+      <posX>0</posX>
+      <posY>480</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <onleft>2</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+      <onup>2</onup>
+      <ondown>2</ondown>
+      <selectedCard>0</selectedCard>
+      <cardWidth>324</cardWidth>
+      <cardHeight>456</cardHeight>
+      <keepaspectratio>no</keepaspectratio>
+      <angle>65</angle>
+      <sideShift>375</sideShift>
+      <sideGap>150</sideGap>
+      <sideDepth>825</sideDepth>
+      <offsetY>150</offsetY>
+      <selectedOffsetY>0</selectedOffsetY>
+      <speed>8</speed>
+      <backgroundColor>000000FF</backgroundColor>
+      <backgroundHeight>120</backgroundHeight>
+      <backgroundWidth>1920</backgroundWidth>
+      <backgroundX>0</backgroundX>
+      <backgroundY>690</backgroundY>
+      <backgroundDiffuse>60000000</backgroundDiffuse>
+      <background>roof.png</background>
+      <showBackground>no</showBackground>
+      <showFrame>no</showFrame>
+      <frame>DVDCase.png</frame>
+      <frameFocus>DVDCase.png</frameFocus>
+      <frameWidth>465</frameWidth>
+      <frameHeight>675</frameHeight>
+      <spinSpeed>8</spinSpeed>
+      <unfocusedAlpha>FF</unfocusedAlpha>
+      <folderPrefix/>
+      <folderSuffix/>
+      <font1>font14tc</font1>
+      <font2>font10</font2>
+      <label1>#selecteditem</label1>
+      <label2/>
+      <textColor>FF1F1F1F</textColor>
+      <remoteColor>FFFF0000</remoteColor>
+      <playedColor>FFA0D0FF</playedColor>
+      <downloadColor>FF00FF00</downloadColor>
+      <selectedColor>FFFFFFFF</selectedColor>
+      <shadowDistance>1</shadowDistance>
+      <label1YOff>480</label1YOff>
+      <label2YOff>510</label2YOff>
+      <pageSize>5</pageSize>
+      <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+      <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+      <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+      <scrollbarYOff>540</scrollbarYOff>
+      <showScrollbar>yes</showScrollbar>
+      <cards>beige.png</cards>
+      <subitems>
+        <subitem>
+          <![CDATA[                                <controls>
+          <control>
+            <description>background</description>
+            <type>image</type>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>324</width>
+            <height>456</height>
+            <texture mask="dvdcase_mask.png">beige.png</texture>
+          </control>
+          <control>
+            <description>Info Header</description>
+            <type>fadelabel</type>
+            <posX>57</posX>
+            <posY>22</posY>
+            <width>270</width>
+            <label>102003</label>
+            <font>font11tc</font>
+            <align>left</align>
+            <textcolor>black</textcolor>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+          <control>
+            <description>Info Image</description>
+            <type>image</type>
+            <posX>15</posX>
+            <posY>18</posY>
+            <width>37</width>
+            <height>37</height>
+            <texture>infoimage.png</texture>
+          </control>
+          <control>
+            <description>General Info</description>
+            <type>fadelabel</type>
+            <posX>15</posX>
+            <posY>64</posY>
+            <width>309</width>
+            <label>#(L(135)): #st_genre</label>
+            <font>font9</font>
+            <align>left</align>
+            <textcolor>dimgray</textcolor>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+          <control>
+            <description>Video Year</description>
+            <type>fadelabel</type>
+            <posX>15</posX>
+            <posY>99</posY>
+            <width>309</width>
+            <label>#(L(299)) #st_runtime</label>
+            <font>font9</font>
+            <align>left</align>
+            <textcolor>dimgray</textcolor>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+          <control>
+            <description>Video director</description>
+            <type>fadelabel</type>
+            <posX>15</posX>
+            <posY>133</posY>
+            <width>309</width>
+            <label>#(L(199)) #st_director</label>
+            <font>font9</font>
+            <align>left</align>
+            <textcolor>dimgray</textcolor>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+          <control>
+            <description>Video MPAA</description>
+            <type>fadelabel</type>
+            <posX>15</posX>
+            <posY>168</posY>
+            <width>309</width>
+            <label>#(L(173)) #st_rating</label>
+            <font>font9</font>
+            <align>left</align>
+            <textcolor>dimgray</textcolor>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+          <control>
+            <description>plot</description>
+            <type>textboxscrollup</type>
+            <posX>15</posX>
+            <posY>213</posY>
+            <width>309</width>
+            <height>225</height>
+            <label>#st_plot</label>
+            <font>font9</font>
+            <lineSpacing>2</lineSpacing>
+            <textcolor>dimgray</textcolor>
+            <seperator>-------------------------------</seperator>
+            <shadowAngle>0</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+          </control>
+        </controls>]]></subitem>
+    </subitems>
+  </control>
+ </control>
+</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>940</posX>
+			<posY>1015</posY>
+      <width>1040</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list+!Control.IsVisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+</controls>
+</window>

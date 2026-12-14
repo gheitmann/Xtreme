@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <!-- *** GeoClock *** -->
+    <control>
+      <description>TV Frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>3</posY>
+      <width>1717</width>
+      <height>1071</height>
+      <texture>WWImages_background.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+    </control>
+    <control>
+      <description>Location label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>960</posX>
+      <posY>930</posY>
+      <label>#(L(19100))</label>
+      <font>font16</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>GeoClock image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>180</posY>
+      <width>1380</width>
+      <height>727</height>
+      <texture>#WorldWeather.ImageGeoClock</texture>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Glass frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>655</posX>
+      <posY>180</posY>
+      <width>994</width>
+      <height>729</height>
+      <texture>WW_Square_Glass.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+    </control>
+    <control>
+      <description>current weather icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>570</posX>
+      <posY>120</posY>
+      <width>70</width>
+      <height>67</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Condition Label</description>
+      <type>label</type>
+      <id>22</id>
+      <posX>645</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.TodayCondition, #WorldWeather.TodayTemperature</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1072</posX>
+      <posY>127</posY>
+      <width>49</width>
+      <height>45</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase Label</description>
+      <type>label</type>
+      <id>22</id>
+      <posX>1132</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>FanArt Dummy 1</description>
+      <type>image</type>
+      <id>1230</id>
+      <posX>-5</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+    </control>
+    <control>
+      <description>FanArt Dummy 2</description>
+      <type>image</type>
+      <id>1231</id>
+      <posX>-5</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Dummy Label for Fanart Loading</description>
+      <id>1232</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>620</width>
+      <textcolor>d4d2d2</textcolor>
+      <font>font14</font>
+      <label>
+      </label>
+      <visible>false</visible>
+      <!-- to make a control visible only when FANART is enabled do this: <visible>control.isvisible(1232)</visible> -->
+      <!-- to make a control invisible when FANART is enabled do this: <visible>!control.isvisible(1232)</visible> -->
+    </control>
+    <control>
+      <type>label</type>
+      <description>Dummy Label for Gameart Loading</description>
+      <id>1233</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>620</width>
+      <textcolor>d4d2d2</textcolor>
+      <font>font14</font>
+      <label>
+      </label>
+      <visible>false</visible>
+      <!-- to make a control visible only when GAMEART is enabled do this: <visible>control.isvisible(1233)</visible> -->
+      <!-- to make a control invisible when GAMEART is enabled do this: <visible>!control.isvisible(1233)</visible> -->
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Dummy Label for video preview visibility</description>
+      <id>1234</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>620</width>
+      <textcolor>d4d2d2</textcolor>
+      <font>font14</font>
+      <label>
+      </label>
+      <visible>control.isvisible(1235)</visible>
+      <!-- to make a control visible only when video preview is enabled do this: <visible>control.isvisible(1234)</visible> -->
+      <!-- to make a control invisible when video preview is enabled do this: <visible>!control.isvisible(1234)</visible> -->
+    </control>
+    
+    <control>
+      <type>label</type>
+      <description>Dummy Label for video preview visibility</description>
+      <id>1235</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>620</width>
+      <textcolor>d4d2d2</textcolor>
+      <font>font14</font>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Emulators is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Emulators is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(7942,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+  </controls>
+</window>

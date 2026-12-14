@@ -1,0 +1,184 @@
+﻿<window>
+	<controls>	
+		
+		<control>
+			<description>Current View/Category Label</description>
+			<type>label</type>
+			<label>#TVSeries.SimpleCurrentView</label>
+			<id>0</id>
+			<posX>22</posX>
+			<posY>36</posY>
+			<width>360</width>
+			<height>30</height>
+			<align>center</align>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+			<visible>true</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+		</control>
+		
+		<!-- MEDIA COUNTS -->
+		<control>
+			<description>Episode Count</description>
+			<type>label</type>
+			<label>#TVSeries.FilteredEpisodeCount #TVSeries.Translation.Episodes.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>620</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1239)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Episode</description>
+			<type>label</type>
+			<label>#TVSeries.Series.EpisodeCount  #TVSeries.Translation.Episodes.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>620</posY>
+			<font>font13</font>
+			<align>right</align>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1238)+!facadeview.coverflow+!facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Episode</description>
+			<type>label</type>
+			<label>#TVSeries.Series.EpisodeCount  #TVSeries.Translation.Episodes.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>505</posY>
+			<font>font13</font>
+			<align>right</align>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1238)+facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Episode</description>
+			<type>label</type>
+			<label>#TVSeries.Series.EpisodeCount  #TVSeries.Translation.Episodes.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1875</posX>
+			<posY>1005</posY>
+			<font>font12</font>
+			<align>right</align>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1238)+facadeview.coverflow</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>Series Count</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>620</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1237)+facadeview.largeicons+!string.equals(#skin.TVSeries.WBlayout,3 Col)+!string.equals(#skin.TVSeries.WBlayout,4 Col)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Count (layout 3-4)</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1860</posX>
+			<posY>525</posY>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1237)+facadeview.largeicons+[string.equals(#skin.TVSeries.WBlayout,3 Col)|string.equals(#skin.TVSeries.WBlayout,4 Col)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Count</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>620</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1237)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Count</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>505</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1237)+facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Count</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1875</posX>
+			<posY>1005</posY>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1237)+facadeview.coverflow</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>Group Count</description>
+			<type>label</type>
+			<label>#TVSeries.GroupCount #TVSeries.Translation.Groups.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>615</posY>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1240)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Group Count</description>
+			<type>label</type>
+			<label>#TVSeries.GroupCount #TVSeries.Translation.Groups.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>424</posY>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>control.isvisible(1240)+facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+	</controls>
+</window>

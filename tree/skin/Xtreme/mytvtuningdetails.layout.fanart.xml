@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>false</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+		  <texture>background2.jpg</texture>
+    </control>
+  </controls>
+</window>

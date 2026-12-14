@@ -1,0 +1,867 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>ccFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>filmstrip_overlay2.png</texture>
+      <colordiffuse>FAFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Empty button</description>
+      <type>button</type>
+      <id>2</id>
+	    <width>470</width>
+      <label>-</label>
+      <visible>false</visible>
+      <onup>215</onup>
+      <ondown>20</ondown>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>395</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>Control.isvisible(20)|Control.isvisible(1020)</visible>
+    </control>
+
+    <control>
+      <type>textbox</type>
+      <description>The Lyric area</description>
+      <id>20</id>
+      <posX>100</posX>
+      <posY>410</posY>
+      <width>1119</width>
+      <height>640</height>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>2</onup>
+      <ondown>2</ondown>
+      <image>icon-folder.png</image>
+      <seperator>----------------------------------------------------------------------------------------------</seperator>
+      <text>6</text>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <spinPosX>840</spinPosX>
+      <spinPosY>1020</spinPosY>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <spinColor>ff1F1F1F</spinColor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>The Lyric area</description>
+      <id>1020</id>
+      <posX>100</posX>
+      <posY>410</posY>
+      <width>1120</width>
+      <height>640</height>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>2</onup>
+      <ondown>2</ondown>
+      <image>icon-folder.png</image>
+      <seperator>----------------------------------------------------------------------------------------------</seperator>
+      <text>6</text>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>1.0</lineSpacing>
+      <spinPosX>1162</spinPosX>
+      <spinPosY>817</spinPosY>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <spinColor>ff1F1F1F</spinColor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>1000</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>Control.isvisible(20)</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Status</description>
+      <id>11</id>
+      <posX>259</posX>
+      <posY>391</posY>
+      <width>625</width>
+      <height>38</height>
+      <label>No media playing</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>LrcPick status</description>
+      <id>1011</id>
+      <posX>259</posX>
+      <posY>391</posY>
+      <label/>
+      <font>font13</font>
+      <textcolor>FF993333</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>track label</description>
+      <id>32</id>
+      <posX>100</posX>
+      <posY>330</posY>
+      <width>1360</width>
+      <height>38</height>
+      <label>#Play.Current.Artist - #Play.Current.Title</label>
+      <font>font16tc</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>player.hasmedia+player.hasaudio</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>400</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>285</posY>
+      <colordiffuse>80ffffff</colordiffuse>
+      <label>line 0</label>
+      <textcolor>80ffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>500</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>285</posY>
+      <label>line 0</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>401</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>333</posY>
+      <label>line 1</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>501</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>333</posY>
+      <label>line 1</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>402</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>381</posY>
+      <label>line 2</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>502</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>381</posY>
+      <label>line 2</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>403</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>429</posY>
+      <label>line 3</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>503</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>429</posY>
+      <label>line 3</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>404</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>477</posY>
+      <label>line 4</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>504</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>477</posY>
+      <label>line 4</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>405</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>525</posY>
+      <label>line 5</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>505</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>525</posY>
+      <label>line 5</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>406</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>573</posY>
+      <label>line 6</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>506</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>573</posY>
+      <label>line 6</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>407</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>621</posY>
+      <label>line 7</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>507</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>621</posY>
+      <label>line 7</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>408</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>669</posY>
+      <label>line 8</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>508</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>669</posY>
+      <label>line 8</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>409</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>717</posY>
+      <label>line 9</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>509</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>717</posY>
+      <label>line 9</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>410</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>765</posY>
+      <label>line 10</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>510</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>765</posY>
+      <label>line 10</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>411</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>813</posY>
+      <label>line 11</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>511</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>813</posY>
+      <label>line 11</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>412</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>861</posY>
+      <label>line 12</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>512</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>861</posY>
+      <label>line 12</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+
+
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>200</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>285</posY>
+      <colordiffuse>80ffffff</colordiffuse>
+      <label>line 0</label>
+      <textcolor>80ffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>300</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>285</posY>
+      <label>line 0</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>201</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>333</posY>
+      <label>line 1</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>301</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>333</posY>
+      <label>line 1</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>202</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>381</posY>
+      <label>line 2</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>302</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>381</posY>
+      <label>line 2</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>203</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>429</posY>
+      <label>line 3</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>303</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>429</posY>
+      <label>line 3</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>204</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>477</posY>
+      <label>line 4</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>304</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>477</posY>
+      <label>line 4</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>205</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>525</posY>
+      <label>line 5</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>305</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>525</posY>
+      <label>line 5</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>206</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>573</posY>
+      <label>line 6</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>306</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>573</posY>
+      <label>line 6</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>207</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>621</posY>
+      <label>line 7</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>307</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>621</posY>
+      <label>line 7</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>208</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>669</posY>
+      <label>line 8</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>308</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>669</posY>
+      <label>line 8</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>209</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>717</posY>
+      <label>line 9</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>309</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>717</posY>
+      <label>line 9</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>210</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>765</posY>
+      <label>line 10</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>310</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>765</posY>
+      <label>line 10</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>211</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>813</posY>
+      <label>line 11</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>311</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>813</posY>
+      <label>line 11</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>212</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>861</posY>
+      <label>line 12</label>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>312</id>
+      <width>1740</width>
+      <posX>108</posX>
+      <posY>861</posY>
+      <label>line 12</label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+
+
+    <control>
+      <type>label</type>
+      <description>time 0</description>
+      <id>600</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>291</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 1</description>
+      <id>601</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>339</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 2</description>
+      <id>602</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>387</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 3</description>
+      <id>603</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>435</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 4</description>
+      <id>604</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>483</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 5</description>
+      <id>605</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>531</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 6</description>
+      <id>606</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>579</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 7</description>
+      <id>607</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>627</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 8</description>
+      <id>608</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>675</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 9</description>
+      <id>609</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>723</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 10</description>
+      <id>610</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>771</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 11</description>
+      <id>611</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>819</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 12</description>
+      <id>612</id>
+      <width>150</width>
+      <posX>54</posX>
+      <posY>867</posY>
+      <label>(xx:xx:xx)</label>
+      <font>font10</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+  </controls>
+</window>

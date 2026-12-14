@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>801</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.image:extensions_logo.png</define>
+  <define>#header.label: </define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Animations\Background_stage.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Trakt is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <include condition="#(eq(#skin.layout,'Standard'))">myextensions2.layout.normal.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">myextensions2.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">myextensions2.layout.simple.xml</include>
+
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
+
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>action menu</description>
+      <type>actiongroup</type>
+      <dimColor>00ffffff</dimColor>
+      <width>550</width>
+      <height>886</height>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>159</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <onexit>50</onexit>
+      <defaultcontrol>2</defaultcontrol>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <control>
+        <type>image</type>
+        <visible>!Control.HasFocus(50)</visible>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>540</width>
+        <height>1080</height>
+        <texture>Backslide3.png</texture>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        <colorDiffuse>fffffffff</colorDiffuse>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        <visible>!Control.HasFocus(50)</visible>
+        <control>
+          <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>45</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+          <visible>!Control.HasFocus(50)</visible>
+          <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			    <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <visible>!Control.HasFocus(50)</visible>
+        <posX>27</posX>
+        <posY>181</posY>
+        <layout>StackLayout(1, Vertical, true)</layout>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        <control>
+          <id>2</id>
+          <width>470</width>
+          <description>View-As</description>
+          <type>button</type>
+          <onright>50</onright>
+          <onup>215</onup>
+          <label>100</label>
+          <font>font14b</font>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+        <control>
+          <id>3</id>
+          <width>470</width>
+          <description>Sort</description>
+          <type>sortbutton</type>
+          <font>font14b</font>
+          <textXOff>18</textXOff>
+          <textYOff>10</textYOff>
+          <onright>50</onright>
+          <offsetSortButtonX>405</offsetSortButtonX>
+          <offsetSortButtonY>14</offsetSortButtonY>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+        <control>
+          <id>6</id>
+          <width>470</width>
+          <description>Views</description>
+          <type>button</type>
+          <onright>50</onright>
+          <label>457</label>
+          <font>font14b</font>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+        <control>
+          <id>5</id>
+          <width>470</width>
+          <description>Restart</description>
+          <type>button</type>
+          <onright>50</onright>
+          <label>#MPEI.Translation.Restart.Label</label>
+          <font>font14b</font>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+        <control>
+          <id>8</id>
+          <width>470</width>
+          <description>Update all</description>
+          <type>button</type>
+          <onright>50</onright>
+          <label>#MPEI.Translation.UpdateAll.Label</label>
+          <font>font14b</font>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+          <visible>string.contains(#mpei.updates,.::.)</visible>
+        </control>
+        <control>
+          <id>9</id>
+          <width>470</width>
+          <description>Check for Updates</description>
+          <type>button</type>
+          <onright>50</onright>
+          <label>#MPEI.Translation.DownloadUpdates.Label</label>
+          <font>font14b</font>
+          <ondown>2</ondown>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+      </control>
+    </control>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>87</posX>
+      <posY>682</posY>
+      <width>720</width>
+      <height>365</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font14</font>
+      <label>#MPE.Selected.Description</label>
+      <lineSpacing>0.7</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>facadeview.list+!string.equals(#skin.layout,Simple and Clean)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>60</posX>
+      <posY>582</posY>
+      <width>750</width>
+      <height>461</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font14</font>
+      <label>#MPE.Selected.Description</label>
+      <lineSpacing>0.66</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>facadeview.list+string.equals(#skin.layout,Simple and Clean)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>50</posX>
+      <posY>682</posY>
+      <width>650</width>
+      <height>365</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font14</font>
+      <label>#MPE.Selected.Description</label>
+      <lineSpacing>0.7</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!string.equals(#skin.layout,Simple and Clean)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <visible>Control.HasFocus(50)</visible>
+      <posX>60</posX>
+      <posY>582</posY>
+      <width>640</width>
+      <height>461</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font14</font>
+      <label>#MPE.Selected.Description</label>
+      <lineSpacing>0.66</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#skin.layout,Simple and Clean)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>extension image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>345</posY>
+      <width>810</width>
+      <height>331</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <overlay>yes</overlay>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <visible>facadeview.list+!string.equals(#skin.layout,Simple and Clean)</visible>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>extension image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>245</posY>
+      <width>810</width>
+      <height>331</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <overlay>yes</overlay>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#skin.layout,Simple and Clean)</visible>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>extension image</description>
+      <type>image</type>
+      <posX>10</posX>
+      <posY>345</posY>
+      <width>680</width>
+      <height>331</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <overlay>yes</overlay>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!string.equals(#skin.layout,Simple and Clean)</visible>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.facade.extensions2.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.facade.extensions2.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.facade.extensions2.simple.xml</include>
+    <control>
+      <description>Image Tags</description>
+      <type>group</type>
+      <posX>87</posX>
+      <posY>150</posY>
+      <dimColor>FFffffff</dimColor>
+      <layout>StackLayout(4, Horizontal, true)</layout>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <visible>string.equals(#MPE.Selected.JustAded,true)</visible>
+        <texture>status_new.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <visible>string.equals(#MPE.Selected.Popular,true)</visible>
+        <texture>status_popular.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <visible>string.equals(#MPE.Selected.DeveloperPick,true)</visible>
+        <texture>status_editorpick.png</texture>
+      </control>
+    </control>
+    <include condition="#(neq(#skin.layout,'Simple and Clean'))">TVSeries.Overlay.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.overlays.simple.xml</include>
+  </controls>
+</window>

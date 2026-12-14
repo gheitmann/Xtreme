@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Default Series Banner</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>99</posX>
+      <posY>405</posY>
+      <width>814</width>
+      <height>165</height>
+      <texture>defaultwideicon.png</texture>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Banner</description>
+      <type>image</type>
+      <id>46</id>
+      <posX>58</posX>
+      <posY>350</posY>
+      <width>960</width>
+      <height>177</height>
+      <texture mask="TVSeriesMask.png">#TVSeries.SeriesBanner</texture>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Banner Frame</description>
+      <type>image</type>
+      <id>46</id>
+      <posX>54</posX>
+      <posY>346</posY>
+      <width>968</width>
+      <height>185</height>
+      <texture>TVSeriesFrame.png</texture>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+<!-- ClearLogo MePoTools-->
+	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>52100</id>
+    <posX>80</posX>
+    <posY>930</posY>
+    <width>320</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>center</align>
+    <valign>middle</valign>
+ 		<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+    <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+   	<animation effect="fade" time="250">visible</animation>
+   	<animation effect="fade" time="50">hidden</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+<!-- ClearLogo DVDArt-->
+<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>52110</id>
+    <posX>80</posX>
+    <posY>930</posY>
+    <width>310</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+    <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)</visible>
+   	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+		<control>
+			<description>Genre - ListPoster</description>
+			<type>label</type>
+			<label>#TVSeries.Series.Genre</label>
+			<id>0</id>
+			<posX>70</posX>
+			<posY>534</posY>
+			<width>1350</width>
+			<font>font14</font>
+      <textcolor>ff06729D</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>330</width>
+			<height>33</height>
+			<posX>70</posX>
+			<posY>588</posY>
+			<texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Series Rating</description>
+			<type>label</type>
+			<label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine44Value</label>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>584</posY>
+			<width>1000</width>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1000</posX>
+      <posY>460</posY>
+      <width>940</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+    </control>
+
+    <control>
+      <description>Series Description</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>70</posX>
+      <posY>630</posY>
+      <width>1040</width>
+      <height>305</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <label>#TVSeries.Series.Summary</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>290</posX>
+      <posY>958</posY>
+      <width>1620</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)</visible>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Key:</label>
+      <type>label</type>
+      <posX>465</posX>
+      <posY>962</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Value</label>
+      <type>label</type>
+      <posX>880</posX>
+      <posY>960</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Key:</label>
+      <type>label</type>
+      <posX>465</posX>
+      <posY>997</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Value</label>
+      <type>label</type>
+      <posX>880</posX>
+      <posY>995</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Key:</label>
+      <type>label</type>
+      <posX>465</posX>
+      <posY>1032</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Value</label>
+      <type>label</type>
+      <posX>880</posX>
+      <posY>1030</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+[control.hasthumb(52100)|control.hasthumb(52110)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Key:</label>
+      <type>label</type>
+      <posX>70</posX>
+      <posY>962</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Value</label>
+      <type>label</type>
+      <posX>490</posX>
+      <posY>960</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Key:</label>
+      <type>label</type>
+      <posX>70</posX>
+      <posY>997</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Value</label>
+      <type>label</type>
+      <posX>490</posX>
+      <posY>995</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Key:</label>
+      <type>label</type>
+      <posX>70</posX>
+      <posY>1032</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Value</label>
+      <type>label</type>
+      <posX>490</posX>
+      <posY>1030</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(1237)+facadeview.list+!control.isvisible(1242)+!control.hasthumb(52100)+!control.hasthumb(52110)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

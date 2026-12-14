@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>709</id>
+  <defaultcontrol>24</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:6014</define>
+  <define>#header.image:settings_logo.png</define>
+  <controls>
+
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1081</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5.jpg</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>backgroundthumbsview.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay2.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>135</posY>
+      <width>1770</width>
+      <height>847</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">OSD_background2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Section label</description>
+      <id>0</id>
+      <posX>630</posX>
+      <posY>195</posY>
+      <width>697</width>
+      <height>30</height>
+      <font>font14tc</font>
+      <align>center</align>
+      <visible>yes</visible>
+      <label>#(L(6028))</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>group</type>
+      <layout>GridLayout(2, 6, 52, 8, 1)</layout>
+      <posX>190</posX>
+      <posY>292</posY>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <control>
+        <type>button</type>
+        <id>24</id>
+        <label>6029</label>
+        <font>font14tc</font>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+      </control>
+    </control>
+    <control>
+      <type>group</type>
+      <layout>GridLayout(2, 6, 52, 8, 1)</layout>
+      <posX>190</posX>
+      <posY>370</posY>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <control>
+        <type>button</type>
+        <id>25</id>
+        <label>8008</label>
+        <font>font14tc</font>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+      </control>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Please specify the IP address or hostname</description>
+      <id>1</id>
+      <posX>693</posX>
+      <posY>280</posY>
+      <label>6026</label>
+      <font>font14</font>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>of the master TV-Server</description>
+      <id>1</id>
+      <posX>693</posX>
+      <posY>310</posY>
+      <label>6027</label>
+      <font>font14</font>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Current setting:</description>
+      <id>1</id>
+      <posX>693</posX>
+      <posY>400</posY>
+      <label>6028</label>
+      <font>font14</font>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>:</description>
+      <id>30</id>
+      <posX>693</posX>
+      <posY>437</posY>
+      <label>-</label>
+      <font>font14</font>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.settings.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.settings.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.settings.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+  </controls>
+</window>

@@ -1,0 +1,752 @@
+﻿<window>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,50,215))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onright:#(iif(#skin.NaviDock.hyde,50,99000))</define>
+	<controls>
+    <control>
+      <description>Window background image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>105</posX>
+      <posY>52</posY>
+      <width>1717</width>
+      <height>1057</height>
+      <texture>OSD_background2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+    </control>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<dimColor>FFFFFFFF</dimColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			<control>
+				<type>label</type>
+				<id>0</id>
+				<posX>210</posX>
+				<posY>112</posY>
+				<width>1410</width>
+				<font>font14tc</font>
+				<label>#Trakt.Activity.Description</label>
+				<textcolor>khaki</textcolor>
+			</control>
+			<control>
+				<description>Activity Stream</description>
+				<type>facadeview</type>
+				<id>98300</id>
+				<control>
+					<type>listcontrol</type>
+					<id>98300</id>
+					<posX>180</posX>
+					<posY>165</posY>
+					<height>375</height>
+					<width>1597</width>
+					<scrollOffset>2</scrollOffset>
+					<itemWidth>48</itemWidth>
+					<itemHeight>48</itemHeight>
+					<IconXOff>37</IconXOff>
+					<IconYOff>3</IconYOff>
+					<PinIconXOff>1530</PinIconXOff>
+					<PinIconYOff>0</PinIconYOff>
+					<PinIconWidth>60</PinIconWidth>
+					<PinIconHeight>60</PinIconHeight>
+					<textXOff>37</textXOff>
+					<textYOff>0</textYOff>
+					<textXOff2>1530</textXOff2>
+					<textYOff2>0</textYOff2>
+					<textXOff3>112</textXOff3>
+					<textYOff3>15</textYOff3>
+					<font>font14</font>
+					<font2>font14</font2>
+          <textcolor2>fff0e68c</textcolor2>
+					<keepaspectratio>yes</keepaspectratio>
+					<onup>#Skin.Navi.Onup</onup>
+					<ondown>98301</ondown>
+				  <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',98300))</onfocus>
+				  <spinCanFocus>no</spinCanFocus>
+					<spinPosX>-3000</spinPosX>
+					<dimColor>ffffffff</dimColor>
+				</control>
+			</control>
+			<control>
+				<description>Trending Label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>210</posX>
+				<posY>480</posY>
+				<width>1410</width>
+				<font>font14tc</font>
+				<label>#Trakt.Translation.TrendingShowsAndMovies.Label</label>
+				<textcolor>khaki</textcolor>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+				<!-- Half Width Filmstrip + Info -->
+				<control>
+				<description>Trending Shows</description>
+        <type>facadeview</type>
+        <id>98301</id>
+        <control>
+          <type>filmstrip</type>
+					<dimColor>ffffffff</dimColor>
+          <id>98301</id>
+          <onup>98300</onup>
+          <ondown>98302</ondown>
+					<posX>210</posX>
+          <posY>525</posY>
+					<width>825</width>
+          <height>330</height>
+          <scrollOffset>0</scrollOffset>
+          <itemWidth>192</itemWidth>
+          <itemHeight>234</itemHeight>
+          <textureWidth>180</textureWidth>
+          <textureHeight>255</textureHeight>
+          <thumbWidth>175</thumbWidth>
+          <thumbHeight>250</thumbHeight>
+          <thumbPosX>4</thumbPosX>
+          <thumbPosY>4</thumbPosY>
+					<frame>mayacdborder3.png</frame>
+          <frameFocus>mayacdborder3_focus.png</frameFocus>
+					<showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <enableFocusZoom>no</enableFocusZoom>
+					<keepaspectratio>no</keepaspectratio>
+					<spinCanFocus>no</spinCanFocus>
+					<spinXOff>-2000</spinXOff>
+				  <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',98301))</onfocus>
+					<thumbs mask="Videothumbmask.png"></thumbs>
+					<thumbAnimation effect="zoom" start="100,100" end="105,105" time="200" tween="circle" ease="inout">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="105,105" end="100,100" time="200" tween="back" ease="inout">unfocus</thumbAnimation>
+          <animation effect="fade" time="250">WindowOpen</animation>
+          <animation effect="fade" time="300">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+        </control>
+      </control>
+			<control>
+				<description>Show #1 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>547</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Show.0.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #2 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>600</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Show.1.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #3 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>652</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Show.2.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #4 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>705</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Show.3.Title</label>
+				<visible>!string.equals(#Trakt.Show.3.Title,'#Trakt.Show.3.Title')</visible>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #1 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>547</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Show.0.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #2 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>600</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Show.1.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #3 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>652</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Show.2.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #4 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>705</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Show.3.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #1 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>542</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.0.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #2 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>595</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.1.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #3 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>647</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.2.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #4 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>700</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.3.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #1 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>540</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #2 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>592</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #3 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>645</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #4 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>697</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #1 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>542</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.0.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #2 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>595</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.1.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #3 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>647</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.2.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Show #4 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>700</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Show.3.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Separator Line</description>
+				<type>image</type>
+				<id>1</id>
+				<posX>1140</posX>
+				<posY>787</posY>
+				<width>592</width>
+				<height>6</height>
+				<texture>seperator.png</texture>
+				<colordiffuse>60ffffff</colordiffuse>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Trending Movies</description>
+        <type>facadeview</type>
+        <id>98302</id>
+        <control>
+          <type>filmstrip</type>
+					<dimColor>ffffffff</dimColor>
+          <id>98302</id>
+          <onup>98301</onup>
+					<ondown>98301</ondown>
+					<posX>210</posX>
+          <posY>795</posY>
+					<width>825</width>
+          <height>330</height>
+          <scrollOffset>0</scrollOffset>
+          <itemWidth>192</itemWidth>
+          <itemHeight>234</itemHeight>
+          <textureWidth>180</textureWidth>
+          <textureHeight>255</textureHeight>
+          <thumbWidth>175</thumbWidth>
+          <thumbHeight>250</thumbHeight>
+          <thumbPosX>4</thumbPosX>
+          <thumbPosY>4</thumbPosY>
+					<frame>mayacdborder3.png</frame>
+          <frameFocus>mayacdborder3_focus.png</frameFocus>
+					<showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <enableFocusZoom>no</enableFocusZoom>
+					<keepaspectratio>no</keepaspectratio>
+					<spinCanFocus>no</spinCanFocus>
+					<spinXOff>-2000</spinXOff>
+				  <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',98302))</onfocus>
+					<thumbs mask="Videothumbmask.png"></thumbs>
+					<thumbAnimation effect="zoom" start="100,100" end="105,105" time="200" tween="circle" ease="inout">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="105,105" end="100,100" time="200" tween="back" ease="inout">unfocus</thumbAnimation>
+          <animation effect="fade" time="250">WindowOpen</animation>
+          <animation effect="fade" time="300">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+        </control>
+      </control>
+			<control>
+				<description>Movie #1 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>817</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Movie.0.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #2 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>870</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Movie.1.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #3 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>922</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Movie.2.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #4 Title</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>990</posX>
+				<posY>975</posY>
+				<width>510</width>
+				<font>font12tc</font>
+				<textcolor>ffffffff</textcolor>
+				<label>#Trakt.Movie.3.Title</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #1 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>817</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Movie.0.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #2 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>870</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Movie.1.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #3 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>922</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Movie.2.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #4 Rating Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1500</posX>
+				<posY>975</posY>
+				<width>36</width>
+				<height>36</height>
+				<texture>#Trakt.Movie.3.Ratings.Icon.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #1 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>812</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.0.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #2 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>865</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.1.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #3 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>917</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.2.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #4 Rating</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1552</posX>
+				<posY>970</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.3.Ratings.Percentage%</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #1 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>810</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #2 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>862</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #3 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>915</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #4 Watching Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1650</posX>
+				<posY>967</posY>
+				<width>48</width>
+				<height>48</height>
+				<texture>traktActivityWatching.png</texture>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #1 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>812</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.0.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #2 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>865</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.1.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #3 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>917</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.2.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Movie #4 People Watching</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1702</posX>
+				<posY>970</posY>
+				<width>1260</width>
+				<font>font12</font>
+				<textcolor>fff0e68c</textcolor>
+				<label>#Trakt.Movie.3.Watchers</label>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+			<control>
+				<description>Update Animation</description>
+				<type>animation</type>
+				<id>98299</id>
+			  <posX>922</posX>
+			  <posY>82</posY>
+			  <width>80</width>
+			  <height>80</height>
+				<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+				<Duration>0:0:01.5</Duration>
+				<keepaspectratio>yes</keepaspectratio>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="300">WindowClose</animation>
+        <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+			</control>
+		</control>
+	</controls>
+</window>

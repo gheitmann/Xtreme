@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87258</id>
+  <defaultcontrol>98300</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <define>#header.image:trakt_logo.png</define>
+  <define>#header.label: </define>
+  <define>#selecteditem:#highlightedbutton</define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1081</height>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>33</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#currentmodule</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.layout,Standard)+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(4)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(99)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>33</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#currentmodule</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.layout,Fanart Oriented)+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(4)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(99)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>33</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#currentmodule</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>ff404040</textcolor>
+      <visible>string.equals(#skin.layout,Simple and Clean)+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(4)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(99)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>General Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">hover_trakt.png</texture>
+    </control>
+    <control>
+      <description>Background overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1083</height>
+      <texture>fanart_overlay.png</texture>
+      <shouldCache>true</shouldCache>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Trakt is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+		<import>Trakt.Dashboard.xml</import>
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>Control.HasFocus(98300)|Control.HasFocus(98301)|Control.HasFocus(98302)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>159</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <width>412</width>
+      <height>1350</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>540</width>
+        <height>1080</height>
+        <texture>Backslide3.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(98300)+!Control.HasFocus(98301)+!Control.HasFocus(98302)</visible>
+				<animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+				<animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        <visible>!Control.HasFocus(98300)+!Control.HasFocus(98301)+!Control.HasFocus(98302)</visible>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>25</posX>
+      <posY>181</posY>
+      <visible>!Control.HasFocus(98300)+!Control.HasFocus(98301)+!Control.HasFocus(98302)</visible>
+			<animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+      <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+		  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+      <layout>StackLayout(1, Vertical, true)</layout>
+      <control>
+        <description>User Profile</description>
+        <type>button</type>
+        <id>9</id>
+        <width>470</width>
+        <label>#Trakt.Translation.Profile.Label</label>
+        <hyperlink>87400</hyperlink>
+        <onup>215</onup>
+        <ondown>2</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Calendar</description>
+        <type>button</type>
+        <id>2</id>
+        <width>460</width>
+        <label>#Trakt.Translation.Calendar.Label</label>
+				<hyperlink>87259</hyperlink>
+        <font>font14b</font>
+				<onup>9</onup>
+				<ondown>3</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Network</description>
+        <type>button</type>
+        <id>3</id>
+        <width>460</width>
+				<hyperlink>87283</hyperlink>
+        <label>#Trakt.Translation.Network.Label</label>
+        <font>font14b</font>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>TV Series</description>
+        <type>button</type>
+        <id>4</id>
+        <width>460</width>
+        <hyperlink>87500</hyperlink>
+        <label>#Trakt.Translation.TVShows.Label</label>
+        <font>font14b</font>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Movies</description>
+        <type>button</type>
+        <id>5</id>
+        <width>460</width>
+        <hyperlink>87501</hyperlink>
+        <label>#Trakt.Translation.Movies.Label</label>
+        <font>font14b</font>
+        <onup>4</onup>
+        <ondown>7</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+			<control>
+        <description>Lists</description>
+        <type>button</type>
+        <id>7</id>
+        <width>460</width>
+        <hyperlink>87502</hyperlink>
+        <label>#Trakt.Translation.Lists.Label</label>
+        <font>font14b</font>
+        <onup>5</onup>
+        <ondown>8</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Search</description>
+        <type>button</type>
+        <id>8</id>
+        <width>460</width>
+        <label>#Trakt.Translation.Search.Label</label>
+        <hyperlink>874001</hyperlink>
+        <font>font14b</font>
+				<onup>7</onup>
+				<ondown>10</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Settings</description>
+        <type>button</type>
+        <id>10</id>
+        <width>460</width>
+        <label>#Trakt.Translation.Settings.Label</label>
+				<hyperlink>87271</hyperlink>
+        <font>font14b</font>
+				<onup>8</onup>
+        <ondown>99</ondown>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>MPEIUPDATE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+        <type>button</type>
+        <id>99</id>
+        <width>470</width>
+        <label>#MPEI.Translation.Update.Label</label>
+				<ondown>9</ondown>
+        <onup>10</onup>
+        <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate, true)</visible>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+        <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+        <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+      </control>
+     </control>
+        <control>
+         <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>45</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+          <visible>!Control.HasFocus(98300)+!Control.HasFocus(98301)+!Control.HasFocus(98302)</visible>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			    <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        </control>
+		</control>
+   </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal3.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+		
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
+
+    <control>
+      <description>Update Indicator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>427</posX>
+      <posY>7</posY>
+      <width>54</width>
+      <height>54</height>
+      <texture>isupdate.png</texture>
+      <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate, true)+!skin.hassetting(#skin.fanart.layout)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Update Indicator (fanart layout)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>397</posX>
+      <posY>3</posY>
+      <width>54</width>
+      <height>54</height>
+      <texture>isupdate.png</texture>
+      <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate, true)+skin.hassetting(#skin.fanart.layout)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

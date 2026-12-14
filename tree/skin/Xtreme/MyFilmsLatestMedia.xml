@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--     *******************************************************************************************  -->
+    <!--     *************************   RECENTLY ADDED - MyFilms   ****************************  -->
+    <!--     *******************************************************************************************  -->
+	<control>
+		<description>Recently Added group</description>
+		<type>group</type>
+		<dimColor>FFFFFFFF</dimColor>
+		<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="100">WindowClose</animation>
+	  <visible>Control.isvisible(40)+[string.equals(#latestMediaHandler.myfilms.latest1.title)|string.equals(#latestMediaHandler.myfilms.latest2.title)|string.equals(#latestMediaHandler.myfilms.latest3.title)]</visible>
+		<control Style="BasicHomeFade">
+		  <description>Updates label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>425</posX>
+		  <posY>875</posY>
+		  <width>685</width>
+		  <label>#(L(4558)):</label>
+		  <align>left</align>
+		  <font>font13</font>
+		  <visible>Control.isvisible(40)+plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)</visible>
+		  <textcolor>khaki</textcolor>
+		</control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>320</posX>
+      <posY>920</posY>
+      <width>750</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+		  <visible>Control.isvisible(40)+plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)</visible>
+    </control>
+		<control Style="BasicHomeFade">
+		  <description>MyFilms Latest Title 1</description>
+		  <type>fadelabel</type>
+		  <id>0</id>
+		  <posX>425</posX>
+		  <posY>920</posY>
+		  <width>685</width>
+		  <label>#latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year) - #latestMediaHandler.myfilms.latest1.runtime #myfilms.db.length.unit</label>
+		  <align>left</align>
+		  <font>font12</font>
+		  <visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+string.equals(#latestMediaHandler.myfilms.latest1.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>MyFilms Latest Title 2</description>
+		  <type>fadelabel</type>
+		  <id>0</id>
+		  <posX>425</posX>
+		  <posY>960</posY>
+		  <width>685</width>
+		  <label>#latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year) - #latestMediaHandler.myfilms.latest2.runtime #myfilms.db.length.unit</label>
+		  <align>left</align>
+		  <font>font12</font>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest2.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>MyFilms Latest Title 3</description>
+		  <type>fadelabel</type>
+		  <id>0</id>
+		  <posX>425</posX>
+		  <posY>1001</posY>
+		  <width>685</width>
+		  <label>#latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year) - #latestMediaHandler.myfilms.latest3.runtime #myfilms.db.length.unit</label>
+		  <align>left</align>
+		  <font>font12</font>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest3.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Missing Cover1</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">MyFilms\myfilms_latest_nocover.png</texture>
+		  <shouldCache>true</shouldCache>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Cover1</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>35</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">#latestMediaHandler.myfilms.latest1.poster</texture>
+		  <shouldCache>true</shouldCache>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Frame Cover 1</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture>Videothumbframe.png</texture>
+		  <align>left</align>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+    <control Style="BasicHomeFade">
+		  <description>Missing Cover2</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>165</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">MyFilms\myfilms_latest_nocover.png</texture>		  
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest2.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Cover2</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>165</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">#latestMediaHandler.myfilms.latest2.poster</texture>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest2.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Overlay Cover 2</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>165</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture>Videothumbframe.png</texture>
+		  <align>left</align>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest2.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+    <control Style="BasicHomeFade">
+		  <description>Missing Cover3</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>295</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">MyFilms\myfilms_latest_nocover.png</texture>
+		  <shouldCache>true</shouldCache>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest3.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Cover3</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>295</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture mask="videothumbmask.png">#latestMediaHandler.myfilms.latest3.poster</texture>
+		  <shouldCache>true</shouldCache>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest3.title)</visible>
+		</control>
+		<control Style="BasicHomeFade">
+		  <description>Frame Cover 3</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>295</posX>
+		  <posY>875</posY>
+		  <width>120</width>
+		  <height>174</height>
+		  <texture>Videothumbframe.png</texture>
+		  <align>left</align>
+		  <visible>plugin.isenabled(MyFilms)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest3.title)</visible>
+		  <textcolor>ivory</textcolor>
+		</control>
+	</control>
+  </controls>
+</window>

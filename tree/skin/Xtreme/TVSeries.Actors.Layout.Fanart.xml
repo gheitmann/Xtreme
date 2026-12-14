@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    
+    <!-- Default Background -->
+    <control>
+      <description>Default Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#TVSeries.Current.Fanart</texture>
+    </control>
+    
+    <control>
+			<description>FanArt Overlay - List View</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>-3</posX>
+			<posY>225</posY>
+			<width>1926</width>
+			<height>1083</height>
+			<texture>mainoverlay.png</texture>
+			<visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible>
+		</control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+			<description>Actor Count</description>
+			<type>label</type>
+			<label>#itemcount #TVSeries.Translation.Actors.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>562</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+			<description>Actor Count filmstrip view</description>
+			<type>label</type>
+			<label>#itemcount #TVSeries.Translation.Actors.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>1005</posY>
+			<align>right</align>
+			<font>font13</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    
+    <control>
+			<description>Selected Item</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>529</posX>
+			<posY>559</posY>
+      <width>1275</width>
+			<label>#selecteditem</label>
+			<align>left</align>
+			<font>font16tc</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible>
+		</control>
+    <control>
+			<description>Selected Item</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>0</posX>
+      <posY>997</posY>
+      <width>1920</width>
+			<label>#selecteditem</label>
+			<align>center</align>
+			<font>font14tc</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>![facadeview.list|facadeview.smallicons|facadeview.largeicons]</visible>
+		</control>
+    
+    <!-- Facade -->
+		<control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1500,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1500,0">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>690</posX>
+          <posY>615</posY>
+          <height>450</height>
+          <width>1200</width>
+          <onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <scrollOffset>5</scrollOffset>
+          <PinIconWidth>22</PinIconWidth>
+          <PinIconHeight>22</PinIconHeight>
+          <PinIconXOff>85</PinIconXOff>
+          <PinIconYOff>19</PinIconYOff>
+          <itemWidth>33</itemWidth>
+          <itemHeight>48</itemHeight>
+          <IconXOff>18</IconXOff>
+          <IconYOff>6</IconYOff>
+          <textXOff>37</textXOff>
+          <textYOff>0</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>0</textYOff2>
+          <font>font14</font>
+          <font2>font10</font2>
+          <keepaspectratio>no</keepaspectratio>
+          <suffix>|</suffix>
+          <!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinPosX>1755</spinPosX>
+					<spinPosY>1012</spinPosY>
+        </control>
+        <control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<posX>67</posX>
+					<posY>540</posY>
+					<width>1875</width>
+					<height>600</height>
+          <onup>#Skin.Navi.Onup</onup>
+					<onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<thumbWidth>229</thumbWidth>
+					<thumbHeight>337</thumbHeight>
+					<itemWidth>256</itemWidth>
+					<itemHeight>354</itemHeight>
+					<scrollOffset>3</scrollOffset>
+          <thumbPosX>10</thumbPosX>
+          <thumbPosY>16</thumbPosY>
+          <imageFolder>mayacdborder.png</imageFolder>
+          <imageFolderFocus>mayacdborder.png</imageFolderFocus>
+          <textureWidth>249</textureWidth>
+          <textureHeight>354</textureHeight>
+          <font>font13</font>
+          <textYOff>1500</textYOff>
+					<showFolder>yes</showFolder>
+					<showBackGround>no</showBackGround>
+					<thumbs flipY="true" diffuse="Thumb_Mask.png"/>
+					<thumbAnimation effect="zoom" start="100,100" end="140,140" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="140,140" end="100,100" time="200">unfocus</thumbAnimation>
+          <!-- Spin Controls -->
+          <spinWidth>60</spinWidth>
+          <spinHeight>51</spinHeight>
+          <spinPosX>870</spinPosX>
+          <spinPosY>1017</spinPosY>
+          <spinAlign>center</spinAlign>
+          <spinColor>ffFFFFFF</spinColor>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>540</posX>
+          <posY>615</posY>
+          <width>1350</width>
+          <height>495</height>
+          <!-- Small Icons 0.66 aspect ratio -->
+          <itemWidth>150</itemWidth>
+          <itemHeight>217</itemHeight>
+          <textureWidth>150</textureWidth>
+          <textureHeight>216</textureHeight>
+          <thumbWidth>135</thumbWidth>
+          <thumbHeight>202</thumbHeight>
+          <thumbPosX>7</thumbPosX>
+          <thumbPosY>7</thumbPosY>
+          <!-- Large Icons 0.66 aspect ratio -->
+          <textureWidthBig>213</textureWidthBig>
+          <textureHeightBig>307</textureHeightBig>
+          <itemWidthBig>222</itemWidthBig>
+          <itemHeightBig>307</itemHeightBig>
+          <thumbWidthBig>195</thumbWidthBig>
+          <thumbHeightBig>285</thumbHeightBig>
+          <thumbPosXBig>9</thumbPosXBig>
+          <thumbPosYBig>9</thumbPosYBig>
+          <unfocusedAlpha>150</unfocusedAlpha>
+          <imageFolderFocus>thumbborder5.png</imageFolderFocus>
+          <font>font14</font>
+          <suffix>|</suffix>
+          <thumbZoom>yes</thumbZoom>
+          <enableFocusZoom>no</enableFocusZoom>
+          <textXOff>0</textXOff>
+          <textYOff>1500</textYOff>
+          <!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinPosX>1755</spinPosX>
+					<spinPosY>1012</spinPosY>
+        </control>
+      </control>
+    </control>
+    
+    <control>
+      <description>Actor Image BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel1.png</texture>
+      <posX>55</posX>
+      <posY>340</posY>
+      <width>457</width>
+      <height>672</height>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+		<control>
+      <description>Actor Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>75</posX>
+      <posY>360</posY>
+      <height>630</height>
+      <width>420</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)</visible>
+    </control>
+  </controls>
+</window>

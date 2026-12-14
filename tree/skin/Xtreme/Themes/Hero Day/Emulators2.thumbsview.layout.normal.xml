@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file contains the thumbs view for normal layout-->
+<window>
+  <controls>
+    <!-- Game Details -->
+    <control>
+      <description>Game Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>365</posY>
+      <width>1880</width>
+      <font>font16tc</font>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Company</description>
+      <type>label</type>
+      <label>#Emulators2.CurrentItem.company</label>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>400</posY>
+      <width>750</width>
+      <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>4</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <!-- Star Rating -->
+    <control>
+      <type>image</type>
+      <id>1001</id>
+      <posX>30</posX>
+      <posY>448</posY>
+      <width>322</width>
+      <height>33</height>
+      <align>left</align>
+      <texture>star#Emulators2.CurrentItem.grade.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Emulators2.CurrentItem.grade,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#Emulators2.CurrentItem.grade / 10</label>
+      <posX>375</posX>
+      <posY>444</posY>
+      <width>540</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Emulators2.CurrentItem.grade,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>485</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>650</posX>
+			<posY>415</posY>
+      <width>1400</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>490</posY>
+      <width>750</width>
+      <height>420</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.66</lineSpacing>
+      <label>#Emulators2.CurrentItem.description</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>915</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>650</posX>
+			<posY>1015</posY>
+      <width>1400</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Disc Label</description>
+      <type>label</type>
+      <label>#Emulators2.Label.disc:</label>
+      <posX>30</posX>
+      <posY>922</posY>
+      <width>310</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Emulators2.CurrentItem.totaldiscs,0)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Disc</description>
+      <id>1003</id>
+      <type>label</type>
+      <label>#Emulators2.CurrentItem.currentdisc / #Emulators2.CurrentItem.totaldiscs</label>
+      <posX>370</posX>
+      <posY>920</posY>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Emulators2.CurrentItem.totaldiscs,0)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Year Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Emulators2.Label.year:</label>
+      <posX>30</posX>
+      <posY>957</posY>
+      <width>310</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+[string.contains(#Emulators2.CurrentItem.isgame,yes)|string.contains(#Emulators2.CurrentItem.isemulator,yes]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year</description>
+      <id>1004</id>
+      <type>label</type>
+      <label>#Emulators2.CurrentItem.year</label>
+      <posX>370</posX>
+      <posY>955</posY>
+      <width>300</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year n/a</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>370</posX>
+      <posY>955</posY>
+      <width>300</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)+string.equals(#Emulators2.CurrentItem.year,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Last Played Label</description>
+      <type>label</type>
+      <label>#Emulators2.Label.lastplayed:</label>
+      <posX>30</posX>
+      <posY>992</posY>
+      <width>310</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Last Played</description>
+      <id>1006</id>
+      <type>label</type>
+      <label>#Emulators2.CurrentItem.latestplaydate</label>
+      <posX>370</posX>
+      <posY>990</posY>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Genre Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Emulators2.Label.genre:</label>
+      <posX>30</posX>
+      <posY>1027</posY>
+      <width>310</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Genre</description>
+      <id>1005</id>
+      <type>fadelabel</type>
+      <label>#Emulators2.CurrentItem.genre</label>
+      <posX>370</posX>
+      <posY>1025</posY>
+      <width>700</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Genre n/a</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>370</posX>
+      <posY>1025</posY>
+      <width>300</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)+string.equals(#Emulators2.CurrentItem.genre,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Goodmerge Image</description>
+      <type>image</type>
+      <id>0</id>
+      <width>72</width>
+      <height>72</height>
+      <posX>1800</posX>
+      <posY>340</posY>
+      <texture>Emulators2_goodmerge.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.goodmerge,yes)+!string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>Goodmerge/Favourite Image</description>
+      <type>image</type>
+      <id>0</id>
+      <width>72</width>
+      <height>72</height>
+      <posX>1710</posX>
+      <posY>340</posY>
+      <texture>Emulators2_goodmerge.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.goodmerge,yes)+string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>Favourite Image</description>
+      <type>image</type>
+      <id>0</id>
+      <width>72</width>
+      <height>72</height>
+      <posX>1800</posX>
+      <posY>340</posY>
+      <texture>Emulators2_favourite.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+  </controls>
+</window>

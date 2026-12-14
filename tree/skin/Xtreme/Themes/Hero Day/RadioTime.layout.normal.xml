@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Header Label</description>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>Radio Time</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <id>51</id>
+      <description>Station Logo</description>
+      <type>image</type>
+      <posX>151</posX>
+      <posY>157</posY>
+      <width>532</width>
+      <height>367</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <align>center</align>
+      <valign>top</valign>
+      <texture>-</texture>
+      <visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible> 
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>142</posX>
+      <posY>142</posY>
+      <width>562</width>
+      <height>375</height>
+      <texture mask="Picturethumbmask.png">Picturethumbframe.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+control.hasthumb(51)</visible> 
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>45</posX>
+      <posY>390</posY>
+      <width>750</width>
+      <height>379</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Radio_xt.png</texture>
+      <visible>[facadeview.list|facadeview.album|facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Meta label</description>
+      <type>fadelabel</type>
+      <id>47</id>
+      <posX>45</posX>
+      <posY>780</posY>
+      <width>750</width>
+      <label>#RadioTime.Selected.Subtext</label>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible> 
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Meta label</description>
+      <type>fadelabel</type>
+      <id>47</id>
+      <posX>45</posX>
+      <posY>810</posY>
+      <width>750</width>
+      <label>#RadioTime.Selected.NowPlaying</label>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible> 
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Meta label</description>
+      <type>fadelabel</type>
+      <id>47</id>
+      <posX>855</posX>
+      <posY>330</posY>
+      <width>1035</width>
+      <label>#selecteditem</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Meta label</description>
+      <type>fadelabel</type>
+      <id>47</id>
+      <posX>855</posX>
+      <posY>375</posY>
+      <width>532</width>
+      <label>#RadioTime.Selected.Format</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Meta label</description>
+      <type>fadelabel</type>
+      <id>47</id>
+      <posX>855</posX>
+      <posY>367</posY>
+      <width>532</width>
+      <label>#RadioTime.Selected.Format</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>81</id>
+      <description>Existent Rating2</description>
+      <type>imagelist</type>
+      <visible>no</visible>
+      <posX>1710</posX>
+      <posY>375</posY>
+      <width>213</width>
+      <height>60</height>
+      <textureHeight>37</textureHeight>
+      <textureWidth>37</textureWidth>
+      <percentage>#RadioTime.Selected.Reliability</percentage>
+      <imagesToDraw>5</imagesToDraw>
+      <orientation>HORIZONTAL</orientation>
+      <align>LEFT</align>
+      <subitems>
+          <subitem>greystar.png</subitem>
+          <subitem>stargood.png</subitem>
+      </subitems>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    <control>
+      <id>81</id>
+      <description>Existent Rating2</description>
+      <type>imagelist</type>
+      <visible>no</visible>
+      <posX>1710</posX>
+      <posY>370</posY>
+      <width>213</width>
+      <height>60</height>
+      <textureHeight>37</textureHeight>
+      <textureWidth>37</textureWidth>
+      <percentage>#RadioTime.Selected.Reliability</percentage>
+      <imagesToDraw>5</imagesToDraw>
+      <orientation>HORIZONTAL</orientation>
+      <align>LEFT</align>
+      <subitems>
+          <subitem>greystar.png</subitem>
+          <subitem>stargood.png</subitem>
+      </subitems>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>720</posX>
+	  <posY>415</posY>
+    <width>1200</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.list</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>720</posX>
+	  <posY>405</posY>
+    <width>1200</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.smallicons|facadeview.largeicons</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>720</posX>
+	  <posY>970</posY>
+    <width>1200</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.list</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>720</posX>
+	  <posY>1020</posY>
+    <width>1200</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.smallicons</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>Separator</description>
+    <type>image</type>
+    <id>0</id>
+	  <posX>720</posX>
+	  <posY>1010</posY>
+    <width>1200</width>
+    <height>4</height>
+    <texture>seperator.png</texture>
+    <visible>facadeview.largeicons</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+  </controls>
+</window>

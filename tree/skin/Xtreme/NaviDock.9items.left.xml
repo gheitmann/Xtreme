@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--            :: HIDDEN MENU ::            -->
+<window>
+	<controls>
+		<control>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>65</posY>
+			<width>100</width>
+			<height>830</height>
+			<texture>Action_NaviDock_left.png</texture>
+			<colorDiffuse>fffffffff</colorDiffuse>
+			<!--visible>control.isvisible(50)|control.isvisible(51)</visible-->
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>3</defaultcontrol>
+		  <onexit>50</onexit>
+		  <buttonX>0</buttonX>
+		  <buttonY>0</buttonY>
+		  <buttonwidth>144</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+		  <width>852</width>
+		  <height>1350</height>
+		  <dimColor>00ffffff</dimColor>
+			<control>
+				<type>image</type>
+				<posX>0</posX>
+				<posY>0</posY>
+				<width>1620</width>
+				<height>1080</height>
+				<texture>NaviBack_left.png</texture>
+				<colorDiffuse>0x90fffff</colorDiffuse>
+				<!--visible>[!Control.HasFocus(50)+control.isvisible(50)]|[!Control.HasFocus(51)+control.isvisible(51)]</visible-->
+	      <animation effect="fade" time="250" reversible="false">visible</animation>
+        <animation effect="fade" time="250" reversible="false">hidden</animation>
+			  <animation effect="fade" time="250">WindowOpen</animation>
+			  <animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+        <animation effect="slide" time="200" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="200" end="-550,0" reversible="false">hidden</animation>
+        <animation effect="slide" time="200" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="200" end="-550,0" reversible="false">WindowClose</animation>
+				<!--visible>[!Control.HasFocus(50)+control.isvisible(50)]|[!Control.HasFocus(51)+control.isvisible(51)]</visible-->
+			  <control>
+				  <type>image</type>
+				  <posX>0</posX>
+				  <posY>0</posY>
+				  <width>130</width>
+				  <height>1080</height>
+				  <texture>NaviDock_left.png</texture>
+				  <colorDiffuse>fffffffff</colorDiffuse>
+					<visible>!Control.HasFocus(50)|!Control.HasFocus(51)</visible>
+	        <animation effect="slide" time="200" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="200" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="200" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="200" end="-550,0" reversible="false">WindowClose</animation>
+			  </control>
+				<control>
+					<description>button group</description>
+					<type>group</type>
+	        <animation effect="slide" time="200" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="200" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="200" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="200" end="-550,0" reversible="false">WindowClose</animation>
+					<posX>50</posX>
+					<posY>30</posY>
+					<width>160</width>
+          <height>1080</height>
+          <layout>StackLayout(10,Vertical,true)</layout>
+					<visible>!Control.HasFocus(50)|!Control.HasFocus(51)</visible>
+					<control>
+						<description>BasicHome</description>
+						<type>button</type>
+						<id>99000</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textpadding>10</textpadding>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>35</hyperlink>
+		        <textureFocus>icons\Home.png</textureFocus>
+		        <textureNoFocus colorKey="0x60FFFFFF">icons\Home.png</textureNoFocus>
+            <dimColor>0x60ffffff</dimColor>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>215</onup>
+						<ondown>99001</ondown>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 1 Hyperlink</description>
+						<type>button</type>
+						<id>99001</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item1.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item1.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item1.Icon</textureNoFocus>
+            <dimColor>20ffffff</dimColor>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99000</onup>
+						<ondown>99002</ondown>
+						<visible>!control.hastext(101001)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 2 Hyperlink</description>
+						<type>button</type>
+						<id>99002</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item2.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item2.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item2.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99001</onup>
+						<ondown>99003</ondown>
+						<visible>!control.hastext(101002)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 3 Hyperlink</description>
+						<type>button</type>
+						<id>99003</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item3.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item3.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item3.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99002</onup>
+						<ondown>99004</ondown>
+						<visible>!control.hastext(101003)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 4 Hyperlink</description>
+						<type>button</type>
+						<id>99004</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item4.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item4.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item4.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99003</onup>
+						<ondown>99005</ondown>
+						<visible>!control.hastext(101004)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 5 Hyperlink</description>
+						<type>button</type>
+						<id>99005</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item5.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item5.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item5.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99004</onup>
+						<ondown>99006</ondown>
+						<visible>!control.hastext(101005)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 6 Hyperlink</description>
+						<type>button</type>
+						<id>99006</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item6.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item6.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item6.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99005</onup>
+						<ondown>99007</ondown>
+						<visible>[string.equals(#skin.CustomMenu.Items.Count,6)|string.equals(#skin.CustomMenu.Items.Count,7)|string.equals(#skin.CustomMenu.Items.Count,8)|string.equals(#skin.CustomMenu.Items.Count,9)|string.equals(#skin.CustomMenu.Items.Count,10)]+!control.hastext(101006)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 7 Hyperlink</description>
+						<type>button</type>
+						<id>99007</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item7.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item7.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item7.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99006</onup>
+						<ondown>99008</ondown>
+						<visible>[string.equals(#skin.CustomMenu.Items.Count,7)|string.equals(#skin.CustomMenu.Items.Count,8)|string.equals(#skin.CustomMenu.Items.Count,9)|string.equals(#skin.CustomMenu.Items.Count,10)]+!control.hastext(101007)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 8 Hyperlink</description>
+						<type>button</type>
+						<id>99008</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item8.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item8.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item8.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99007</onup>
+						<ondown>99009</ondown>
+						<visible>[string.equals(#skin.CustomMenu.Items.Count,8)|string.equals(#skin.CustomMenu.Items.Count,9)|string.equals(#skin.CustomMenu.Items.Count,10)]+!control.hastext(101008)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Item 9 Hyperlink</description>
+						<type>button</type>
+						<id>99009</id>
+						<width>90</width>
+						<height>90</height>
+		        <font>font14tc</font>
+		        <textXOff>-200</textXOff>
+		        <textYOff>0</textYOff>
+		        <textalign>center</textalign>
+		        <textcolorNoFocus>darkgrey</textcolorNoFocus>
+            <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.Hyperlink))</hyperlink>
+            <hyperlinkParameter>#skin.CustomMenu.Items.Item9.HyperlinkParameter</hyperlinkParameter>
+		        <textureFocus>#skin.CustomMenu.Items.Item9.Icon</textureFocus>
+		        <textureNoFocus>#skin.CustomMenu.Items.Item9.Icon</textureNoFocus>
+            <onright>#skin.NaviBack</onright>
+						<onleft>#skin.NaviBack</onleft>
+						<onup>99008</onup>
+						<ondown>99000</ondown>
+						<visible>[string.equals(#skin.CustomMenu.Items.Count,9)|string.equals(#skin.CustomMenu.Items.Count,10)]+!control.hastext(101009)</visible>
+            <animation effect="zoom" start="100,100" end="140,140" time="50">focus</animation>
+            <animation effect="zoom" start="140,140" end="100,100" time="0">unfocus</animation>
+					</control>
+				</control>
+		  </control>
+      <control>
+        <description>Item0 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>50</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>Home</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99000)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item1 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>150</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item1.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99001)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item2 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>250</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item2.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99002)+!control.hastext(101001)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item2 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>150</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item2.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99002)+control.hastext(101001)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item3 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>350</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item3.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99003)+!control.hastext(101001)+!control.hastext(101002)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item3 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>250</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item3.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99003)+[control.hastext(101001)|control.hastext(101002)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item4 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>450</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item4.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99004)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item4 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>350</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item4.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99004)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item5 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>550</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item5.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99005)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)+!control.hastext(101004)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item5 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>450</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item5.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99005)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)|control.hastext(101004)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item6 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>650</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item6.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99006)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)+!control.hastext(101004)+!control.hastext(101005)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item6 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>550</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item6.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99006)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)|control.hastext(101004)|control.hastext(101005)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item7 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>750</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item7.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99007)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)+!control.hastext(101004)+!control.hastext(101005)+!control.hastext(101006)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item7 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>650</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item7.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99007)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)|control.hastext(101004)|control.hastext(101005)|control.hastext(101006)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item8 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>850</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item8.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99008)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)+!control.hastext(101004)+!control.hastext(101005)+!control.hastext(101006)+!control.hastext(101007)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item8 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>750</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item8.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99008)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)|control.hastext(101004)|control.hastext(101005)|control.hastext(101006)|control.hastext(101007)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item9 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>950</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item9.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99009)+!control.hastext(101001)+!control.hastext(101002)+!control.hastext(101003)+!control.hastext(101004)+!control.hastext(101005)+!control.hastext(101006)+!control.hastext(101007)+!control.hastext(101008)</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+      <control>
+        <description>Item9 Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>180</posX>
+        <posY>850</posY>
+        <width>400</width>
+        <height>20</height>
+        <align>left</align>
+        <font>font20tc</font>
+			  <label>#skin.CustomMenu.Items.Item9.Caption</label>
+        <visible allowhiddenfocus="true">Control.HasFocus(99009)+[control.hastext(101001)|control.hastext(101002)|control.hastext(101003)|control.hastext(101004)|control.hastext(101005)|control.hastext(101006)|control.hastext(101007)|control.hastext(101008)]</visible>
+        <animation effect="fade" time="50">WindowClose</animation>
+        <animation effect="fade" time="400">Visible</animation>
+      </control>
+		</control>
+	</controls>
+</window>

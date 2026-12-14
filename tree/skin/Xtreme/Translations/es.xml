@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<strings>
+	<!--<string Field="ExampleTranslation">Example of translated string</string>-->
+	<!--<string Field="ExampleTranslationFromMediaPortal">874</string>-->
+
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="AllMovies">Todas las películas</string>
+
+	<!-- B -->
+	<string Field="BasicHomeSettings">Configuración Menú Básico...</string>
+	<string Field="BasicHomeMenuType">Tipo Menú Básico:</string>
+	<string Field="BigAnalogClock">Reloj grande en Menú Básico:</string>
+	<string Field="BigAnalogClockLabel">Seleccionar reloj grande analógico en el Menú Básico</string>
+	<string Field="BasicHomeBigClockType">Tipo de Reloj grande en BasicHome:</string>
+	<string Field="BasicHomeBigClockTypeLabel">Seleccione el tipo de reloj grande</string>
+
+	<!-- C -->
+	<string Field="CDRotationMyMusic">Animación rotación cd en Mi Música</string>
+	<string Field="CDRotationMyVideos">Animación rotación cd en Mis Videos</string>
+	<string Field="CDRotationMovingPicture">Animación rotación cd en Moving Pictures</string>
+	<string Field="CDRotationTVSeries">Animación rotación cd en Series TV</string>
+	<string Field="CDRotationMyFilms">Animación rotación cd en Mis Films</string>
+	<string Field="ChooseBasicHomeMenu">Seleccionar tipo de Menú</string>
+	<string Field="ChooseTVGuideRows">Seleccionar nº de  filas en la guia de TV</string>
+	<string Field="ChooseTVMiniGuideRows">Seleccionar nº de filas en la mini guía de TV</string>
+	<string Field="ChooseRadioGuideRows">Seleccionar nº de filas en la guia radio</string>
+	<string Field="ChooseMoviesPlugin">Seleccionar plugin para Películas</string>
+	<string Field="ChooseWeatherPlugin">Seleccionar plugin para el Tiempo</string>
+	<string Field="ChooseLatestAddedPosition">Seleccionar posición Añadido recientemente</string>
+	<string Field="ChooseTVSeriesWBLayout">Seleccionar Series TV banderas de ancho diseño</string>
+	<string Field="ChooseTVSeriesSeriesImage">Tipo de gráficos a utilizar para la Serie</string>
+	<string Field="ChooseTVSeriesSeasonImage">Tipo de gráficos a utilizar para las Temporadas</string>
+
+	<!-- D -->
+	<string Field="DigitalClocksTimeFormat">Formato de hora para relojes digitales</string>
+	<string Field="DigitalClocksTimeFormatLabel">Formato de hora preferida para relojes digitales</string>
+
+	<!-- E -->
+	<string Field="ExitShutdownMenu">Menú de Apagar/Salir</string>
+
+	<!-- F -->
+	<string Field="FanartLayout">Fanart orientada diseño</string>
+	<string Field="FanartHandlerBackdrops">Fanart Handler fondos en BasicHome</string>
+
+	<!-- G -->
+	<string Field="GeneralSettings">Configuración General Xtreme...</string>
+
+	<!-- H -->
+	<string Field="HydeTopbar">Ocultar barra superior</string>
+	<string Field="HydeNaviDock">Ocultar muelle de navegación</string>
+
+	<!-- I -->
+
+	<!-- J -->
+
+	<!-- K -->
+
+	<!-- L -->
+	<string Field="LatestAddedVisibility">Configuración de visibilidad en media...</string>
+	<string Field="LatestAddedPictures">Fotos recientes</string>
+	<string Field="LatestAddedMusics">Música reciente</string>
+	<string Field="LatestAddedVideos">Vídeos recientes</string>
+	<string Field="LatestAddedMovies">Películas recientes</string>
+	<string Field="LatestAddedSeries">Series de TV recientes</string>
+	<string Field="LatestAddedOverlayPosition">Posición Añadido recientemente</string>
+
+	<!-- M -->
+	<string Field="MoviesPlugin">Películas Plugin:</string>
+
+	<!-- N -->
+<string Field="NotAvailableProvider">No disponible para este Proveedor</string>
+
+	<!-- O -->
+	<string Field="OtherSettings">Otras configuraciones...</string>
+	<string Field="OnlineVideos">Videos en línea</string>
+
+	<!-- P -->
+
+	<!-- Q -->
+
+	<!-- R -->
+	<string Field="RadioGuideWith">Guía de Radio con...</string>
+	<string Field="RoundedMenuBack">Fondo de menú redondeado</string>
+
+	<!-- S -->
+	<string Field="SystemRestart">Reiniciar Sistema</string>
+	<string Field="ShowTopLeftAnaClock">Mostrar el reloj en la parte superior izquierda</string>
+	<string Field="ShowTopRightWClock">Mostrar el reloj-meteo en la parte superior derecha</string>
+	<string Field="ShowContextLabels">Mostrar etiquetas de contexto</string>
+	<string Field="ShowNowPlayingOverlay">Mostrar panel de reproducción</string>
+	<string Field="SwitchToBasicMenu">Ir al menú BasicHome</string>
+	<string Field="SwitchToClassicMenu">Ir al menú Clásico</string>
+
+	<!-- T -->
+	<string Field="ToprightWeatherClock">Reloj en la parte superior derecha:</string>
+	<string Field="ToprightWeatherClockLabel">Seleccionar reloj-meteo en la parte superior derecha</string>
+	<string Field="TopleftAnalogClock">Reloj en la parte superior izquierda:</string>
+	<string Field="TopleftAnalogClockLabel">Seleccionar reloj analógico en la parte superior izquierda</string>
+	<string Field="TransparentTopbar">Barra superior transparente</string>
+	<string Field="TransparentTopbarBackdrop">Fondo barra superior transparente</string>
+	<string Field="TVSettings">Configuración TV...</string>
+	<string Field="TVGuideWith">Guia TV con...</string>
+	<string Field="TVMiniGuideWith">Mini Guia TV con...</string>
+	<string Field="TVSeriesWideBannerLayout">Series TV banderas de ancho diseño...</string>
+	<string Field="TVSeriesSeriesImage">Series TV: utilizar para las Serie...</string>
+	<string Field="TVSeriesSeasonImage">Series TV: utilizar para las Temporadas...</string>
+
+	<!-- U -->
+	<string Field="SmallerFontForBasicHome">Usar fuentes pequeñas en Menú Básico</string>
+	<string Field="UnWatched">Para ver</string>
+	<string Field="UseCdartMyVideos">Utilizar CDArt/ClearArt en Mis Videos</string>
+	<string Field="UseCdartMyMusic">Utilizar CDArt/ClearArt en Mi Música</string>
+	<string Field="UseCdartTVSeries">Use CDArt/Clear Art in TV Series</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="WeatherForecastBackdrop">Previsión del tiempo con el fondo en BasicHome</string>
+	<string Field="WeatherRelatedBackgrounds">Fondos relacionados con el clima en BasicHome</string>
+	<string Field="WeatherPlugin">Plugin principal del Tiempo:</string>
+
+	<!-- X -->
+
+	<!-- Y -->
+
+	<!-- Z -->
+
+</strings>

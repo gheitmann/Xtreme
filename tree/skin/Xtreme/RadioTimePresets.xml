@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>25653</id>
+  <defaultcontrol>101</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.image:radiotime_logo.png</define>
+  <define>#header.label: </define>
+  <autohidetopbar>no</autohidetopbar>
+    <controls>
+    <control>
+      <type>image</type>
+      <description>BG</description>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>backgroundthumbsview.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+    </control>
+    <control>
+      <description>Back Panel</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>-60</posX>
+      <posY>45</posY>
+      <width>2092</width>
+      <height>757</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2e.png</texture>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <control>
+      <type>label</type>
+      <description>Header Label</description>
+      <id>1</id>
+      <posX>187</posX>
+      <posY>37</posY>
+      <width>300</width>
+      <height>30</height>
+      <label>#RadioTime.Translation.Presets.Label</label>
+      <font>font16</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <id>101</id>
+      <type>button</type>
+      <onright>106</onright>
+      <ondown>102</ondown>
+      <posX>270</posX>
+      <posY>240</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.1.Name</label>
+    </control>
+    <control>
+      <id>102</id>
+      <type>button</type>
+      <onright>107</onright>
+      <onup>101</onup>
+      <ondown>103</ondown>
+      <posX>195</posX>
+      <posY>330</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.2.Name</label>
+    </control>
+    <control>
+      <id>103</id>
+      <type>button</type>
+      <onright>108</onright>
+      <onup>102</onup>
+      <ondown>104</ondown>
+      <posX>120</posX>
+      <posY>420</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.3.Name</label>
+    </control>
+    <control>
+      <id>104</id>
+      <type>button</type>
+      <onright>109</onright>
+      <onup>103</onup>
+      <ondown>105</ondown>
+      <posX>195</posX>
+      <posY>510</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.4.Name</label>
+    </control>
+    <control>
+      <id>105</id>
+      <type>button</type>
+      <onright>110</onright>
+      <onup>104</onup>
+      <ondown>106</ondown>
+      <posX>270</posX>
+      <posY>600</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.5.Name</label>
+    </control>
+    <control>
+      <id>106</id>
+      <type>button</type>
+      <onleft>101</onleft>
+      <onup>105</onup>
+      <ondown>107</ondown>
+      <posX>1095</posX>
+      <posY>240</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.6.Name</label>
+    </control>
+    <control>
+      <id>107</id>
+      <type>button</type>
+      <onleft>102</onleft>
+      <onup>106</onup>
+      <ondown>108</ondown>
+      <posX>1170</posX>
+      <posY>330</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.7.Name</label>
+    </control>
+    <control>
+      <id>108</id>
+      <type>button</type>
+      <onleft>103</onleft>
+      <onup>107</onup>
+      <ondown>109</ondown>
+      <posX>1245</posX>
+      <posY>420</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.8.Name</label>
+    </control>
+    <control>
+      <id>109</id>
+      <type>button</type>
+      <onleft>104</onleft>
+      <onup>108</onup>
+      <ondown>110</ondown>
+      <posX>1170</posX>
+      <posY>510</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.9.Name</label>
+    </control>
+    <control>
+      <id>110</id>
+      <type>button</type>
+      <onleft>105</onleft>
+      <onup>109</onup>
+      <ondown>2</ondown>
+      <posX>1095</posX>
+      <posY>600</posY>
+      <width>525</width>
+      <label>#RadioTime.Presets.10.Name</label>
+    </control>
+    <control>
+      <type>image</type>
+      <posX>778</posX>
+      <posY>331</posY>
+      <width>396</width>
+      <height>241</height>
+      <texture>#RadioTime.Selected.Logo</texture>
+    </control>
+
+    <control>
+      <description>Back Panel 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1305</posX>
+      <posY>795</posY>
+      <width>495</width>
+      <height>217</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">OSD_background3.png</texture>
+    </control>
+    <control>
+      <id>2</id>
+      <type>button</type>
+      <onup>110</onup>
+      <ondown>3</ondown>
+      <posX>1342</posX>
+      <posY>832</posY>
+      <label>#RadioTime.Translation.Home.Label</label>
+    </control>
+    <control>
+      <id>3</id>
+      <type>button</type>
+      <onup>2</onup>
+      <ondown>101</ondown>
+      <posX>1342</posX>
+      <posY>915</posY>
+      <label>#RadioTime.Translation.Folders.Label</label>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <posX>987</posX>
+      <posY>160</posY>
+      <width>727</width>
+      <align>center</align>
+      <label>#RadioTime.Presets.Folder.Name</label>
+    </control>
+   </controls>
+</window>

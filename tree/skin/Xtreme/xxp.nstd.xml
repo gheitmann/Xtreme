@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder for MediaPortal 1.39: the upstream Xtreme 1.9 package does not
+     contain this file although three windows import it. An empty control list
+     keeps the import valid without changing the layout. -->
+<controls>
+</controls>

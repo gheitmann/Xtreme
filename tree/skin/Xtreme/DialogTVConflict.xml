@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+	<id>2017</id>
+	<defaultcontrol>11</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>2049</width>
+			<height>1152</height>
+			<texture>black.bmp</texture>
+			<colordiffuse>60ffffff</colordiffuse>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>312</posX>
+			<posY>155</posY>
+			<width>1425</width>
+			<height>900</height>
+			<texture>dialog_background.png</texture>
+			<animation>WindowOpen</animation>
+			<animation>WindowClose</animation>
+		</control>
+		<control>
+			<description>Heading text label</description>
+			<type>label</type>
+			<id>4</id>
+			<posX>454</posX>
+			<posY>230</posY>
+			<font>font16tc</font>
+			<textcolor>Black</textcolor>
+			<animation>WindowOpen</animation>
+			<animation>WindowClose</animation>
+		</control>
+		<control>
+			<description>options listcontrol</description>
+			<type>listcontrol</type>
+			<id>3</id>
+			<posX>454</posX>
+			<posY>360</posY>
+			<width>1125</width>
+			<height>319</height>
+			<textXOff>80</textXOff>
+			<textYOff>3</textYOff>
+			<textXOff2>1080</textXOff2>
+			<textYOff2>57</textYOff2>
+			<textXOff3>198</textXOff3>
+			<textYOff3>57</textYOff3>
+			<IconXOff>83</IconXOff>
+			<IconYOff>14</IconYOff>
+			<PinIconXOff>67</PinIconXOff>
+			<PinIconYOff>28</PinIconYOff>
+			<spinPosX>1350</spinPosX>
+			<spinPosY>300</spinPosY>
+			<itemWidth>89</itemWidth>
+			<itemHeight>69</itemHeight>
+      <textureFocus>list_sub_focus_arrow_large.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+			<spaceBetweenItems>6</spaceBetweenItems>
+			<textureHeight>99</textureHeight>
+			<keepaspectratio>no</keepaspectratio>
+			<font>font14</font>
+			<font2>font12</font2>
+			<font3>font12</font3>
+			<ondown>11</ondown>
+			<animation>WindowOpen</animation>
+			<animation>WindowClose</animation>
+		</control>
+		<control>
+			<description>Skip new Recording</description>
+			<type>button</type>
+			<id>11</id>
+			<posX>769</posX>
+			<posY>690</posY>
+			<width>450</width>
+			<label>1110</label>
+			<onup>3</onup>
+			<ondown>12</ondown>
+		</control>
+		<control>
+			<description>Skip conflicting Recording</description>
+			<type>button</type>
+			<id>12</id>
+			<posX>769</posX>
+			<posY>769</posY>
+			<width>450</width>
+			<label>1111</label>
+			<onup>11</onup>
+			<ondown>13</ondown>
+		</control>
+		<control>
+			<description>Keep Conflict</description>
+			<type>button</type>
+			<id>13</id>
+			<posX>769</posX>
+			<posY>849</posY>
+			<width>450</width>
+			<label>1112</label>
+			<onup>12</onup>
+			<ondown>3</ondown>
+		</control>
+	</controls>
+</window>

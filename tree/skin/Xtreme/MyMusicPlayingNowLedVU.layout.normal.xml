@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>-8</posY>
+      <width>1930</width>
+      <height>1095</height>
+      <texture>filmstrip_overlay.png</texture>
+      <colordiffuse>FAFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>45</posX>
+      <posY>585</posY>
+      <width>1462</width>
+      <height>480</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DH102.png</texture>
+      <colordiffuse>FAFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Right Led label</description>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>810</posY>
+      <width>702</width>
+      <height>37</height>
+      <label>L</label>
+      <font>font11</font>
+      <textcolor>LimeGreen</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>180</posX>
+      <posY>810</posY>
+      <width>450</width>
+      <height>30</height>
+      <texture>VU aus led.png</texture>
+      <visible>!Player.playing</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>999</id>
+      <posX>180</posX>
+      <posY>810</posY>
+      <width>450</width>
+      <height>30</height>
+      <imagepath>Animations\LedVu</imagepath>
+      <texture>#VUMeterL</texture>
+      <visible>Player.HasAudio + Player.playing</visible>
+      <animation effect="fade" time="30">Visible</animation>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Right Led label</description>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>847</posY>
+      <width>702</width>
+      <height>37</height>
+      <label>R</label>
+      <font>font11</font>
+      <textcolor>LimeGreen</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>180</posX>
+      <posY>847</posY>
+      <width>450</width>
+      <height>30</height>
+      <texture>VU aus led.png</texture>
+      <visible>!Player.playing</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>998</id>
+      <posX>180</posX>
+      <posY>847</posY>
+      <width>450</width>
+      <height>30</height>
+      <imagepath>Animations\LedVu</imagepath>
+      <texture>#VUMeterR</texture>
+      <visible>Player.HasAudio + Player.playing</visible>
+      <animation effect="fade" time="30">Visible</animation>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>637</posX>
+      <posY>798</posY>
+      <width>150</width>
+      <height>77</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>[!player.forwarding+!player.rewinding]+player.playing</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>CD Cover</description>
+      <id>0</id>
+      <posX>1072</posX>
+      <posY>700</posY>
+      <width>844</width>
+      <height>360</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">OpenCDcase.png</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>CD Shadow</description>
+      <id>0</id>
+      <posX>1546</posX>
+      <posY>709</posY>
+      <width>345</width>
+      <height>345</height>
+      <texture>playing_mask.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>CD Image when no thumb</description>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>705</posY>
+      <width>348</width>
+      <height>348</height>
+      <texture>playing_back.png</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>current thumb</description>
+      <type>image</type>
+      <id>600</id>
+      <posX>1545</posX>
+      <posY>705</posY>
+      <width>348</width>
+      <height>348</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png" mask="playing_mask.png">#Play.Current.Thumb</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>Overlay CD Center for current thumb</description>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>705</posY>
+      <width>348</width>
+      <height>348</height>
+      <texture>playing_front.png</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>album art image</description>
+      <id>112</id>
+      <posX>165</posX>
+      <posY>667</posY>
+      <width>105</width>
+      <height>105</height>
+      <texture>-</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Title label</description>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>768</posY>
+      <width>390</width>
+      <height>37</height>
+      <label>#Play.Current.Title</label>
+      <font>font11</font>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Artist label</description>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>735</posY>
+      <width>525</width>
+      <height>37</height>
+      <label>#Play.Current.Artist</label>
+      <font>font11tc</font>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>771</posY>
+      <width>702</width>
+      <height>37</height>
+      <label>#(L(435)) #Play.Current.Track:</label>
+      <font>font10</font>
+      <textcolor>LimeGreen</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>year label</description>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>697</posY>
+      <width>240</width>
+      <label>#(L(436)) #Play.Current.Year</label>
+      <font>font10</font>
+      <align>left</align>
+      <textcolor>white</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>album label</description>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>663</posY>
+      <width>480</width>
+      <label>#Play.Current.Album</label>
+      <font>font11</font>
+      <align>left</align>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress background</description>
+      <type>image</type>
+      <id>117</id>
+      <posX>4029</posX>
+      <posY>729</posY>
+      <width>504</width>
+      <height>40</height>
+      <visible>player.hasmedia</visible>
+      <texture>osd_progress_background.png</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>118</id>
+      <posX>217</posX>
+      <posY>889</posY>
+      <width>535</width>
+      <height>22</height>
+      <innerheight>22</innerheight>
+      <label>#percentage</label>
+      <texturebg>-</texturebg>
+      <onlymidtexture>no</onlymidtexture>
+      <midwidth>345</midwidth>
+      <midheight>3</midheight>
+      <midoffsetX>2</midoffsetX>
+      <midoffsetY>5</midoffsetY>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <visible>player.hasmedia</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>track progress label</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>885</posY>
+      <label>#currentplaytime</label>
+      <font>font10</font>
+      <align>right</align>
+      <visible>player.hasmedia</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>track duration label</description>
+      <id>0</id>
+      <posX>750</posX>
+      <posY>885</posY>
+      <label>#currentremaining</label>
+      <font>font10</font>
+      <align>left</align>
+      <visible>player.hasmedia</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>up next label</description>
+      <id>0</id>
+      <posX>1098</posX>
+      <posY>738</posY>
+      <width>345</width>
+      <label>209</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>next track label</description>
+      <id>121</id>
+      <posX>1233</posX>
+      <posY>775</posY>
+      <width>210</width>
+      <label>#Play.Next.Title</label>
+      <font>font9</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>1233</posX>
+      <posY>820</posY>
+      <width>210</width>
+      <label>#Play.Next.Artist</label>
+      <font>font9</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>600</id>
+      <posX>1113</posX>
+      <posY>760</posY>
+      <width>105</width>
+      <height>102</height>
+      <texture mask="Picturethumbmask.png">#Play.Next.Thumb</texture>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>8
+      <description>music rectangle</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1113</posX>
+      <posY>760</posY>
+      <width>105</width>
+      <height>102</height>
+      <texture>Picturethumbframe.png</texture>
+      <visible>player.hasmedia</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Empty button</description>
+      <type>button</type>
+      <id>5101</id>
+      <label>-</label>
+      <visible>false</visible>
+      <onup>166</onup>
+      <ondown>166</ondown>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>list of best album tracks</description>
+      <id>166</id>
+      <onleft>21</onleft>
+      <onright>21</onright>
+      <posX>1023</posX>
+      <posY>910</posY>
+      <width>435</width>
+      <height>252</height>
+      <textXOff>10</textXOff>
+      <IconXOff>1</IconXOff>
+      <spinColor>-</spinColor>
+      <font>font9</font>
+      <image>-</image>
+      <textureUp>-</textureUp>
+      <texturewidth>10</texturewidth>
+      <textureHeight>45</textureHeight>
+      <textureDown>-</textureDown>
+      <textureUpFocus>-</textureUpFocus>
+      <textureDownFocus>-</textureDownFocus>
+      <textureFocus>list_sub_focus_arrow_small.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>list of best tag tracks</description>
+      <id>155</id>
+      <onleft>21</onleft>
+      <onright>21</onright>
+      <posX>5523</posX>
+      <posY>5410</posY>
+      <width>799</width>
+      <height>252</height>
+      <textXOff>10</textXOff>
+      <IconXOff>1</IconXOff>
+      <spinColor>-</spinColor>
+      <image>-</image>
+      <font>font9</font>
+      <textureUp>-</textureUp>
+      <textureHeight>7</textureHeight>
+      <textureNoFocus>-</textureNoFocus>
+      <textureDown>-</textureDown>
+      <textureUpFocus>-</textureUpFocus>
+      <textureDownFocus>-</textureDownFocus>
+      <textureFocus>list_sub_focus_arrow.png</textureFocus>
+      <textcolor>White</textcolor>
+      <visible>false</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>unknown rating1</description>
+      <type>imagelist</type>
+      <id>77</id>
+      <posX>1092</posX>
+      <posY>936</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbad.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>unknown rating2</description>
+      <type>imagelist</type>
+      <id>78</id>
+      <posX>1092</posX>
+      <posY>982</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbad.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>unknown rating3</description>
+      <type>imagelist</type>
+      <id>79</id>
+      <posX>1092</posX>
+      <posY>1029</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbad.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>existent rating1</description>
+      <type>imagelist</type>
+      <id>80</id>
+      <posX>1092</posX>
+      <posY>936</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>existent rating2</description>
+      <type>imagelist</type>
+      <id>81</id>
+      <posX>1092</posX>
+      <posY>982</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>existent rating3</description>
+      <type>imagelist</type>
+      <id>82</id>
+      <posX>1092</posX>
+      <posY>1029</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>known rating1</description>
+      <type>imagelist</type>
+      <id>83</id>
+      <posX>1092</posX>
+      <posY>936</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbetter.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>known rating2</description>
+      <type>imagelist</type>
+      <id>84</id>
+      <posX>1092</posX>
+      <posY>982</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbetter.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>known rating3</description>
+      <type>imagelist</type>
+      <id>85</id>
+      <posX>1092</posX>
+      <posY>1029</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbetter.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>famous rating1</description>
+      <type>imagelist</type>
+      <id>87</id>
+      <posX>1092</posX>
+      <posY>936</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>famous rating2</description>
+      <type>imagelist</type>
+      <id>88</id>
+      <posX>1092</posX>
+      <posY>982</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>famous rating3</description>
+      <type>imagelist</type>
+      <id>89</id>
+      <posX>1092</posX>
+      <posY>1029</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>18</textureWidth>
+      <textureHeight>18</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>imagelist</type>
+      <id>1337</id>
+      <posX>690</posX>
+      <posY>771</posY>
+      <width>90</width>
+      <height>22</height>
+      <textureWidth>22</textureWidth>
+      <textureHeight>22</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Play.Current.Rating</percentage>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>best album tracks label</description>
+      <id>29</id>
+      <posX>1098</posX>
+      <posY>888</posY>
+      <width>345</width>
+      <label>33030</label>
+      <font>font9</font>
+      <align>center</align>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>best tag tracks label</description>
+      <id>28</id>
+      <posX>5598</posX>
+      <posY>5388</posY>
+      <width>745</width>
+      <label>Top tracks for tag</label>
+      <visible>false</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#headershort.label</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+			<texture>black.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay2.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+      <control>
+        <description>Buttun Panel BG</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>-50</posX>
+        <posY>105</posY>
+        <width>647</width>
+        <height>900</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+        <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+        <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      </control>
+      <control>
+        <description>Skin Logo</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>92</posX>
+        <posY>235</posY>
+        <width>439</width>
+        <height>38</height>
+        <texture>Xtreme_Logo3.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <align>center</align>
+        <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+        <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      </control>
+        <control>
+          <description>group element</description>
+          <type>group</type>
+          <posX>92</posX>
+          <posY>316</posY>
+          <layout>StackLayout</layout>
+          <dimColor>0xddffffff</dimColor>
+          <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+          <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+          <control>
+            <id>2</id>
+            <description>Modus</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onup>#Skin.Navi.Onup</onup>
+            <onright>51</onright>
+            <ondown>3</ondown>
+            <onleft>2</onleft>
+          </control>
+          <control>
+            <id>3</id>
+            <description>Run</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onup>2</onup>
+            <ondown>4</ondown>
+            <onleft>3</onleft>
+          </control>
+          <control>
+            <id>4</id>
+            <description>View</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>4</onleft>
+            <onup>3</onup>
+            <ondown>5</ondown>
+            <hyperlink>70943676</hyperlink>
+          </control>
+          <control>
+            <id>5</id>
+            <description>New</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>5</onleft>
+            <onup>4</onup>
+            <ondown>6</ondown>
+          </control>
+          <control>
+            <id>6</id>
+            <description>Save</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>6</onleft>
+            <onup>5</onup>
+            <ondown>7</ondown>
+          </control>
+          <control>
+            <id>7</id>
+            <description>Cancel</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>7</onleft>
+            <onup>6</onup>
+            <ondown>8</ondown>
+          </control>
+          <control>
+            <id>8</id>
+            <description>More</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>8</onleft>
+            <onup>7</onup>
+            <ondown>9</ondown>
+          </control>
+          <control>
+            <id>9</id>
+            <description>TV</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>9</onleft>
+            <onup>8</onup>
+            <ondown>10</ondown>
+            <hyperlink>1</hyperlink>
+            <label>100001</label>
+          </control>
+          <control>
+            <id>10</id>
+            <description>Recordings</description>
+            <type>button</type>
+            <font>font13b</font>
+            <width>440</width>
+            <onright>51</onright>
+            <onleft>10</onleft>
+            <onup>8</onup>
+            <ondown>10</ondown>
+            <hyperlink>603</hyperlink>
+            <label>604</label>
+          </control>
+        </control>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <dimColor>0x99ffffff</dimColor>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <id>51</id>
+        <description>WishList</description>
+        <type>playlistcontrol</type>
+        <onleft>2</onleft>
+        <onright>#Skin.Navi.Onright</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',51))</onfocus>
+        <posX>1165</posX>
+        <posY>280</posY>
+        <width>745</width>
+        <height>760</height>
+        <upBtnWidth>46</upBtnWidth>
+        <upBtnHeight>60</upBtnHeight>
+        <downBtnWidth>46</downBtnWidth>
+        <downBtnHeight>60</downBtnHeight>
+        <deleteBtnWidth>50</deleteBtnWidth>
+        <deleteBtnHeight>60</deleteBtnHeight>
+        <upBtnXOffset>601</upBtnXOffset>
+        <downBtnXOffset>647</downBtnXOffset>
+        <deleteBtnXOffset>693</deleteBtnXOffset>
+        <dimColor>ffffffff</dimColor>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+    <control>
+      <id>61</id>
+      <type>fadelabel</type>
+      <posX>513</posX>
+      <posY>1023</posY>
+      <width>1371</width>
+      <label>#status.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>275</posY>
+      <width>800</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>70</id>
+      <type>textboxscrollup</type>
+      <posX>630</posX>
+      <posY>280</posY>
+      <width>528</width>
+      <height>730</height>
+      <label>#textbox.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>1015</posY>
+      <width>800</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>20</id>
+      <description>TvWishListIcon</description>
+      <type>image</type>
+      <posX>124</posX>
+      <posY>687</posY>
+      <width>234</width>
+      <height>234</height>
+      <texture>TvWishList.Icon.png</texture>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>22</id>
+      <description>Modus</description>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>225</posY>
+      <font>font16tc</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <label>#modus.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

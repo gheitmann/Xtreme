@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3012</id>
+  <defaultcontrol>99</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.image: </define>
+  <define>#header.label:605</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background2.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background2.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Background Panel</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-45</posX>
+      <posY>7</posY>
+      <width>2040</width>
+      <height>795</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2e.png</texture>
+      <animation effect="fade" start="30" end="150" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>262</posX>
+      <posY>109</posY>
+      <width>1387</width>
+      <height>42</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">BasicHomeToprightWeatherClock.Minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>0</posY>
+      <width>337</width>
+      <height>66</height>
+      <texture>Argus_logo.png</texture>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>0</posY>
+      <width>352</width>
+      <height>66</height>
+      <texture>Argus_logo.png</texture>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>2</id>
+      <posX>180</posX>
+      <posY>187</posY>
+      <label>#TV.TuningDetails.ChannelName.label: #TV.TuningDetails.ChannelName.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>3</id>
+      <posX>1125</posX>
+      <posY>187</posY>
+      <label>#TV.TuningDetails.Frequency.label: #TV.TuningDetails.Frequency.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>4</id>
+      <posX>180</posX>
+      <posY>225</posY>
+      <label>#TV.TuningDetails.ChannelType.label: #TV.TuningDetails.ChannelType.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>5</id>
+      <posX>1125</posX>
+      <posY>225</posY>
+      <label>#TV.TuningDetails.Detail1.label: #TV.TuningDetails.Detail1.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>6</id>
+      <posX>180</posX>
+      <posY>262</posY>
+      <label>#TV.TuningDetails.Provider.label: #TV.TuningDetails.Provider.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>7</id>
+      <posX>1125</posX>
+      <posY>262</posY>
+      <label>#TV.TuningDetails.Detail2.label: #TV.TuningDetails.Detail2.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>8</id>
+      <posX>180</posX>
+      <posY>300</posY>
+      <label>#TV.TuningDetails.StreamingMode.label: #TV.TuningDetails.StreamingMode.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>9</id>
+      <posX>1125</posX>
+      <posY>300</posY>
+      <label>#TV.TuningDetails.Detail3.label: #TV.TuningDetails.Detail3.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>10</id>
+      <posX>180</posX>
+      <posY>337</posY>
+      <label>#TV.TuningDetails.RTSPURL.label: #TV.TuningDetails.RTSPURL.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>11</id>
+      <posX>1125</posX>
+      <posY>337</posY>
+      <label>#TV.TuningDetails.Detail4.label: #TV.TuningDetails.Detail4.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>12</id>
+      <posX>180</posX>
+      <posY>375</posY>
+      <label>#TV.TuningDetails.VideoResolution.label: #TV.TuningDetails.VideoResolution.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>13</id>
+      <posX>1125</posX>
+      <posY>375</posY>
+      <label>#TV.TuningDetails.Detail5.label: #TV.TuningDetails.Detail5.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>14</id>
+      <posX>180</posX>
+      <posY>412</posY>
+      <label>#TV.TuningDetails.AudioType.label: #TV.TuningDetails.AudioType.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>15</id>
+      <posX>1125</posX>
+      <posY>412</posY>
+      <label>#TV.TuningDetails.Detail6.label: #TV.TuningDetails.Detail6.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>16</id>
+      <posX>180</posX>
+      <posY>450</posY>
+      <label>#TV.TuningDetails.AudioLanguage.label: #TV.TuningDetails.AudioLanguage.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>17</id>
+      <posX>1125</posX>
+      <posY>450</posY>
+      <label>#TV.TuningDetails.Detail7.label: #TV.TuningDetails.Detail7.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>18</id>
+      <posX>180</posX>
+      <posY>487</posY>
+      <label>#TV.TuningDetails.SubtitleStream.label: #TV.TuningDetails.SubtitleStream.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>19</id>
+      <posX>1125</posX>
+      <posY>487</posY>
+      <label>#TV.TuningDetails.Detail8.label: #TV.TuningDetails.Detail8.value</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>22</id>
+      <posX>180</posX>
+      <posY>600</posY>
+      <label>#TV.TuningDetails.SignalLevel.label: #TV.TuningDetails.SignalLevel.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>progress background image</description>
+      <id>1</id>
+      <posX>167</posX>
+      <posY>652</posY>
+      <width>630</width>
+      <height>28</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Signal quality progress bar</description>
+      <type>progress</type>
+      <id>25</id>
+      <posX>183</posX>
+      <posY>648</posY>
+      <width>600</width>
+      <offset>0</offset>
+      <height>37</height>
+      <innerheight>25</innerheight>
+      <texturebg>-</texturebg>
+      <lefttexture>-</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>-</righttexture>
+      <label>#TV.TuningDetails.SignalLevel.value</label>
+      <visible>yes</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>24</id>
+      <posX>1125</posX>
+      <posY>600</posY>
+      <label>#TV.TuningDetails.SignalQuality.label: #TV.TuningDetails.SignalQuality.value</label>
+      <font>font13</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>progress background image</description>
+      <id>1</id>
+      <posX>1111</posX>
+      <posY>652</posY>
+      <width>630</width>
+      <height>28</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Signal quality progress bar</description>
+      <type>progress</type>
+      <id>25</id>
+      <posX>1126</posX>
+      <posY>648</posY>
+      <width>600</width>
+      <offset>0</offset>
+      <height>37</height>
+      <innerheight>25</innerheight>
+      <texturebg>-</texturebg>
+      <lefttexture>-</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>-</righttexture>
+      <label>#TV.TuningDetails.SignalQuality.value</label>
+      <visible>yes</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TV preview window Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>742</posY>
+      <width>493</width>
+      <height>325</height>
+      <texture>LCD_TV3.png</texture>
+      <animation effect="fade" time="450" delay="600">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>TV preview window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>297</posX>
+      <posY>747</posY>
+      <width>484</width>
+      <height>274</height>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+      <animation effect="fade" time="450" delay="600">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

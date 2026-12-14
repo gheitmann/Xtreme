@@ -1,0 +1,2752 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!-- FANART -->
+    <control>
+      <description>fanart</description>
+      <type>image</type>
+      <id>11</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#myfilms.Fanart</texture>
+      <colorkey>9fffffff</colorkey>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="300">visible</animation>
+      <animation effect="fade" time="300">hidden</animation>
+      <!-- Do not modify the visibility for this component. It is handled by the plug-in -->
+    </control>
+    <control>
+      <description>fanart2</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#myfilms.Fanart2</texture>
+      <colorkey>9fffffff</colorkey>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="300">visible</animation>
+      <animation effect="fade" time="300">hidden</animation>
+      <!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+    </control>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1083</height>
+      <texture>fanart_overlay2.png</texture>
+      <visible>Control.isvisible(35)</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+	    <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+	</control>
+    <control>
+      <description>Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>Control.isvisible(35)</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>Control.isvisible(35)</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- GLOBAL FILTER SECTION -->
+    <control>
+      <description>Global Filter Icons group</description>
+      <type>group</type>
+      <posX>225</posX>
+      <posY>100</posY>
+      <layout>StackLayout(5,Horizontal,true)</layout>
+      <dimColor>ffffffff</dimColor>
+	    <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <description>UnWatched Global Filter Icon</description>
+        <id>0</id>
+        <width>30</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>MyFilms\overlayunwatched.png</texture>
+        <visible>string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+      </control>
+      <control>
+        <type>image</type>
+        <description>Media Available Global Filter
+        Icon</description>
+        <id>0</id>
+        <width>30</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>MyFilms\online.png</texture>
+        <visible>string.contains(#myfilms.globalfilter.isonline,True)</visible>
+      </control>
+      <control>
+        <type>image</type>
+        <description>Trailer Global Filter Icon</description>
+        <id>0</id>
+        <width>30</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>MyFilms\filmstrip.png</texture>
+        <visible>string.contains(#myfilms.globalfilter.trailersonly,True)</visible>
+      </control>
+      <control>
+        <type>image</type>
+        <description>Rating Global Filter Icon</description>
+        <id>0</id>
+        <width>33</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>stargood.png</texture>
+        <visible>string.contains(#myfilms.globalfilter.minrating,True)</visible>
+      </control>
+    </control>
+    <!-- END GLOBAL FILTER SECTION -->
+    <!-- DOWNLOAD/STATUS INDICATORS/Message -->
+    <control>
+      <description>Download Icon - whenever background downloading is in process</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>727</posX>
+      <posY>42</posY>
+      <width>45</width>
+      <height>45</height>
+      <texture>MyFilms\download.png</texture>
+      <visible>string.equals(#myfilms.details.downloads.status)|string.equals(#myfilms.statusmessage)|!string.equals(#OnlineVideos.currentDownloads,0)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control>
+      <description>Global Updates Status Message</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>862</posX>
+      <posY>50</posY>
+      <width>802</width>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>90ffffff</textcolor>
+      <label>#myfilms.statusmessage</label>
+      <!-- "Global update active" message -->
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control>
+      <description>Persons icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>802</posX>
+      <posY>45</posY>
+      <width>37</width>
+      <height>37</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>MyFilms\Persons.png</texture>
+      <visible>!string.equals(#myfilms.details.downloads.status,)+!string.equals(#myfilms.statusmessage)+string.equals(#OnlineVideos.currentDownloads,0)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control>
+      <description>Person Image/Info Download Status Messages</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>862</posX>
+      <posY>50</posY>
+      <width>825</width>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>90ffffff</textcolor>
+      <label>#myfilms.details.downloads.count - #myfilms.details.downloads.name</label>
+      <visible>!string.equals(#myfilms.details.downloads.status,)+!string.equals(#myfilms.statusmessage)+string.equals(#OnlineVideos.currentDownloads,0)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <!-- OnlineVideos Trailer download indicator -->
+    <control>
+      <description>OnlineVideos icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>802</posX>
+      <posY>79</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>hover_onlinevideos.png</texture>
+      <visible>!string.equals(#myfilms.statusmessage)+!string.equals(#OnlineVideos.currentDownloads,0)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control>
+      <description>OnlineVideos Trailer downloads count</description>
+      <type>label</type>
+      <id>47016</id>
+      <posX>862</posX>
+      <posY>90</posY>
+      <align>left</align>
+      <font>font11</font>
+      <label>#OnlineVideos.currentDownloads</label>
+      <textcolor>ff6FAFE1</textcolor>
+      <visible>!string.equals(#myfilms.statusmessage)+!string.equals(#OnlineVideos.currentDownloads,0)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <!-- MAIN INFO List/Icons Layouts -->
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (List/Icons Layout)</description>
+      <id>1</id>
+      <posX>100</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>620</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>!facadeview.filmstrip+!facadeview.coverflow+!Control.isvisible(38)+!Control.isvisible(36)+Control.isvisible(40)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (List/Icons Layout)</description>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>1420</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>[facadeview.list|facadeview.album]+!Control.isvisible(38)+!Control.isvisible(36)+!Control.isvisible(40)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (List/Icons Layout)</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>1420</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]+!Control.isvisible(38)+!Control.isvisible(36)+!Control.isvisible(40)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (List Layout)</description>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>1530</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>[facadeview.list|facadeview.album]+!Control.isvisible(38)+Control.isvisible(36)+string.equals(#skin.topright.wclockType,LG 3D Style)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (List Layout)</description>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>1850</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>[facadeview.list|facadeview.album]+!Control.isvisible(38)+Control.isvisible(36)+!string.equals(#skin.topright.wclockType,LG 3D Style)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Selected Item - Master Title or Group Names (Icons Layout)</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>160</posY>
+      <font>font16tc</font>
+      <width>1420</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' [#myfilms.user.mastertitle.groupcount]',''))</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]+!Control.isvisible(38)+Control.isvisible(36)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Group Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>200</posY>
+      <label>971</label>
+      <font>font14tc</font>
+      <align>left</align>
+      <textcolor>ff04445E</textcolor>
+      <visible>string.equals(#myfilms.user.mastertitle.groupcount)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control>
+      <description>Group Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>200</posY>
+      <label>971</label>
+      <font>font14tc</font>
+      <align>left</align>
+      <textcolor>ff04445E</textcolor>
+      <visible>string.equals(#myfilms.user.mastertitle.groupcount)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+    </control>
+
+    <!-- List View -->
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 1 value (normally Category)</description>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>197</posY>
+      <font>font14b</font>
+      <width>645</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.user.item1.value</label>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- Ratings -->
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>240</posY>
+      <height>34</height>
+      <textureWidth>30</textureWidth>
+      <textureHeight>30</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <percentage>#myfilms.db.rating.value</percentage>
+      <imagesToDraw>10</imagesToDraw>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.list|facadeview.album]+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>DB Rating</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>372</posX>
+      <posY>230</posY>
+      <label>(#myfilms.db.rating.value/10)</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.list|facadeview.album]+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>User Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>507</posX>
+      <posY>230</posY>
+      <width>645</width>
+	  <label>#(iif(neq(#myfilms.user.rating.value,''),'(#myfilms.user.rating.value/10)',''))</label>
+      <width>450</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+	  <visible>string.equals(#myfilms.user.rating.value)+[control.isvisible(36)|control.isvisible(39)]+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>0</posX>
+			<posY>275</posY>
+      <width>1120</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.list|facadeview.album]+!control.isvisible(34)+!Control.isvisible(40)</visible>
+    </control>
+
+    <control>
+      <type>textboxscrollup</type>
+      <description>Plot/Description</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>280</posY>
+      <width>640</width>
+      <height>531</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.db.description.value</label>
+      <lineSpacing>0.65</lineSpacing>
+		  <seperator>_________________________________</seperator>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>420</posX>
+			<posY>813</posY>
+      <width>720</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.list|facadeview.album]+!control.isvisible(34)+!Control.isvisible(40)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>User Item 2 Label - preset to Country</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>817</posY>
+      <width>195</width>
+      <label>#myfilms.user.item2.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 2 Value - preset to Country</description>
+      <id>1</id>
+      <posX>730</posX>
+      <posY>815</posY>
+      <width>380</width>
+      <label>#myfilms.user.item2.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Year Label</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>847</posY>
+      <width>195</width>
+      <label>#myfilms.db.year.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>year value</description>
+      <id>1</id>
+      <posX>730</posX>
+      <posY>845</posY>
+      <width>380</width>
+      <label>#myfilms.db.year.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Length Label</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>877</posY>
+      <width>195</width>
+      <label>#(L(180)):</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Length value</description>
+      <id>1</id>
+      <posX>730</posX>
+      <posY>875</posY>
+      <width>380</width>
+      <label>#myfilms.db.length.value #myfilms.db.length.unit</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Label - preset to Director</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>907</posY>
+      <width>195</width>
+	  <label>#myfilms.user.item3.label: </label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item3.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Value - preset to Director</description>
+      <id>1</id>
+      <posX>730</posX>
+      <posY>905</posY>
+      <width>380</width>
+      <label>#myfilms.user.item3.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Label - preset to Certification</description>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>937</posY>
+      <width>250</width>
+	  <label>#myfilms.user.item4.label: </label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item3.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="85,100" time="0">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="85,100" time="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>User Item 4 Value preset to Certification</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>#myfilms.user.item4.value</label>
+      <posX>730</posX>
+      <posY>935</posY>
+      <width>380</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <visible>string.equals(#myfilms.user.item4.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <description>thumb Logos ID 2012</description>
+      <id>2012</id>
+      <posX>27</posX>
+      <posY>1000</posY>
+      <width>1140</width>
+      <height>67</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#myfilms.logos_id2012</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>1</spaceBetweenItems>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <visible>!string.equals(#myfilms.user.mastertitle.groupcount)+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <!-- Thumbnails Views -->
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 1 value (normally Category)</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>197</posY>
+      <font>font14b</font>
+      <width>645</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.user.item1.value</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- Ratings -->
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>240</posY>
+      <height>34</height>
+      <textureWidth>30</textureWidth>
+      <textureHeight>30</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <percentage>#myfilms.db.rating.value</percentage>
+      <imagesToDraw>10</imagesToDraw>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.smallicons|facadeview.largeicons]+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>DB Rating</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>352</posX>
+      <posY>230</posY>
+      <label>(#myfilms.db.rating.value/10)</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+[facadeview.smallicons|facadeview.largeicons]+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>User Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>230</posY>
+      <width>645</width>
+	  <label>#(iif(neq(#myfilms.user.rating.value,''),'(#myfilms.user.rating.value/10)',''))</label>
+      <width>450</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+	  <visible>string.equals(#myfilms.user.rating.value)+[control.isvisible(36)|control.isvisible(39)]+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>275</posY>
+      <width>850</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(34)+!Control.isvisible(40)</visible>
+    </control>
+
+    <control>
+      <type>textboxscrollup</type>
+      <description>Plot/Description</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>280</posY>
+      <width>800</width>
+      <height>531</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.db.description.value</label>
+      <lineSpacing>0.65</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>813</posY>
+      <width>850</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(34)+!Control.isvisible(40)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>User Item 2 Label - preset to Country</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>817</posY>
+      <width>195</width>
+      <label>#myfilms.user.item2.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 2 Value - preset to Country</description>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>815</posY>
+      <width>380</width>
+      <label>#myfilms.user.item2.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Year Label</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>847</posY>
+      <width>195</width>
+      <label>#myfilms.db.year.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>year value</description>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>845</posY>
+      <width>380</width>
+      <label>#myfilms.db.year.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Length Label</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>877</posY>
+      <width>195</width>
+      <label>#(L(180)):</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Length value</description>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>875</posY>
+      <width>380</width>
+      <label>#myfilms.db.length.value #myfilms.db.length.unit</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Label - preset to Director</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>907</posY>
+      <width>195</width>
+	  <label>#myfilms.user.item3.label: </label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item3.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Value - preset to Director</description>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>905</posY>
+      <width>380</width>
+      <label>#myfilms.user.item3.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>950</posY>
+      <width>850</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(34)+!Control.isvisible(40)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+    </control>
+
+    <!-- Filmstrip/Coverflow -->
+    <control>
+      <type>label</type>
+      <description>Title (Filmstrip/Coverflow)</description>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>870</posY>
+      <width>1830</width>
+      <align>center</align>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+	    <label>#selecteditem#(iif(neq(#myfilms.user.mastertitle.groupcount,''),' #myfilms.user.mastertitle.groupcount',''))#(iif(neq(#myfilms.db.edition.value,''),' - #myfilms.db.edition.value',''))</label>
+	    <visible>!control.isvisible(34)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 1 value (normally Category)</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>197</posY>
+      <font>font14b</font>
+      <width>645</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.user.item1.value</label>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- Ratings -->
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>240</posY>
+      <height>34</height>
+      <textureWidth>30</textureWidth>
+      <textureHeight>30</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <percentage>#myfilms.db.rating.value</percentage>
+      <imagesToDraw>10</imagesToDraw>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+facadeview.filmstrip+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>DB Rating</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>352</posX>
+      <posY>230</posY>
+      <label>(#myfilms.db.rating.value/10)</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+facadeview.filmstrip+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>User Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>230</posY>
+      <width>645</width>
+	    <label>#(iif(neq(#myfilms.user.rating.value,''),'(#myfilms.user.rating.value/10)',''))</label>
+      <width>450</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+	  <visible>string.equals(#myfilms.user.rating.value)+[control.isvisible(36)|control.isvisible(39)]+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>275</posY>
+      <width>2000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip+!control.isvisible(34)+!Control.isvisible(40)</visible>
+    </control>
+
+    <control>
+      <type>textboxscrollup</type>
+      <description>Plot/Description</description>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>280</posY>
+      <width>1130</width>
+      <height>356</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.db.description.value</label>
+      <lineSpacing>0.61</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1175</posX>
+			<posY>240</posY>
+      <width>4</width>
+      <height>460</height>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip+!control.isvisible(34)+!Control.isvisible(40)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>User Item 2 Label - preset to Country</description>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>282</posY>
+      <width>195</width>
+      <label>#myfilms.user.item2.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 2 Value - preset to Country</description>
+      <id>1</id>
+      <posX>1440</posX>
+      <posY>280</posY>
+      <width>380</width>
+      <label>#myfilms.user.item2.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Year Label</description>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>317</posY>
+      <width>195</width>
+      <label>#myfilms.db.year.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>year value</description>
+      <id>1</id>
+      <posX>1440</posX>
+      <posY>315</posY>
+      <width>380</width>
+      <label>#myfilms.db.year.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Length Label</description>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>352</posY>
+      <width>195</width>
+      <label>#(L(180)):</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item2.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Length value</description>
+      <id>1</id>
+      <posX>1440</posX>
+      <posY>350</posY>
+      <width>380</width>
+      <label>#myfilms.db.length.value #myfilms.db.length.unit</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!Control.isvisible(34)+string.equals(#myfilms.db.length.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Label - preset to Director</description>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>387</posY>
+      <width>195</width>
+	  <label>#myfilms.user.item3.label: </label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.item3.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>User Item 3 Value - preset to Director</description>
+      <id>1</id>
+      <posX>1440</posX>
+      <posY>385</posY>
+      <width>380</width>
+      <label>#myfilms.user.item3.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>703</posY>
+      <width>2000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip+!control.isvisible(34)+!Control.isvisible(40)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>thumb Logos ID 2001(Filmstrip/Coverflow)</description>
+      <id>2001</id>
+      <posX>40</posX>
+      <posY>640</posY>
+      <width>1125</width>
+      <height>60</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#myfilms.logos_id2001</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>3</spaceBetweenItems>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!string.equals(#myfilms.user.mastertitle.groupcount)+!control.isvisible(34)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <!-- PERSON INFO - will only show up in respective views  -->
+    <!-- List view  -->
+    <control>
+      <description>Current person name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>180</posY>
+      <font>font20tc</font>
+      <width>1435</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#myfilms.person.name.value</label>
+      <visible>[facadeview.list|facadeview.album]+Control.isvisible(38)</visible>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>240</posY>
+      <width>1250</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.list|facadeview.album]+Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>900</posX>
+			<posY>240</posY>
+      <width>1350</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.list|facadeview.album]+Control.isvisible(38)</visible>
+    </control>
+
+    <control>
+      <description>Person Date of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>247</posY>
+      <width>450</width>
+      <label>#myfilms.person.dateofbirth.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Date of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>245</posY>
+      <width>555</width>
+      <label>#myfilms.person.dateofbirth.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Place of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>290</posY>
+      <font>font13b</font>
+      <width>450</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.person.placeofbirth.label:</label>
+      <visible>string.equals(#myfilms.person.placeofbirth.value)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Place of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>320</posY>
+      <font>font13</font>
+      <width>980</width>
+      <height>50</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.placeofbirth.value</label>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>370</posY>
+      <width>1250</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.biography.value)+[facadeview.list|facadeview.album]+Control.isvisible(38)</visible>
+    </control>
+
+    <control>
+      <description>Person Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>475</posX>
+      <posY>381</posY>
+      <width>640</width>
+      <height>571</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.biography.value</label>
+      <lineSpacing>0.65</lineSpacing>
+		  <seperator>_________________________________</seperator>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>980</posY>
+      <width>2000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.list|facadeview.album]+Control.isvisible(38)</visible>
+    </control>
+
+    <!-- Thumbnails view  -->
+    <control>
+      <description>Current person name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>182</posY>
+      <font>font20tc</font>
+      <width>1435</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#myfilms.person.name.value</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>240</posY>
+      <width>900</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>240</posY>
+      <width>1350</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+    </control>
+
+    <control>
+      <description>Person Date of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>245</posY>
+      <width>450</width>
+      <label>#myfilms.person.dateofbirth.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Date of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>275</posY>
+      <width>555</width>
+      <label>#myfilms.person.dateofbirth.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Place of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>310</posY>
+      <font>font13</font>
+      <width>450</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.person.placeofbirth.label:</label>
+      <visible>string.equals(#myfilms.person.placeofbirth.value)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Place of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>340</posY>
+      <font>font13</font>
+      <width>800</width>
+      <height>20</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.placeofbirth.value</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>390</posY>
+      <width>850</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.biography.value)+[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+    </control>
+
+    <control>
+      <description>Person Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>396</posY>
+      <width>800</width>
+      <height>599</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.biography.value</label>
+      <lineSpacing>0.63</lineSpacing>
+		  <seperator>_________________________________</seperator>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>1000</posY>
+      <width>900</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>1000</posY>
+      <width>1350</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.biography.value)+[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)</visible>
+    </control>
+
+    <!-- Filmstrip view  -->
+    <control>
+      <description>Current person name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>182</posY>
+      <font>font20tc</font>
+      <width>1435</width>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <label>#myfilms.person.name.value</label>
+      <visible>facadeview.filmstrip+Control.isvisible(38)</visible>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>280</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+facadeview.filmstrip+Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>280</posY>
+      <width>1350</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+facadeview.filmstrip+Control.isvisible(38)</visible>
+    </control>
+
+    <control>
+      <description>Person Date of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>237</posY>
+      <width>150</width>
+      <label>#myfilms.person.dateofbirth.label:</label>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Date of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>190</posX>
+      <posY>235</posY>
+      <width>555</width>
+      <label>#myfilms.person.dateofbirth.value</label>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Person Place of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>540</posX>
+      <posY>237</posY>
+      <font>font13b</font>
+      <width>450</width>
+      <textcolor>ff06729D</textcolor>
+      <label>#myfilms.person.placeofbirth.label:</label>
+      <visible>string.equals(#myfilms.person.placeofbirth.value)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Place of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>700</posX>
+      <posY>235</posY>
+      <font>font13</font>
+      <width>940</width>
+      <height>20</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.placeofbirth.value</label>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Person Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>286</posY>
+      <width>1870</width>
+      <height>402</height>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myfilms.person.biography.value</label>
+      <lineSpacing>0.63</lineSpacing>
+		  <seperator>_________________________________</seperator>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>700</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.dateofbirth.value)+facadeview.filmstrip+Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>600</posX>
+			<posY>700</posY>
+      <width>1350</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#myfilms.person.biography.value)+facadeview.filmstrip+Control.isvisible(38)</visible>
+    </control>
+
+    <!-- Coverflow -->
+   <control>
+      <description>Current person name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>860</posY>
+      <width>1920</width>
+      <height>22</height>
+      <font>font20tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>center</align>
+      <label>#myfilms.person.name.value</label>
+      <visible>facadeview.coverflow+Control.isvisible(38)</visible>
+      <animation effect="slide" time="450" end="0,-10" condition="Player.hasmedia">conditional</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- END PERSON INFO -->
+
+    <!-- Watched/Unwatched Icon -->
+    <control>
+      <type>image</type>
+      <description>UnWatched Icon</description>
+      <id>1</id>
+      <posX>810</posX>
+      <posY>892</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>tvseries_UnWatched.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+facadeview.coverflow+!string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>Watched Icon</description>
+      <id>1</id>
+      <posX>810</posX>
+      <posY>892</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>tvseries_Watched.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+facadeview.coverflow+string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>842</posX>
+      <posY>892</posY>
+      <height>67</height>
+      <align>center</align>
+      <textureWidth>24</textureWidth>
+      <textureHeight>24</textureHeight>
+      <colordiffuse>ffffffff</colordiffuse>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#myfilms.db.rating.value</percentage>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+facadeview.coverflow+!string.equals(#myfilms.db.rating.value,0)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>RatingValue</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1095</posX>
+      <posY>887</posY>
+      <label>(#myfilms.db.rating.value/10)</label>
+      <font>font11</font>
+      <align>left</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#myfilms.db.rating.value)+!control.isvisible(34)+!Control.isvisible(40)+facadeview.coverflow+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Genre(Filmstrip/Coverflow)</description>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>934</posY>
+      <width>1830</width>
+      <align>center</align>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(iif(neq(#myfilms.db.category.value,''),'#myfilms.db.category.value',''))</label>
+      <visible>!control.isvisible(34)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Year and Runtime (Filmstrip/Coverflow)</description>
+      <id>1</id>
+      <posX>1875</posX>
+      <posY>1030</posY>
+      <width>330</width>
+      <align>right</align>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#(iif(neq(#myfilms.db.year.value,''),'#myfilms.db.year.value',''))#(iif(neq(#myfilms.db.length.value,''),' - #myfilms.db.length.value #myfilms.db.length.unit',''))</label>
+      <visible>!control.isvisible(34)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Group Name</description>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>1054</posY>
+      <width>1830</width>
+      <align>center</align>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>971</label>
+      <visible>string.equals(#myfilms.user.mastertitle.groupcount)+!control.isvisible(34)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <!-- Additional Display for Info Movie available in List View-->
+    <control>
+      <description>Movie available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>190</posX>
+      <posY>917</posY>
+      <width>120</width>
+      <label>#(L(1091)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.source.isonline)+!control.isvisible(34)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Movie unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>195</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.source.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Movie available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>195</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.source.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Movie offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>195</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.source.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Movie unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>195</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_grey.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.source.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <!-- Trailer Available Info -->
+    <control>
+      <description>Trailer available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>390</posX>
+      <posY>917</posY>
+      <width>135</width>
+      <label>#(L(5906)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.sourcetrailer.isonline)+!control.isvisible(34)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Trailer unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>395</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.sourcetrailer.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Trailer available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>395</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.sourcetrailer.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Trailer offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>395</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.sourcetrailer.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <description>Trailer unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>395</posX>
+      <posY>927</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_unknown.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+string.equals(#myfilms.user.sourcetrailer.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+
+    <!-- Additional Display for Info Movie available in Thumbs View-->
+    <control>
+      <description>Movie available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>340</posX>
+      <posY>955</posY>
+      <width>120</width>
+      <label>#(L(1091)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.source.isonline)+!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>345</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.source.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>345</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.source.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>345</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.source.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>345</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_grey.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.source.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- Trailer Available Info -->
+    <control>
+      <description>Trailer available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>540</posX>
+      <posY>955</posY>
+      <width>135</width>
+      <label>#(L(5906)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.sourcetrailer.isonline)+!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>545</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.sourcetrailer.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>545</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.sourcetrailer.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>545</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.sourcetrailer.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>545</posX>
+      <posY>965</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_unknown.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+[facadeview.smallicons|facadeview.largeicons]+string.equals(#myfilms.user.sourcetrailer.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <!-- Additional Display for Info Movie available in Filmstrip View-->
+    <control>
+      <description>Movie available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1300</posX>
+      <posY>655</posY>
+      <width>120</width>
+      <label>#(L(1091)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.source.isonline)+!control.isvisible(34)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1305</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.source.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1305</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.source.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.source.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Movie unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_grey.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.source.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <!-- Trailer Available Info -->
+    <control>
+      <description>Trailer available Info Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1500</posX>
+      <posY>655</posY>
+      <width>135</width>
+      <label>#(L(5906)):</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#myfilms.user.sourcetrailer.isonline)+!control.isvisible(34)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer unavailable Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_red.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>c0ffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.sourcetrailer.isonline,unavailable)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer available Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_green.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.sourcetrailer.isonline,available)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer offline Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1505</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_yellow.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.sourcetrailer.isonline,offline)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Trailer unknown Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1505</posX>
+      <posY>665</posY>
+      <width>31</width>
+      <height>31</height>
+      <texture>MyFilms\led_unknown.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!control.isvisible(34)+facadeview.filmstrip+string.equals(#myfilms.user.sourcetrailer.isonline,unknown)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1000</posX>
+			<posY>240</posY>
+      <width>950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+Control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1000</posX>
+			<posY>245</posY>
+      <width>950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.album+Control.isvisible(50)+!Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>245</posY>
+      <width>1250</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(50)+!Control.isvisible(38)</visible>
+    </control>
+
+    <!-- Facade Layouts (keep after cover/view image controls for correct display of images) -->
+    <control>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <type>listcontrol</type>
+          <description>listcontrol</description>
+          <posX>1110</posX>
+          <posY>250</posY>
+          <width>800</width>
+          <height>780</height>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <textvisible3>no</textvisible3>
+          <PinIconXOff>3000</PinIconXOff>
+          <IconXOff>48</IconXOff>
+          <IconYOff>4</IconYOff>
+          <itemwidth>40</itemwidth>
+          <itemHeight>52</itemHeight>
+          <keepaspectratio>yes</keepaspectratio>
+          <textXOff>38</textXOff>
+          <textYOff>0</textYOff>
+          <textYOff2>0</textYOff2>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff006600</selectedColor>
+          <selectedColor2>ff006600</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <font>font14</font>
+          <font2>font14</font2>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1035</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff1F1F1F</spinColor>
+					<spinCanFocus>no</spinCanFocus>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>album listcontrol</description>
+          <type>listcontrol</type>
+          <subtype>album</subtype>
+          <id>50</id>
+          <posX>1110</posX>
+          <posY>250</posY>
+          <width>800</width>
+          <height>780</height>
+          <font>font12tc</font>
+          <font2>font14</font2>
+          <font3>font12</font3>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff006600</selectedColor>
+          <selectedColor2>ff006600</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_large2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textXOff>5</textXOff>
+          <textYOff>10</textYOff>
+          <textXOff2>795</textXOff2>
+          <textYOff2>45</textYOff2>
+          <textXOff3>141</textXOff3>
+          <textYOff3>50</textYOff3>
+          <itemWidth>80</itemWidth>
+          <itemHeight>80</itemHeight>
+          <IconXOff>11</IconXOff>
+          <IconYOff>9</IconYOff>
+          <spaceBetweenItems>0</spaceBetweenItems>
+          <textureHeight>100</textureHeight>
+          <scrollOffset>2</scrollOffset>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <onup>21</onup>
+          <PinIconHeight>30</PinIconHeight>
+          <PinIconWidth>30</PinIconWidth>
+          <PinIconXOff>102</PinIconXOff>
+          <PinIconYOff>55</PinIconYOff>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1035</spinPosY>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+					<spinColor>ff1F1F1F</spinColor>
+					<spinCanFocus>no</spinCanFocus>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+					<posX>850</posX>
+					<posY>260</posY>
+          <width>1060</width>
+          <height>825</height>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <itemWidth>132</itemWidth>
+          <itemHeight>185</itemHeight>
+          <textureWidth>112</textureWidth>
+          <textureHeight>174</textureHeight>
+          <thumbWidth>112</thumbWidth>
+          <thumbHeight>174</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <itemWidthBig>176</itemWidthBig>
+          <itemHeightBig>245</itemHeightBig>
+          <thumbWidthBig>157</thumbWidthBig>
+          <thumbHeightBig>233</thumbHeightBig>
+          <textureWidthBig>160</textureWidthBig>
+          <textureHeightBig>234</textureHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <zoomXPixels>10</zoomXPixels>
+          <zoomYPixels>10</zoomYPixels>
+          <keepaspectratio>no</keepaspectratio>
+          <hideUnfocusTexture>no</hideUnfocusTexture>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <unfocusedAlpha>150</unfocusedAlpha>
+          <font>font13</font>
+          <showFrame>true</showFrame>
+          <textureMask>Videothumbmask.png</textureMask>
+          <frameNoFocus>mayacdborder3.png</frameNoFocus>
+          <frameFocus>mayacdborder3_focus.png</frameFocus>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>-</imageFolderFocus>
+					<spinCanFocus>no</spinCanFocus>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1025</spinPosY>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+					<spinColor>ff1F1F1F</spinColor>
+          <dimColor>eeffffff</dimColor>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <dimColor>eeffffff</dimColor>
+          <id>50</id>
+					<posX>120</posX>
+					<posY>766</posY>
+					<width>1920</width>
+          <onup>2</onup>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<textXOff>0</textXOff>
+					<textYOff>2250</textYOff>
+					<scrollOffset>4</scrollOffset>
+					<spinPosX>2800</spinPosX>
+					<spinPosY>2045</spinPosY>
+					<spinWidth>36</spinWidth>
+					<spinHeight>33</spinHeight>
+					<spinAlign>Right</spinAlign>
+					<spinColor>ffffffff</spinColor>
+					<spinCanFocus>no</spinCanFocus>
+					<itemWidth>243</itemWidth>
+					<itemHeight>264</itemHeight>
+					<textureWidth>210</textureWidth>
+					<textureHeight>285</textureHeight>
+					<thumbWidth>180</thumbWidth>
+					<thumbHeight>270</thumbHeight>
+					<thumbPosX>25</thumbPosX>
+					<thumbPosY>4</thumbPosY>
+					<thumbs flipY="true" diffuse="Thumb_Mask2.png"/>
+					<font>font12</font>
+					<InfoImage/>
+					<imageFolder flipY="true" diffuse="Thumb_Mask2.png">DVDcase.png</imageFolder>
+					<imageFolderFocus>-</imageFolderFocus>
+					<frame>-</frame>
+					<frameFocus flipY="true" diffuse="Thumb_Mask2.png">DVDcase.png</frameFocus>
+					<showFrame>yes</showFrame>
+					<showFolder>yes</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>
+          <keepaspectratio>no</keepaspectratio>
+          <unfocusedAlpha>0xEE</unfocusedAlpha>
+          <thumbAnimation effect="zoom" start="100,100" end="120,120" time="200">focus</thumbAnimation>
+        </control>
+        <control>
+          <description>Cover Flow layout</description>
+          <type>coverflow</type>
+          <colordiffuse>ffffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>0</posX>
+          <posY>360</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <onup>2</onup>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <selectedCard>0</selectedCard>
+          <cardWidth>330</cardWidth>
+          <cardHeight>465</cardHeight>
+          <angle>30</angle>
+          <sideShift>270</sideShift>
+          <sideGap>75</sideGap>
+          <sideDepth>375</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>-25</selectedOffsetY>
+          <speed>8</speed>
+          <showFrame>yes</showFrame>
+          <frame>Videothumbframe.png</frame>
+          <frameFocus>Videothumbframe.png</frameFocus>
+          <frameWidth>330</frameWidth>
+          <frameHeight>465</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <thumbZoom>yes</thumbZoom>
+          <font1>font16</font1>
+          <font2>font11</font2>
+          <label1/>
+          <label2/>
+          <label1YOff>442</label1YOff>
+          <label2YOff>412</label2YOff>
+          <pageSize>5</pageSize>
+          <keepaspectratio>no</keepaspectratio>
+          <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+		      <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+		      <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>450</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <cards mask="videothumbmask.png">Videothumbframe.png</cards>
+          <subitems>
+            <subitem>
+              <![CDATA[
+				<controls>
+					<control>
+							<description>background</description>
+							<type>image</type>
+							<posX>0</posX>
+							<posY>0</posY>
+							<width>330</width>
+							<height>465</height>
+							<texture mask="videothumbmask.png">blue.png</texture>
+					</control>
+					<control>
+							<description>Actors Label</description>
+							<type>fadelabel</type>
+							<posX>22</posX>
+							<posY>15</posY>
+							<width>270</width>
+							<label>#myfilms.db.actors.label</label>
+							<font>font12</font>
+							<textcolor>ff6FAFE1</textcolor>
+							<visible>!string.equals(#runtime,0)+!string.equals(#year,1900)</visible>
+					</control>
+					<control>
+							<description>cast</description>
+							<type>textboxscrollup</type>
+							<posX>30</posX>
+							<posY>55</posY>
+							<width>300</width>
+							<height>52</height>
+							<label>#myfilms.db.actors.value</label>
+							<font>font9</font>
+							<lineSpacing>2.1</lineSpacing>
+							<align>left</align>
+							<textcolor>FFDDDDDD</textcolor>
+							<seperator>: : :</seperator>                                                                    
+							<visible>!string.equals(#runtime,0)+!string.equals(#year,1900)</visible>
+					</control>
+					<control>
+							<description>Plot Label</description>
+							<type>fadelabel</type>
+							<posX>22</posX>
+							<posY>165</posY>
+							<width>270</width>
+							<label>#myfilms.db.description.label</label>
+							<font>font12</font>
+							<textcolor>ff6FAFE1</textcolor>
+							<visible>!string.equals(#runtime,0)+!string.equals(#year,1900)</visible>
+					</control>
+					<control>
+							<description>plot</description>
+							<type>textboxscrollup</type>
+							<posX>30</posX>
+							<posY>210</posY>
+							<width>300</width>
+							<height>105</height>
+							<label>#myfilms.db.description.value</label>
+							<font>font9</font>
+							<lineSpacing>2.1</lineSpacing>
+							<textcolor>ivory</textcolor>
+							<seperator>: : :</seperator>                                                                    
+							<visible>!string.equals(#runtime,0)+!string.equals(#year,1900)</visible>
+					</control>
+				</controls>
+			  ]]>
+			</subitem>
+          </subitems>
+        </control>
+      </control>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Header Label</description>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>37</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#myfilms.view #myfilms.select</label>
+      <font>font12</font>
+      <align>center</align>
+      <textcolor>ff626262</textcolor>
+      <visible>!control.hasfocus(2)+!control.hasfocus(3)+!control.hasfocus(4)+!control.hasfocus(5)+!control.hasfocus(6)+!control.hasfocus(7)+!control.hasfocus(8)+!control.hasfocus(9876)+!control.hasfocus(10012)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1000</posX>
+			<posY>975</posY>
+      <width>950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+Control.isvisible(50)+!Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1000</posX>
+			<posY>960</posY>
+      <width>950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.album+Control.isvisible(50)+!Control.isvisible(38)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>995</posY>
+      <width>1250</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(50)+!Control.isvisible(38)</visible>
+    </control>
+
+	<!-- ClearLogo MePoTools-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>987654</id>
+     	<posX>1310</posX>
+  		<posY>975</posY>
+  		<width>320</width>
+  		<height>100</height>
+		  <align>left</align>
+		  <valign>top</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+     	<visible>[facadeview.list|facadeview.album]+Control.IsVisible(50)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+	 
+	<!-- ClearLogo DVDArt-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>987655</id>
+     	<posX>1310</posX>
+  		<posY>975</posY>
+  		<width>320</width>
+  		<height>100</height>
+		  <align>left</align>
+		  <valign>top</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\MovingPictures\ClearLogo\FullSize\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+     	<visible>[facadeview.list|facadeview.album]+Control.IsVisible(50)+!control.hasthumb(987654)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+	 
+	<!-- ClearLogo MePoTools-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>987656</id>
+     	<posX>1300</posX>
+  		<posY>485</posY>
+  		<width>320</width>
+  		<height>140</height>
+		  <align>left</align>
+		  <valign>top</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+     	<visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+	 
+	<!-- ClearLogo DVDArt-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>987657</id>
+     	<posX>1300</posX>
+  		<posY>485</posY>
+  		<width>320</width>
+  		<height>140</height>
+		  <align>left</align>
+		  <valign>top</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\MovingPictures\ClearLogo\FullSize\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+     	<visible>facadeview.filmstrip+Control.IsVisible(50)+!control.hasthumb(987656)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+   	</control>
+	 
+  </controls>
+</window>

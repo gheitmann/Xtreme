@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- NORMAL LAYOUT -->
+  <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>240</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+    <control>
+      <description>No Cover Art image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>530</posY>
+      <width>335</width>
+      <height>536</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">NoCover.png</texture>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>61</id>
+      <posX>75</posX>
+      <posY>530</posY>
+      <width>335</width>
+      <height>536</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#st_poster</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>control.isvisible(24)</visible>
+    </control>
+    <control>
+      <description>DVD Case</description>
+      <type>image</type>
+      <id>62</id>
+      <posX>25</posX>
+      <posY>518</posY>
+      <width>400</width>
+      <height>565</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>control.isvisible(24)</visible>
+    </control>
+    <control>
+      <description>Movie Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>448</posX>
+      <posY>565</posY>
+      <width>940</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <label>#st_genre</label>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>604</posY>
+      <width>1260</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  <control>
+    <type>imagelist</type>
+    <id>32</id>
+    <posX>449</posX>
+    <posY>652</posY>
+    <width>360</width>
+    <height>37</height>
+    <textureWidth>33</textureWidth>
+    <textureHeight>33</textureHeight>
+    <subitems>
+      <subitem>greystar.png</subitem>
+      <subitem>star.png</subitem>
+    </subitems>
+    <orientation>horizontal</orientation>
+    <align>left</align>
+    <percentage>#st_userrating</percentage>
+    <imagesToDraw>10</imagesToDraw>
+    <visible>Control.IsVisible(24)</visible>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+    <control>
+      <description>Star Rating Value</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#(string.format('{0:0.0} / 10', cflt(#st_userrating)))</label>
+      <posX>805</posX>
+      <posY>645</posY>
+      <width>300</width>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>690</posY>
+      <width>940</width>
+      <height>265</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <label>#st_plot</label>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <visible>control.isvisible(24)+string.equals(#st_theater,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Summary + Theatre Times</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>690</posY>
+      <width>940</width>
+      <height>265</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <label>#st_theater
+#st_moviedate
+#st_showtimes
+#st_plot</label>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <visible>control.isvisible(24)+!string.equals(#st_theater,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>MPAA Rating Label</description>
+      <type>label</type>
+      <label>MPAA:</label>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>962</posY>
+      <width>180</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating</description>
+      <type>label</type>
+      <label>#st_rating</label>
+      <id>0</id>
+      <posX>637</posX>
+      <posY>960</posY>
+      <width>555</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director Label</description>
+      <type>label</type>
+      <label>199</label>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>997</posY>
+      <width>180</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director</description>
+      <type>label</type>
+      <label>#st_director</label>
+      <id>0</id>
+      <posX>637</posX>
+      <posY>995</posY>
+      <width>555</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Actors Label</description>
+      <type>label</type>
+      <label>#(L(344)):</label>
+      <id>0</id>
+      <posX>449</posX>
+      <posY>1032</posY>
+      <width>180</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Actors</description>
+      <type>fadelabel</type>
+      <label>#st_starring</label>
+      <id>0</id>
+      <posX>637</posX>
+      <posY>1030</posY>
+      <width>1059</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Release Date Label</description>
+      <type>label</type>
+      <label>172</label>
+      <id>0</id>
+      <posX>1525</posX>
+      <posY>962</posY>
+      <width>1260</width>
+      <align>right</align>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Release Date</description>
+      <type>label</type>
+      <label>#st_releasedate</label>
+      <id>0</id>
+      <posX>1555</posX>
+      <posY>960</posY>
+      <width>225</width>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime Label</description>
+      <type>label</type>
+      <label>299</label>
+      <id>0</id>
+      <posX>1525</posX>
+      <posY>997</posY>
+      <width>1260</width>
+      <align>right</align>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime</description>
+      <type>label</type>
+      <label>#st_runtime min</label>
+      <id>0</id>
+      <posX>1555</posX>
+      <posY>995</posY>
+      <width>330</width>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1330</posX>
+      <posY>600</posY>
+      <width>478</width>
+      <height>85</height>
+      <texture>Logos\Certification\#st_rating.png</texture>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Detail Buttons -->
+    <control>
+      <description>Panel BG Right</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1462</posX>
+      <posY>475</posY>
+      <width>514</width>
+      <height>465</height>
+      <visible>control.isvisible(24)</visible>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2d.png</texture>
+      <animation effect="slide" start="2400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="2400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>1497</posX>
+      <posY>603</posY>
+      <layout>StackLayout(1, Vertical, true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <visible>control.isvisible(24)</visible>
+      <animation effect="slide" start="2400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="2400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <control>
+        <description>Show Times</description>
+        <type>button</type>
+        <id>40</id>
+        <label>Show Times</label>
+        <onup>17</onup>
+        <ondown>41</ondown>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',40))</onfocus>
+        <onleft>40</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>font12tc</font>
+        <width>375</width>
+        <height>60</height>
+        <textYOff>10</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>menu_list_focus.png</textureFocus>
+        <textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+      </control>
+      <control>
+        <description>Play Trailer</description>
+        <type>button</type>
+        <id>41</id>
+        <label>Play Trailer</label>
+        <onup>40</onup>
+        <ondown>42</ondown>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',41))</onfocus>
+        <onleft>41</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>font12tc</font>
+        <width>375</width>
+        <height>60</height>
+        <textYOff>10</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>menu_list_focus.png</textureFocus>
+        <textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+      </control>
+      <control>
+        <description>Next</description>
+        <type>button</type>
+        <id>42</id>
+        <label>Next</label>
+        <onup>41</onup>
+        <ondown>43</ondown>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',42))</onfocus>
+        <onleft>42</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>font12tc</font>
+        <width>375</width>
+        <height>60</height>
+        <textYOff>10</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>menu_list_focus.png</textureFocus>
+        <textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+      </control>
+      <control>
+        <description>Previous</description>
+        <type>button</type>
+        <id>43</id>
+        <label>Previous</label>
+        <onup>42</onup>
+        <ondown>40</ondown>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',43))</onfocus>
+        <onleft>43</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>font12tc</font>
+        <width>375</width>
+        <height>60</height>
+        <textYOff>10</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>menu_list_focus.png</textureFocus>
+        <textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+      </control>
+    </control>
+  </controls>
+</window>

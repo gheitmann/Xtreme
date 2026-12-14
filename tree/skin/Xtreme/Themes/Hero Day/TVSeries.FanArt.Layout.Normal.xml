@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+    
+		<!-- :::::::::::::: TOP BAR :::::::::::::: -->
+		<control>
+			<description>CURRENT FILTER Label</description>
+			<type>label</type>
+			<label>#TVSeries.Translation.FanArt.Label: #TVSeries.FanArt.FilterResolution</label>
+			<id>0</id>
+			<posX>172</posX>
+			<posY>40</posY>
+			<width>360</width>
+			<height>27</height>
+			<align>center</align>
+			<font>font13</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>true</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+		</control>
+		
+		<control>
+			<description>Fanart Count</description>
+			<type>label</type>
+			<label>#TVSeries.FanArt.Count #TVSeries.Translation.FanArt.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>330</posY>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>!facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Fanart Count Filmstrip view</description>
+			<type>label</type>
+			<label>#TVSeries.FanArt.Count #TVSeries.Translation.FanArt.Label</label>
+			<id>0</id>
+			<width>375</width>
+			<posX>1890</posX>
+			<posY>1020</posY>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<!-- :::::::::::::: STATUS LABELS :::::::::::::: -->
+		
+		<control>
+			<description>Loading Status</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>352</posY>
+			<align>center</align>
+			<width>1920</width>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<label>#TVSeries.FanArt.LoadingStatus</label>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control>
+			<description>Loading Status</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>930</posY>
+			<width>1920</width>
+			<align>center</align>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<label>#TVSeries.FanArt.LoadingStatus</label>
+			<visible>facadeview.filmstrip</visible>
+		</control>
+		<control>
+			<description>Download Status</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>750</posX>
+			<posY>15</posY>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<label>#TVSeries.FanArt.DownloadingStatus</label>
+		</control>
+			
+		<!-- Selected Facade Item -->
+		<control>
+			<description>Index Item Selected Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>42</posX>
+			<posY>1023</posY>
+			<width>1350</width>
+			<label>#selecteditem [#TVSeries.FanArt.SelectedFanartResolution]</label>
+			<font>font12tc</font>
+			<textcolor>White</textcolor>
+			<textcolor>ff1F1F1F</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>!facadeview.filmstrip+control.isvisible(50)</visible>
+		</control>
+		<control>
+			<description>Selected item Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>975</posY>
+			<width>1920</width>
+			<label>#selecteditem [#TVSeries.FanArt.SelectedFanartResolution]</label>
+			<font>font14tc</font>
+			<align>center</align>
+			<textcolor>ff1F1F1F</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>facadeview.filmstrip+control.isvisible(50)</visible>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-200</posX>
+      <posY>940</posY>
+      <width>2100</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>!facadeview.filmstrip+control.isvisible(50)</visible>
+    </control>
+
+		<!-- :::::::::::::: INFO :::::::::::::: -->
+		<control>
+			<description>Disabled Label</description>
+			<type>label</type>
+			<label>Default:</label>
+			<id>14</id>
+			<posX>42</posX>
+			<posY>945</posY>
+			<width>210</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Disabled Value</description>
+			<type>label</type>
+			<label>#TVSeries.FanArt.SelectedFanartIsDisabled</label>
+			<id>0</id>
+			<posX>270</posX>
+			<posY>946</posY>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Default Label</description>
+			<type>label</type>
+			<label>#TVSeries.Translation.LabelChosen.Label</label>
+			<id>15</id>
+			<posX>42</posX>
+			<posY>982</posY>
+			<width>210</width>
+			<font>font13</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+      <textcolor>ff06729D</textcolor>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control>
+			<description>Default Value</description>
+			<type>label</type>
+			<label>#TVSeries.FanArt.SelectedFanartIsChosen</label>
+			<id>0</id>
+			<posX>270</posX>
+			<posY>984</posY>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control>
+			<description>Default Label</description>
+			<type>label</type>
+			<label>#TVSeries.Translation.LabelChosen.Label</label>
+			<id>15</id>
+			<posX>42</posX>
+			<posY>907</posY>
+			<width>210</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>facadeview.filmstrip</visible>
+		</control>
+		<control>
+			<description>Default Value</description>
+			<type>label</type>
+			<label>#TVSeries.FanArt.SelectedFanartIsChosen</label>
+			<id>0</id>
+			<posX>270</posX>
+			<posY>909</posY>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>facadeview.filmstrip</visible>
+		</control>
+		
+		<!-- :::::::::::::: FACADE :::::::::::::: -->
+		
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<id>28</id>
+			<layout>StackLayout</layout>
+			<posX>90</posX>
+			<posY>145</posY>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="150" start="0,1200">WindowOpen</animation>
+			<animation effect="slide" time="250" end="0,1200">WindowClose</animation>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<control>
+					<description>Graphical Thumbpanel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<posX>37</posX>
+					<posY>390</posY>
+					<width>2010</width>
+					<height>660</height>
+					<onleft>2</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<textureFocus>-</textureFocus>
+					<imageFolder>-</imageFolder>
+					<imageFolderFocus>thumbborder5.png</imageFolderFocus>	
+          <frameNoFocus>mayacdborder2.png</frameNoFocus>
+					<frameFocus>mayacdborder2_focus.png</frameFocus>
+					<font>font14</font>
+					<textYOff>750</textYOff>
+					<!-- Small Thumbnails -->
+					<itemWidth>310</itemWidth>
+					<itemHeight>174</itemHeight>
+					<textureWidth>292</textureWidth>
+					<textureHeight>172</textureHeight>
+					<thumbWidth>276</thumbWidth>
+					<thumbHeight>157</thumbHeight>
+					<thumbPosX>7</thumbPosX>
+					<thumbPosY>7</thumbPosY>
+					<!-- Large Thumbnails -->
+					<itemWidthBig>465</itemWidthBig>
+					<itemHeightBig>275</itemHeightBig>
+					<textureWidthBig>450</textureWidthBig>
+					<textureHeightBig>261</textureHeightBig>
+					<thumbWidthBig>433</thumbWidthBig>
+					<thumbHeightBig>244</thumbHeightBig>
+					<thumbPosXBig>7</thumbPosXBig>
+					<thumbPosYBig>7</thumbPosYBig>
+					<thumbZoom>no</thumbZoom>
+					<enableFocusZoom>no</enableFocusZoom>
+					<spinCanFocus>no</spinCanFocus>
+					<spinPosX>1770</spinPosX>
+					<spinPosY>975</spinPosY>
+					<spinAlign>Right</spinAlign>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff2D2D2D</spinColor>
+				</control>
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<onup>2</onup>
+					<onleft>50</onleft>
+          <onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<posX>60</posX>
+					<posY>630</posY>
+					<font>font12</font>
+					<textYOff>750</textYOff>
+					<width>1800</width>
+					<height>660</height>
+					<scrollOffset>2</scrollOffset>
+					<itemWidth>360</itemWidth>
+					<itemHeight>322</itemHeight>
+					<textureWidth>345</textureWidth>
+					<textureHeight>207</textureHeight>
+					<thumbWidth>330</thumbWidth>
+					<thumbHeight>186</thumbHeight>
+					<thumbPosX>7</thumbPosX>
+					<thumbPosY>10</thumbPosY>
+					<thumbs flipY="true" diffuse="diffusemirrorwide.png"/>
+					<InfoImage flipY="true" diffuse="diffusemirrorwide.png"/>
+					<imageFolder>-</imageFolder>
+					<imageFolderFocus>mayacdborder2.png</imageFolderFocus>
+					<imageFoldernoFocus>-</imageFoldernoFocus>
+					<frame>mayacdborder2.png</frame>
+					<frameFocus>mayacdborder2.png</frameFocus>
+					<showFrame>yes</showFrame>
+					<showFolder>no</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>
+					<spinPosX>885</spinPosX>
+					<spinPosY>1027</spinPosY>
+					<spinAlign>center</spinAlign>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff2D2D2D</spinColor>
+					<thumbAnimation effect="zoom" start="100,100" end="150,150" time="700" tween="circle" ease="inout">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="150,150" end="100,100" time="900" tween="back" ease="inout">unfocus</thumbAnimation>
+				</control>
+			</control>
+		</control>
+  </controls>
+</window>

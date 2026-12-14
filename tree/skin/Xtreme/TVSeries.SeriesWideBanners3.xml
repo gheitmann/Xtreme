@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+
+		<control>
+			<description>Series Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>335</posY>
+			<width>1920</width>
+			<height>20</height>
+			<font>font16tc</font>
+			<align>center</align>
+			<label>#TVSeries.Series.Pretty_Name</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+			<visible>control.isvisible(1237)+facadeview.largeicons</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Genre - ListPoster</description>
+			<type>label</type>
+			<label>#TVSeries.Series.Genre</label>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>374</posY>
+			<width>1920</width>
+			<height>16</height>
+			<font>font13</font>
+			<textcolor>khaki</textcolor>
+			<align>center</align>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+			<visible>control.isvisible(1237)+facadeview.largeicons</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>330</width>
+			<height>33</height>
+			<posX>795</posX>
+			<posY>395</posY>
+			<texture>#TVSeries.Series.FiveStarRatingPath</texture>
+			<visible>control.isvisible(1237)+facadeview.largeicons</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

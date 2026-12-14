@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<strings>
+	<!--<string Field="ExampleTranslation">Example of translated string</string>-->
+	<!--<string Field="ExampleTranslationFromMediaPortal">874</string>-->
+
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="AllMovies">All Movies</string>
+
+	<!-- B -->
+	<string Field="BasicHomeSettings">BasicHome settings...</string>
+	<string Field="BasicHomeMenuType">BasicHome Menù Type:</string>
+	<string Field="BigAnalogClock">Big Analog Clock in BasicHome:</string>
+	<string Field="BigAnalogClockLabel">Choose Big Analog Clock Type in BasicHome</string>
+	<string Field="BasicHomeBigClockType">Big Clock Type in BasicHome:</string>
+	<string Field="BasicHomeBigClockTypeLabel">Choose BasicHome Big Clock Type</string>
+
+	<!-- C -->
+	<string Field="CDRotationMyMusic">CD rotation animation in myMusic</string>
+	<string Field="CDRotationMyVideos">CD rotation animation in myVideos</string>
+	<string Field="CDRotationMovingPicture">CD rotation animation in Moving Pictures</string>
+	<string Field="CDRotationTVSeries">CD rotation animation in TV Series</string>
+	<string Field="CDRotationMyFilms">CD rotation animation in myFilms</string>
+	<string Field="ChooseBasicHomeMenu">Choose BasicHome menù type to be used</string>
+	<string Field="ChooseTVGuideRows">Choose TV Guide rows number you prefer</string>
+	<string Field="ChooseTVMiniGuideRows">Choose TV Mini Guide rows number you prefer</string>
+	<string Field="ChooseRadioGuideRows">Choose Radio Guide rows number you prefer</string>
+	<string Field="ChooseMoviesPlugin">Choose Movies plugin to be used</string>
+	<string Field="ChooseWeatherPlugin">Choose Weather plugin to be used</string>
+	<string Field="ChooseLatestAddedPosition">Choose preferred Latest Added Position</string>
+	<string Field="ChooseTVSeriesWBLayout">Choose preferred TV Series WideBanners layout</string>
+	<string Field="ChooseTVSeriesSeriesImage">Choose type of graphics to use for Series</string>
+	<string Field="ChooseTVSeriesSeasonImage">Choose type of graphics to use for Seasons</string>
+
+	<!-- D -->
+	<string Field="DigitalClocksTimeFormat">Digital Clocks time format</string>
+	<string Field="DigitalClocksTimeFormatLabel">Choose your preferred time format for digital clocks</string>
+
+	<!-- E -->
+	<string Field="ExitShutdownMenu">Exit/Shutdown Menu</string>
+
+	<!-- F -->
+	<string Field="FanartLayout">Fanart Oriented Layout</string>
+	<string Field="FanartHandlerBackdrops">Fanart Handler Backdrops in BasicHome</string>
+
+	<!-- G -->
+	<string Field="GeneralSettings">Xtreme General settings...</string>
+
+	<!-- H -->
+	<string Field="HydeTopbar">Hide Main Topbar</string>
+	<string Field="HydeNaviDock">Hide Navigation Dock</string>
+
+	<!-- I -->
+
+	<!-- J -->
+
+	<!-- K -->
+
+	<!-- L -->
+	<string Field="LatestAddedVisibility">Latest Added Media visibility settings...</string>
+	<string Field="LatestAddedPictures">Latest Added Pictures Enabled</string>
+	<string Field="LatestAddedMusics">Latest Added Musics Enabled</string>
+	<string Field="LatestAddedVideos">Latest Added Videos Enabled</string>
+	<string Field="LatestAddedMovies">Latest Added Movies Enabled</string>
+	<string Field="LatestAddedSeries">Latest Added TV Series Enabled</string>
+	<string Field="LatestAddedOverlayPosition">Latest Added Position</string>
+
+	<!-- M -->
+	<string Field="MoviesPlugin">Main Movies Plugin:</string>
+
+	<!-- N -->
+<string Field="NotAvailableProvider">Not Available for this Provider</string>
+
+	<!-- O -->
+	<string Field="OtherSettings">Other settings...</string>
+	<string Field="OnlineVideos">Online Videos</string>
+
+	<!-- P -->
+
+	<!-- Q -->
+
+	<!-- R -->
+	<string Field="RadioGuideWith">Radio Guide number of rows...</string>
+	<string Field="RoundedMenuBack">Rounded Menu backdrop</string>
+
+	<!-- S -->
+	<string Field="SystemRestart">System Restart</string>
+	<string Field="ShowTopLeftAnaClock">Show Top-Left Analog Clock</string>
+	<string Field="ShowTopRightWClock">Show Top-Right WeatherClock</string>
+	<string Field="ShowContextLabels">Show context labels</string>
+	<string Field="ShowNowPlayingOverlay">Show Now Playing Overlay</string>
+	<string Field="SwitchToBasicMenu">Switch to Basic Home Menu</string>
+	<string Field="SwitchToClassicMenu">Switch to Classic Home Menu</string>
+
+	<!-- T -->
+	<string Field="ToprightWeatherClock">Topright WeatherClock Type:</string>
+	<string Field="ToprightWeatherClockLabel">Choose TopRight WeatherClock Type</string>
+	<string Field="TopleftAnalogClock">TopLeft Analog Clock Type:</string>
+	<string Field="TopleftAnalogClockLabel">Choose TopLeft Analog Clock Type</string>
+	<string Field="TransparentTopbar">Transparent Topbar</string>
+	<string Field="TransparentTopbarBackdrop">Transparent Topbar Backdrop</string>
+	<string Field="TVSettings">TV Section settings...</string>
+	<string Field="TVGuideWith">TV Guide number of rows...</string>
+	<string Field="TVMiniGuideWith">TV Mini Guide number of rows...</string>
+	<string Field="TVSeriesWideBannerLayout">TV Series Widebanners layout...</string>
+	<string Field="TVSeriesSeriesImage">TV Series: for Series use...</string>
+	<string Field="TVSeriesSeasonImage">TV Series: for Season use...</string>
+
+	<!-- U -->
+	<string Field="SmallerFontForBasicHome">Use Smaller font for Menù items</string>
+	<string Field="UnWatched">Unwatched</string>
+	<string Field="UseCdartMyVideos">Use CDArt/Clear Art in myVideos</string>
+	<string Field="UseCdartMyMusic">Use CDArt/Clear Art in myMusic</string>
+	<string Field="UseCdartTVSeries">Use CDArt/Clear Art in TV Series</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="WeatherForecastBackdrop">Weather Forecast with Backdrop</string>
+	<string Field="WeatherRelatedBackgrounds">Weather related Backgrounds</string>
+	<string Field="WeatherPlugin">Main Weather Plugin:</string>
+
+	<!-- X -->
+
+	<!-- Y -->
+
+	<!-- Z -->
+
+</strings>

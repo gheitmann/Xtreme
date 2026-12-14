@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>[control.isvisible(91919292)|control.isvisible(91919291)]+string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>[control.isvisible(91919292)|control.isvisible(91919291)]+!facadeview.coverflow</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+      <visible>!facadeview.coverflow</visible>
+    </control>
+    <control>
+      <description>Coverflow BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>filmstrip_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+      <visible>facadeview.coverflow</visible>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>395</posY>
+      <align>right</align>
+      <font>font14</font>
+      <label>#itemcount #(L(342))</label>
+      <textcolor>ivory</textcolor>
+      <visible>facadeview.list</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>325</posY>
+      <align>right</align>
+      <font>font14</font>
+      <label>#itemcount #(L(342))</label>
+      <textcolor>ivory</textcolor>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>610</posY>
+      <align>right</align>
+      <font>font14</font>
+      <label>#itemcount #(L(342))</label>
+      <textcolor>ivory</textcolor>
+      <visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>322</posY>
+      <width>1855</width>
+      <label>#selecteditem</label>
+      <font>font16tc</font>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Video Genre</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>367</posY>
+      <width>1402</width>
+      <height>20</height>
+      <label>#genre</label>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>410</posY>
+      <width>300</width>
+      <height>38</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>34</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#rating</percentage>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]+!string.equals(#genre, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Rating Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#rating / 10 (#(L(205)) #votes)</label>
+      <posX>410</posX>
+      <posY>406</posY>
+      <width>600</width>
+      <font>font12</font>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]+!string.equals(#genre, )+!string.equals(#rating,0)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>455</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>!facadeview.filmstrip+!facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>455</posY>
+      <width>1980</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>90</posX>
+      <posY>500</posY>
+      <width>330</width>
+      <height>527</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">missing_coverart_video.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(20)+!Control.HasFocus(9)+!Control.HasFocus(4755)+!Control.HasFocus(84623)+!control.hasthumb(500)]]+!string.equals(#VideoResolution,720p)+!string.equals(#VideoResolution,1080p)+!string.equals(#VideoResolution,1080i)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="50">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>90</posX>
+      <posY>500</posY>
+      <width>330</width>
+      <height>527</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">missing_coverart_video_BR.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(20)+!Control.HasFocus(9)+!Control.HasFocus(4755)+!Control.HasFocus(84623)+!control.hasthumb(500)]]+[string.equals(#VideoResolution,720p)|string.equals(#VideoResolution,1080p)|string.equals(#VideoResolution,1080i)]</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="50">WindowClose</animation>
+    </control>
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>90</posX>
+      <posY>500</posY>
+      <width>330</width>
+      <height>527</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">#selectedthumb</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(20)+!Control.HasFocus(9)+!Control.HasFocus(4755)+!Control.HasFocus(84623)]]+!string.equals(#selectedthumb,DefaultFolderBig.png)+!string.equals(#selectedthumb,DefaultDVDRomBig.png)+!string.equals(#selectedthumb,defaultVideoBig.png)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>489</posY>
+      <width>390</width>
+      <height>557</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">DVDCase.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(20)+!Control.HasFocus(9)+!Control.HasFocus(4755)+!Control.HasFocus(84623)]]+!string.equals(#VideoResolution,720p)+!string.equals(#VideoResolution,1080p)+!string.equals(#VideoResolution,1080i)]</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>489</posY>
+      <width>390</width>
+      <height>555</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">BRCase.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|[!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(20)+!Control.HasFocus(9)+!Control.HasFocus(4755)+!Control.HasFocus(84623)]]+[string.equals(#VideoResolution,720p)|string.equals(#VideoResolution,1080p)|string.equals(#VideoResolution,1080i)]</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>379</posX>
+      <posY>544</posY>
+      <width>43</width>
+      <height>52</height>
+      <texture>overlaywubg.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#iswatched,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>390</posX>
+      <posY>550</posY>
+      <width>30</width>
+      <height>30</height>
+      <texture>overlaywatched2.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#iswatched,yes)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>390</posX>
+      <posY>550</posY>
+      <width>30</width>
+      <height>30</height>
+      <texture>overlayunwatched.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#iswatched,no)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Director txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>484</posY>
+      <label>199</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#director, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>513</posY>
+      <label>#director</label>
+      <font>font14</font>
+      <width>402</width>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#director,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>513</posY>
+      <label>N/A</label>
+      <font>font14</font>
+      <width>402</width>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#director,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>559</posY>
+      <label>201</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>588</posY>
+      <width>402</width>
+      <label>#year</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )+!string.equals(#year,1900)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>588</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )+string.equals(#year,1900)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>634</posY>
+      <label>299</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>663</posY>
+      <width>402</width>
+      <label>#runtime</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )+!string.equals(#runtime,0)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>663</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#genre, )+string.equals(#runtime,0)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>709</posY>
+      <label>173</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#mpaarating, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>738</posY>
+      <width>402</width>
+      <label>#mpaarating</label>
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#mpaarating,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>465</posX>
+      <posY>738</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mpaarating,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Director txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>464</posY>
+      <label>199</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#director, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>493</posY>
+      <label>#director</label>
+      <font>font14</font>
+      <width>402</width>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#director,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Director value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>493</posY>
+      <label>N/A</label>
+      <font>font14</font>
+      <width>402</width>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+string.equals(#director,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Year txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>560</posY>
+      <label>201</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>589</posY>
+      <width>402</width>
+      <label>#year</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )+!string.equals(#year,1900)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>589</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )+string.equals(#year,1900)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Runtime txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>464</posY>
+      <label>299</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>493</posY>
+      <width>402</width>
+      <label>#runtime</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )+!string.equals(#runtime,0)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>493</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#genre, )+string.equals(#runtime,0)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>MPAA txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>560</posY>
+      <label>173</label>
+      <font>font13</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#mpaarating, )</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>589</posY>
+      <width>402</width>
+      <label>#mpaarating</label>
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+!string.equals(#mpaarating,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>MPAA Rating</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>500</posX>
+      <posY>589</posY>
+      <width>402</width>
+      <label>N/A</label>
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+string.equals(#mpaarating,unknown)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>660</posY>
+      <width>1980</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<!-- ClearLogo MePoTools-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>9987654</id>
+     	<posX>500</posX>
+  		<posY>830</posY>
+  		<width>320</width>
+		  <align>left</align>
+     	<keepaspectratio>yes</keepaspectratio>
+      <texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#imdbnumber)).png</texture>
+     	<visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible> 
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+   	</control>
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>9987656</id>
+     	<posX>940</posX>
+  		<posY>485</posY>
+  		<width>400</width>
+		  <align>left</align>
+     	<keepaspectratio>yes</keepaspectratio>
+      <texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#imdbnumber)).png</texture>
+     	<visible>facadeview.filmstrip</visible> 
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+   	</control>
+	 
+<!-- ClearLogo DVDArt-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>9987655</id>
+     	<posX>500</posX>
+  		<posY>830</posY>
+  		<width>320</width>
+		  <align>left</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#(string.trim(#imdbnumber)).png</texture>
+     	<visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!control.hasthumb(9987654)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+   	</control>
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>9987657</id>
+     	<posX>940</posX>
+  		<posY>485</posY>
+  		<width>400</width>
+		  <align>left</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#(string.trim(#imdbnumber)).png</texture>
+     	<visible>facadeview.filmstrip+!control.hasthumb(9987656)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+   	</control>
+    
+  </controls>
+</window>

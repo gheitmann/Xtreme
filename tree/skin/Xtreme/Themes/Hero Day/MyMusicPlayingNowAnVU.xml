@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>510</id>
+  <defaultcontrol>5101</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <vumeter>yes</vumeter>
+  <define>#header.image:music_logo.png</define>
+  <define>#header.label:4540</define>
+  <define>#useRandomMusicFanart:Yes</define>
+  <define>#usePlayFanart:Yes</define>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <type>label</type>
+      <description>Dummy label to cause focus on top tracks / related tracks</description>
+      <id>888</id>
+      <posX>3090</posX>
+      <label>-</label>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Dummy label</description>
+      <id>1</id>
+      <posX>3090</posX>
+      <label>-</label>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.music.play.fanart2.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.music.play.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.music.play.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Standard'))">MyMusicPlayingNowAnVU.layout.normal.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">MyMusicPlayingNowAnVU.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">MyMusicPlayingNowAnVU.layout.simple.xml</include>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <!-- TOPBAR Controls-->
+    <control>
+			<type>image</type>
+			<posX>510</posX>
+			<posY>0</posY>
+			<height>82</height>
+      <width>907</width>
+      <texture>Bararea.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>!skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+			<type>image</type>
+			<posX>574</posX>
+			<posY>12</posY>
+			<height>64</height>
+      <width>780</width>
+      <texture>Bararea1.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>!skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+			<type>image</type>
+			<posX>792</posX>
+			<posY>21</posY>
+			<height>48</height>
+      <width>345</width>
+      <texture>Bararea2.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>!skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+
+    <control>
+			<type>image</type>
+			<posX>510</posX>
+			<posY>0</posY>
+			<height>82</height>
+      <width>907</width>
+      <texture>Bararea_tr.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+			<type>image</type>
+			<posX>574</posX>
+			<posY>12</posY>
+			<height>64</height>
+      <width>780</width>
+      <texture>Bararea1_tr.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+			<type>image</type>
+			<posX>792</posX>
+			<posY>21</posY>
+			<height>48</height>
+      <width>345</width>
+      <texture>Bararea2_tr.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+      <visible>skin.hassetting(#skin.topbar.transparent)+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+
+    <control>
+			<type>image</type>
+			<posX>922</posX>
+      <posY>0</posY>
+      <width>82</width>
+      <height>82</height>
+      <texture>ButtonBig.png</texture>
+			<colorDiffuse>effffffff</colorDiffuse>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Back button</description>
+      <type>button</type>
+      <id>21</id>
+      <posX>607</posX>
+      <posY>28</posY>
+      <width>40</width>
+      <height>31</height>
+      <textureFocus>back_enabled.png</textureFocus>
+      <textureNoFocus>back_disabled.png</textureNoFocus>
+      <action>10</action>
+      <label>-</label>
+      <action>10</action>
+      <onleft>31</onleft>
+      <onright>26</onright>
+      <onup>21</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>basichome button</description>
+      <type>button</type>
+      <id>26</id>
+      <posX>652</posX>
+      <posY>28</posY>
+      <width>36</width>
+      <height>27</height>
+      <textureFocus>Basic_focus.png</textureFocus>
+      <textureNoFocus>Basic_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <action>115</action>
+      <onleft>21</onleft>
+      <onright>290</onright>
+      <onup>26</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>VideoWallpaper button</description>
+      <type>button</type>
+      <id>290</id>
+      <posX>697</posX>
+      <posY>31</posY>
+      <width>27</width>
+      <height>22</height>
+      <textureFocus>tvdesktop_focus.png</textureFocus>
+      <textureNoFocus>tvdesktop_nofocus.png</textureNoFocus>
+      <action>97</action>
+      <label>-</label>
+      <action>101</action>
+      <onleft>26</onleft>
+      <onright>27</onright>
+      <onup>31</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>stop button</description>
+      <type>button</type>
+      <id>27</id>
+      <posX>742</posX>
+      <posY>28</posY>
+      <width>30</width>
+      <height>30</height>
+      <textureFocus>stop_enabled.png</textureFocus>
+      <textureNoFocus>stop_disabled.png</textureNoFocus>
+      <action>13</action>
+      <label>-</label>
+      <onleft>26</onleft>
+      <onright>22</onright>
+      <onup>27</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>back button</description>
+      <type>button</type>
+      <id>22</id>
+      <posX>820</posX>
+      <posY>33</posY>
+      <width>37</width>
+      <height>19</height>
+      <textureFocus>skipback_enabled.png</textureFocus>
+      <textureNoFocus>skipback_disabled.png</textureNoFocus>
+      <action>15</action>
+      <label>-</label>
+      <onleft>27</onleft>
+      <onright>23</onright>
+      <onup>22</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Rewind button</description>
+      <type>button</type>
+      <id>23</id>
+      <posX>870</posX>
+      <posY>33</posY>
+      <width>37</width>
+      <height>19</height>
+      <textureFocus>rew_enabled.png</textureFocus>
+      <textureNoFocus>rew_disabled.png</textureNoFocus>
+      <action>78</action>
+      <label>-</label>
+      <onleft>22</onleft>
+      <onright>24</onright>
+      <onup>22</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>play button</description>
+      <type>button</type>
+      <id>24</id>
+      <posX>922</posX>
+      <posY>0</posY>
+      <width>82</width>
+      <height>82</height>
+      <textureFocus>ButtonBig_Play_Focus.png</textureFocus>
+      <textureNoFocus>ButtonBig_Play.png</textureNoFocus>
+      <visible>!player.playing+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <action>79</action>
+      <label>-</label>
+      <onleft>23</onleft>
+      <onright>25</onright>
+      <onup>24</onup>
+      <ondown>166</ondown>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>pause button</description>
+      <type>button</type>
+      <id>25</id>
+      <posX>922</posX>
+      <posY>0</posY>
+      <width>82</width>
+      <height>82</height>
+      <textureFocus>ButtonBig_Pause_Focus.png</textureFocus>
+      <textureNoFocus>ButtonBig_Pause.png</textureNoFocus>
+      <visible>player.playing+string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <action>12</action>
+      <label>-</label>
+      <onleft>24</onleft>
+      <onright>30</onright>
+      <onup>25</onup>
+      <ondown>166</ondown>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>forward button</description>
+      <type>button</type>
+      <id>30</id>
+      <posX>1018</posX>
+      <posY>33</posY>
+      <width>37</width>
+      <height>19</height>
+      <textureFocus>forward_enabled.png</textureFocus>
+      <textureNoFocus>forward_disabled.png</textureNoFocus>
+      <action>77</action>
+      <label>-</label>
+      <onleft>25</onleft>
+      <onright>31</onright>
+      <onup>29</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>next button</description>
+      <type>button</type>
+      <id>31</id>
+      <posX>1068</posX>
+      <posY>33</posY>
+      <width>37</width>
+      <height>19</height>
+      <textureFocus>skipforward_enabled.png</textureFocus>
+      <textureNoFocus>skipforward_disabled.png</textureNoFocus>
+      <action>14</action>
+      <label>-</label>
+      <onleft>30</onleft>
+      <onright>103</onright>
+      <onup>29</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+			<control>
+			<description>volume_down button</description>
+			<type>button</type>
+			<id>103</id>
+			<posX>1152</posX>
+			<posY>28</posY>
+			<width>33</width>
+			<height>30</height>
+			<textureFocus>Volume_minus_focus.png</textureFocus>
+			<textureNoFocus>Volume_minus.png</textureNoFocus>
+			<sound>click.wav</sound>
+			<label>-</label>
+			<hover>-</hover>
+			<hoverX>546</hoverX>
+			<hoverY>712</hoverY>
+			<hoverWidth>399</hoverWidth>
+			<hoverHeight>63</hoverHeight>
+			<action>102</action>
+			<onleft>31</onleft>
+			<onright>102</onright>
+			<onup>50</onup>
+			<ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+		</control>
+		<control>
+			<description>volume_up button</description>
+			<type>button</type>
+			<id>102</id>
+			<posX>1197</posX>
+			<posY>25</posY>
+			<width>39</width>
+			<height>34</height>
+			<textureFocus>Volume_plus_focus.png</textureFocus>
+			<textureNoFocus>Volume_plus.png</textureNoFocus>
+			<sound>click.wav</sound>
+			<label>-</label>
+			<hover>-</hover>
+			<hoverX>546</hoverX>
+			<hoverY>712</hoverY>
+			<hoverWidth>399</hoverWidth>
+			<hoverHeight>63</hoverHeight>
+			<action>103</action>
+			<onleft>103</onleft>
+			<onright>300</onright>
+			<onup>50</onup>
+			<ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="110,110" time="100">focus</animation>
+      <animation effect="zoom" start="110,110" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+		</control>
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>300</id>
+      <posX>1242</posX>
+      <posY>30</posY>
+      <width>27</width>
+      <height>27</height>
+      <textureFocus>exit_focus.png</textureFocus>
+      <textureNoFocus>exit_nofocus.png</textureNoFocus>
+      <action>97</action>
+      <label>-</label>
+      <action>97</action>
+      <onleft>102</onleft>
+      <onright>310</onright>
+      <onup>31</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Shutdown button</description>
+      <type>button</type>
+      <id>310</id>
+      <posX>1287</posX>
+      <posY>27</posY>
+      <width>27</width>
+      <height>30</height>
+      <textureFocus>button_shutdown_focus.png</textureFocus>
+      <textureNoFocus>button_shutdown_nofocus.png</textureNoFocus>
+      <action>97</action>
+      <label>-</label>
+      <action>99</action>
+      <onleft>300</onleft>
+      <onright>611</onright>
+      <onup>31</onup>
+      <ondown>166</ondown>
+			<visible>string.equals(#skin.layout,Standard)+!skin.hassetting(#skin.hyde.topbar)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="100">focus</animation>
+      <animation effect="zoom" start="120,120" end="100,100" time="300">unfocus</animation>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="600">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

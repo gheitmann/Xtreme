@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<strings>
+	<!--<string Field="ExampleTranslation">Example of translated string</string>-->
+	<!--<string Field="ExampleTranslationFromMediaPortal">874</string>-->
+
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="AllMovies">Tous les films</string>
+
+	<!-- B -->
+	<string Field="BasicHomeSettings">BasicHome réglages...</string>
+	<string Field="BasicHomeMenuType">Menu Type pour le BasicHome:</string>
+	<string Field="BigAnalogClock">Grande horloge pour BasicHome:</string>
+	<string Field="BigAnalogClockLabel">Choisissez grande horloge analogique pour BasicHome</string>
+	<string Field="BasicHomeBigClockType">Type de grosse horloge pour BasicHome:</string>
+	<string Field="BasicHomeBigClockTypeLabel">Sélectionner Type de grosse horloge pour BasicHome</string>
+
+	<!-- C -->
+	<string Field="CDRotationMyMusic">CD animation de rotation en Ma Musique</string>
+	<string Field="CDRotationMyVideos">CD animation de rotation en Mes Vidéos</string>
+	<string Field="CDRotationMovingPicture">CD animation de rotation en Moving Pictures</string>
+	<string Field="CDRotationTVSeries">CD animation de rotation en Séries TV</string>
+	<string Field="CDRotationMyFilms">CD animation de rotation en Mes Films</string>
+	<string Field="ChooseBasicHomeMenu">Choisissez le type de menu BasicHome être utilisé</string>
+	<string Field="ChooseTVGuideRows">Choisissez Guide TV nombre de lignes</string>
+	<string Field="ChooseTVMiniGuideRows">Choisissez TV Guide Mini nombre de lignes</string>
+	<string Field="ChooseRadioGuideRows">Choisissez Guide Radio nombre de lignes</string>
+	<string Field="ChooseMoviesPlugin">Choisissez Films plug-in pour être utilisé</string>
+	<string Field="ChooseWeatherPlugin">Choisissez plugin Weather pour être utilisé</string>
+	<string Field="ChooseLatestAddedPosition">Choisissez Récemment ajouté position</string>
+	<string Field="ChooseTVSeriesWBLayout">Choisissez Séries TV bannières larges mise en page</string>
+	<string Field="ChooseTVSeriesSeriesImage">Choisissez le type de graphique à utiliser pour la Série</string>
+	<string Field="ChooseTVSeriesSeasonImage">Choisissez le type de graphique à utiliser pour les Saisons</string>
+
+	<!-- D -->
+	<string Field="DigitalClocksTimeFormat">Format de l'heure pour les horloges digital</string>
+	<string Field="DigitalClocksTimeFormatLabel">Format heure préféré pour les horloges digital</string>
+
+	<!-- E -->
+	<string Field="ExitShutdownMenu">Menu d'Arrêt/Fermeture</string>
+
+	<!-- F -->
+	<string Field="FanartLayout">Mise en page fanart orienté</string>
+	<string Field="FanartHandlerBackdrops">Fanart gestionnaire fond dans BasicHome</string>
+
+	<!-- G -->
+	<string Field="GeneralSettings">Paramètres généraux Xtreme...</string>
+
+	<!-- H -->
+	<string Field="HydeTopbar">Cacher topbar</string>
+	<string Field="HydeNaviDock">Cacher le dock de navigation</string>
+
+	<!-- I -->
+
+	<!-- J -->
+
+	<!-- K -->
+
+	<!-- L -->
+	<string Field="LatestAddedVisibility">Visibilité Récemment ajouté...</string>
+	<string Field="LatestAddedPictures">Derniers photos ajoutées activés</string>
+	<string Field="LatestAddedMusics">Derniers musiques ajoutés activés</string>
+	<string Field="LatestAddedVideos">Derniers vidéos ajoutés activés</string>
+	<string Field="LatestAddedMovies">Derniers films ajoutés activés</string>
+	<string Field="LatestAddedSeries">Derniers séries TV ajoutés activés</string>
+	<string Field="LatestAddedOverlayPosition">Récemment ajouté position</string>
+
+	<!-- M -->
+	<string Field="MoviesPlugin">Films plug-in:</string>
+
+	<!-- N -->
+<string Field="NotAvailableProvider">Non disponible pour ce Fournisseur</string>
+
+	<!-- O -->
+	<string Field="OtherSettings">Autres paramètres...</string>
+	<string Field="OnlineVideos">Vidéos en ligne</string>
+
+	<!-- P -->
+
+	<!-- Q -->
+
+	<!-- R -->
+	<string Field="RadioGuideWith">Nombre de lignes Guide de la radio...</string>
+	<string Field="RoundedMenuBack">Arrière-plan de menu arrondi</string>
+
+	<!-- S -->
+	<string Field="SystemRestart">Redémarrage du système</string>
+	<string Field="ShowTopLeftAnaClock">Montrer horloge en haut à gauche</string>
+	<string Field="ShowTopRightWClock">Montrer horloge-météo en haut à droite</string>
+	<string Field="ShowContextLabels">Montrer les étiquettes de contexte</string>
+	<string Field="ShowNowPlayingOverlay">Montrer Lecture en cours</string>
+	<string Field="SwitchToBasicMenu">Aller au menu BasicHome</string>
+	<string Field="SwitchToClassicMenu">Aller au menu Classique</string>
+
+	<!-- T -->
+	<string Field="ToprightWeatherClock">Horloge météo en haut à droite:</string>
+	<string Field="ToprightWeatherClockLabel">Choisissez horloge météo Haut-Droite</string>
+	<string Field="TopleftAnalogClock">Horloge en haut à gauche:</string>
+	<string Field="TopleftAnalogClockLabel">Choisissez horloge analogique Haut-Gauche</string>
+	<string Field="TransparentTopbar">Bar top transparent</string>
+	<string Field="TransparentTopbarBackdrop">Toile de fond topbar Transparent</string>
+	<string Field="TVSettings">Réglages de la section TV...</string>
+	<string Field="TVGuideWith">Nombre de lignes guide TV...</string>
+	<string Field="TVMiniGuideWith">Nombre de lignes Mini-Guide TV...</string>
+	<string Field="TVSeriesWideBannerLayout">Séries TV bannières larges mise en page...</string>
+	<string Field="TVSeriesSeriesImage">Série TV: pour la Série utilise...</string>
+	<string Field="TVSeriesSeasonImage">Série TV: pour les Saisons utilise...</string>
+
+	<!-- U -->
+	<string Field="SmallerFontForBasicHome">Police plus petite pour le menu BasicHome</string>
+	<string Field="UnWatched">A voir</string>
+	<string Field="UseCdartMyVideos">Utilisez CDArt / ClearArt en Mes Vidéos</string>
+	<string Field="UseCdartMyMusic">Utilisez CDArt/ClearArt en Ma Musique</string>
+	<string Field="UseCdartTVSeries">Use CDArt/Clear Art in TV Series</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="WeatherForecastBackdrop">Météo avec fond dans BasicHome</string>
+	<string Field="WeatherRelatedBackgrounds">Fonds d'écran liés à la météo dans BasicHome</string>
+	<string Field="WeatherPlugin">Plugin météo:</string>
+
+	<!-- X -->
+
+	<!-- Y -->
+
+	<!-- Z -->
+
+</strings>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>16003</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label: </define>
+  <define>#header.image:newsfeed_logo.png</define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <controls>
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Infoservice\Background.jpg</texture>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">infoservice.twitter.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">infoservice.twitter.layout.normal.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1875</posX>
+      <posY>330</posY>
+      <width>307</width>
+      <height>22</height>
+      <label>#infoservice.twitter.itemcount #infoservice.twitter.itemtype</label>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font12</font>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>547</posX>
+      <posY>330</posY>
+      <width>1020</width>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#infoservice.twitter.selected.username</label>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>46</posX>
+      <posY>408</posY>
+      <width>346</width>
+      <height>346</height>
+      <texture>album_preview_thumb_background.png</texture>
+      <visible>control.hasthumb(101)</visible>
+    </control>
+    <control>
+      <description>Site Logo</description>
+      <type>image</type>
+      <id>101</id>
+      <posX>67</posX>
+      <posY>427</posY>
+      <width>298</width>
+      <height>298</height>
+      <texture>#infoservice.twitter.selected.userpicture</texture>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>159</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>412</width>
+      <height>1080</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>540</width>
+        <height>1080</height>
+        <texture>Backslide3.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="10" start="-450,0">visible</animation>
+        <animation effect="slide" time="10" end="-450,0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="10" end="-450,0">hidden</animation>
+        <animation effect="slide" time="10" start="-450,0">visible</animation>
+        <posX>30</posX>
+        <posY>120</posY>
+        <layout>StackLayout(1, Vertical, true)</layout>
+        <control>
+          <description>Refresh Button</description>
+          <type>button</type>
+          <id>2</id>
+          <width>460</width>
+          <label/>
+          <onleft>2</onleft>
+          <onright>50</onright>
+          <onup>215</onup>
+          <ondown>4</ondown>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+        <control>
+          <description>RSS feed select</description>
+          <type>button</type>
+          <id>4</id>
+          <width>460</width>
+          <label/>
+          <onleft>4</onleft>
+          <onright>50</onright>
+          <onup>2</onup>
+          <ondown>5</ondown>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+		    <control>
+          <description>All feeds</description>
+          <type>button</type>
+          <id>5</id>
+          <width>460</width>
+          <label/>
+          <onleft>5</onleft>
+          <onright>50</onright>
+          <onup>4</onup>
+          <ondown>2</ondown>
+          <textcolorNoFocus>ff272727</textcolorNoFocus>
+          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+      </control>
+      <control>
+       <description>MP Logo</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>135</posX>
+        <posY>45</posY>
+        <width>225</width>
+        <height>225</height>
+        <texture>mplogo_xtreme.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <animation effect="slide" time="100" start="-450,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-450,0" reversible="false">hidden</animation>
+      </control>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <posX>547</posX>
+        <posY>390</posY>
+        <width>1350</width>
+        <height>682</height>
+        <font>font14</font>
+        <onleft>2</onleft>
+        <textXOff>66</textXOff>
+        <IconXOff>70</IconXOff>
+        <textYOff>0</textYOff>
+        <textYOff2>0</textYOff2>
+        <textcolor>ff06729D</textcolor>
+        <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+        <textcolor2>ff0682B3</textcolor2>
+        <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+        <textcolor3>ff06729D</textcolor3>
+        <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+        <selectedColor>ff6B4000</selectedColor>
+        <selectedColor2>ff7D4B00</selectedColor2>
+        <remoteColor>ff4D4D4D</remoteColor>
+        <remoteColor2>ffB26B00</remoteColor2>
+        <playedColor>ff0b5b44</playedColor>
+        <playedColor2>ff0b5b44</playedColor2>
+        <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+				<spinWidth>51</spinWidth>
+				<spinHeight>42</spinHeight>
+        <spinPosX>1725</spinPosX>
+        <spinPosY>1020</spinPosY>
+				<spinColor>ff2D2D2D</spinColor>
+        <unfocusedAlpha>0xFF</unfocusedAlpha>
+      </control>
+      <control>
+        <description>Chosen Story description</description>
+        <type>textboxscrollup</type>
+        <id>506</id>
+        <posX>547</posX>
+        <posY>795</posY>
+        <width>1200</width>
+        <height>262</height>
+        <label>-</label>
+        <font>font12</font>
+        <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+      </control>
+    </control>
+    <import>common.overlays.main.xml</import>
+  </controls>
+</window>

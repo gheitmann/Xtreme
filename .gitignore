@@ -1,0 +1,5 @@
+dist/*.mpe1
+_incoming/*.mpe1
+_incoming/mpe/
+packaging/indexed.xml
+packaging/template.xml

@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#headershort.label</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>200</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 1b</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>200</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Filmstrip_overlay2.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+      <control>
+        <description>Buttun Panel BG</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>-50</posX>
+        <posY>370</posY>
+        <width>627</width>
+        <height>700</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+        <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+        <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      </control>
+      <control>
+        <description>Skin Logo</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>85</posX>
+        <posY>469</posY>
+        <width>429</width>
+        <height>34</height>
+        <texture>Xtreme_Logo3.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <align>center</align>
+        <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+        <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      </control>
+        <control>
+          <description>group element</description>
+          <type>group</type>
+          <posX>82</posX>
+          <posY>550</posY>
+          <layout>StackLayout</layout>
+          <dimColor>0xddffffff</dimColor>
+          <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+          <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+          <control>
+            <id>2</id>
+            <description>TvWish</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onright>50</onright>
+            <onleft>2</onleft>
+            <onup>215</onup>
+            <ondown>3</ondown>
+            <hyperlink>70943675</hyperlink>
+          </control>
+          <control>
+            <id>3</id>
+            <description>Update</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onright>50</onright>
+            <onleft>3</onleft>
+            <onup>2</onup>
+            <ondown>4</ondown>
+          </control>
+          <control>
+            <id>4</id>
+            <description>Sort</description>
+            <type>sortbutton</type>
+            <width>440</width>
+            <font>font13b</font>
+            <offsetSortButtonX>380</offsetSortButtonX>
+            <textureAscending>sort_up2.png</textureAscending>
+            <onright>50</onright>
+            <onleft>4</onleft>
+            <onup>3</onup>
+            <ondown>5</ondown>
+          </control>
+          <control>
+            <id>5</id>
+            <description>Filter</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onright>50</onright>
+            <onleft>5</onleft>
+            <onup>4</onup>
+            <ondown>6</ondown>
+          </control>
+          <control>
+            <id>6</id>
+            <description>TV</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onright>50</onright>
+            <onleft>6</onleft>
+            <onup>5</onup>
+            <ondown>7</ondown>
+            <hyperlink>1</hyperlink>
+            <label>100001</label>
+          </control>
+          <control>
+            <id>7</id>
+            <description>Recordings</description>
+            <type>button</type>
+            <width>440</width>
+            <font>font13b</font>
+            <onright>50</onright>
+            <onleft>7</onleft>
+            <onup>6</onup>
+            <ondown>8</ondown>
+            <hyperlink>603</hyperlink>
+            <label>604</label>
+          </control>
+        </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1020</posX>
+      <posY>612</posY>
+      <width>950</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+      <control>
+        <id>50</id>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <onleft>2</onleft>
+        <onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+        <posX>1125</posX>
+        <posY>615</posY>
+        <width>783</width>
+        <height>500</height>
+        <scrollOffset>1</scrollOffset>
+        <textureHeight>58</textureHeight>
+        <textcolor>ff06729D</textcolor>
+        <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+        <textcolor2>ff04506E</textcolor2>
+        <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+        <textcolor3>ff06729D</textcolor3>
+        <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+        <selectedColor>ff6B4000</selectedColor>
+        <selectedColor2>ff7D4B00</selectedColor2>
+        <remoteColor>ff4D4D4D</remoteColor>
+        <remoteColor2>ffB26B00</remoteColor2>
+        <playedColor>ff0b5b44</playedColor>
+        <playedColor2>ff0b5b44</playedColor2>
+        <textureFocus>list_sub_focus_arrow_large2.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+				<spinColor>ff1F1F1F</spinColor>
+        <unfocusedAlpha>0xFF</unfocusedAlpha>
+        <dimColor>ffffffff</dimColor>
+        <spinPosX>1790</spinPosX>
+        <spinPosY>1035</spinPosY>
+        <spinWidth>48</spinWidth>
+        <spinHeight>39</spinHeight>
+        <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1020</posX>
+      <posY>1025</posY>
+      <width>950</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>61</id>
+      <type>fadelabel</type>
+      <posX>600</posX>
+      <posY>1030</posY>
+      <width>1345</width>
+      <label>#status.label</label>
+      <textcolor>ff606060</textcolor>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>480</posX>
+      <posY>570</posY>
+      <width>800</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>71</id>
+      <type>fadelabel</type>
+      <posX>600</posX>
+      <posY>571</posY>
+      <width>267</width>
+      <label>#channel.label</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#episodename.label,)</visible>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>72</id>
+      <type>fadelabel</type>
+      <posX>1110</posX>
+      <posY>571</posY>
+      <width>223</width>
+      <align>RIGHT</align>
+      <label>#duration.label</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#episodename.label,)</visible>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>73</id>
+      <type>fadelabel</type>
+      <posX>600</posX>
+      <posY>571</posY>
+      <width>1000</width>
+      <label>#channel.label  -  #episodename.label (#duration.label)</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>!string.equals(#episodename.label,)</visible>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>500</posX>
+      <posY>612</posY>
+      <width>650</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>70</id>
+      <type>textboxscrollup</type>
+      <posX>600</posX>
+      <posY>624</posY>
+      <width>528</width>
+      <height>383</height>
+      <label>#textbox.label</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.6</lineSpacing>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>500</posX>
+      <posY>1025</posY>
+      <width>650</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>22</id>
+      <description>Modus</description>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>522</posY>
+      <font>font16tc</font>
+      <align>left</align>
+      <label>#modus.label</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>2847</posX>
+      <posY>492</posY>
+      <width>531</width>
+      <label>#episodepart.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>74</id>
+      <type>fadelabel</type>
+      <posX>2845</posX>
+      <posY>345</posY>
+      <width>529</width>
+      <label>#episodename.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>75</id>
+      <type>fadelabel</type>
+      <posX>1890</posX>
+      <posY>572</posY>
+      <width>529</width>
+      <label>#type.label</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

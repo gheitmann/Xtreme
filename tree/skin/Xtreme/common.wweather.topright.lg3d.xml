@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Weather Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1635</posX>
+      <posY>0</posY>
+      <width>270</width>
+      <height>132</height>
+      <texture>LGClock.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1683</posX>
+      <posY>28</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#(iif(and(eq(#skin.basichome.wclocktype,'Digital'),eq(#skin.clock.timeformat,'12-hour')),switch(eq(cint(#SkinInfo.Hour),0),12,and(gte(cint(#SkinInfo.Hour),1),lte(cint(#SkinInfo.Hour),12)),cint(#SkinInfo.Hour),and(gte(cint(#SkinInfo.Hour),13),lte(cint(#SkinInfo.Hour),23)),sub(cint(#SkinInfo.Hour),12)),cint(#SkinInfo.Hour)))</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1764</posX>
+      <posY>23</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font16</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>AM/PM Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1683</posX>
+      <posY>20</posY>
+      <label>#(iif(and(eq(#skin.clock.timeformat,'12-hour'),gte(cint(#SkinInfo.Hour),12),lt(cint(#SkinInfo.Hour),24)),'PM','AM'))</label>
+      <font>font9</font>
+      <align>left</align>
+      <textcolor>black</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,12-hour)</visible>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1669</posX>
+      <posY>13</posY>
+      <width>162</width>
+      <label>#date</label>
+      <font>font8</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

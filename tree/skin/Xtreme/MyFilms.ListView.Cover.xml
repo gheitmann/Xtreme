@@ -1,0 +1,177 @@
+﻿<window>
+  <controls>
+
+    <!-- MENU COVER -->
+    <control>
+      <description>Art for Menu</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>100</posX>
+      <posY>285</posY>
+      <width>437</width>
+      <height>658</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png" mask="videothumbmask.png">#myfilms.menuimage</texture>
+      <visible>[facadeview.list|facadeview.album]+Control.isvisible(40)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" time="250" tween="cubic" easing="inout" start="100,100" end="10,10" reversible="true" condition="!Control.isvisible(40)">conditional</animation>
+    </control>
+
+    <!-- FILMS COVER -->
+    <control>
+      <description>No Cover Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>83</posX>
+      <posY>343</posY>
+      <width>376</width>
+      <height>572</height>
+      <texture mask="video_poster_mask.png">missing_coverart_video.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.isvisible(36)|Control.isvisible(39)]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+
+    <control>
+      <description>Cover Art for Films</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>83</posX>
+      <posY>343</posY>
+      <width>376</width>
+      <height>572</height>
+      <texture mask="video_poster_mask.png">#myfilms.coverimage</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.isvisible(36)|Control.isvisible(39)]+!string.equals(#myfilms.coverimage,Cover2.jpg)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+
+    <control>
+      <description>Frame for Films</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>330</posY>
+      <width>443</width>
+      <height>606</height>
+      <texture>DVDCase.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[control.isvisible(36)|control.isvisible(39)]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|control.isvisible(39)">conditional</animation>
+    </control>
+
+    <control>
+      <description>Collection Banner</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>286</posX>
+      <posY>335</posY>
+      <width>180</width>
+      <height>180</height>
+      <texture>myfilms\collection.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.isvisible(36)|Control.isvisible(39)]+!string.equals(#myfilms.user.mastertitle.groupcount,)+!control.isvisible(34)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|control.isvisible(39)">conditional</animation>
+    </control>
+
+    <!-- Watched/Unwatched Icon -->
+    <control>
+      <description>Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>418</posX>
+      <posY>385</posY>
+      <width>48</width>
+      <height>58</height>
+      <texture>overlaywubg.png</texture>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+[facadeview.list|facadeview.album]+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>UnWatched Icon</description>
+      <id>1</id>
+      <posX>428</posX>
+      <posY>393</posY>
+      <width>30</width>
+      <height>30</height>
+      <texture>tvseries_UnWatched.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+[facadeview.list|facadeview.album]+!string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|control.isvisible(39)">conditional</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>Watched Icon</description>
+      <id>1</id>
+      <posX>428</posX>
+      <posY>393</posY>
+      <width>30</width>
+      <height>30</height>
+      <texture>overlaywatched2.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[control.isvisible(36)|Control.isvisible(39)]+[facadeview.list|facadeview.album]+string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="slide" tween="cubic" easing="inout" time="250" start="-450" condition="Control.isvisible(36)|control.isvisible(39)">conditional</animation>
+    </control>
+
+    <!-- VIEWS COVER -->
+
+    <control>
+      <description>Cover Art for Views</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>340</posY>
+      <width>380</width>
+      <height>630</height>
+      <texture mask="videothumbmask.png">#myfilms.viewcoverimage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <valign>top</valign>
+      <visible>[facadeview.list|facadeview.album]+[Control.isvisible(37)|Control.isvisible(36)|string.equals(#myfilms.groupcoverimage)]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" time="250" tween="cubic" easing="inout" start="100,100" end="30,30" center="72,80" reversible="true" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+
+    <!-- PERSONS COVER -->
+
+    <control>
+      <description>Cover Art for Persons</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>75</posX>
+      <posY>340</posY>
+      <width>390</width>
+      <height>603</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="videothumbmask.png">#myfilms.personcoverimage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>top</valign>
+      <visible>[facadeview.list|facadeview.album]+[Control.isvisible(38)|Control.isvisible(36)|string.equals(#myfilms.groupcoverimage)]</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" time="250" tween="cubic" easing="inout" start="100,100" end="30,30" center="772,162" reversible="true" condition="Control.isvisible(36)|Control.isvisible(39)">conditional</animation>
+    </control>
+
+  </controls>
+</window>

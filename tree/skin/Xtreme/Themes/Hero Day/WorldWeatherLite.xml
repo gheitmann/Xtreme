@@ -1,0 +1,2825 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>79770</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:8</define>
+  <define>#header.hover:hover_my weather.png</define>
+  <define>#header.image:weather_logo.png</define>
+  <define>#selecteditem:</define>
+  <define>#itemcount:</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>weather background image WW</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>120</posY>
+      <width>1920</width>
+      <height>870</height>
+      <texture>weather/backgrounds/#WorldWeather.TodayIconNumber.jpg</texture>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+	    <animation effect="fade" start="0" end="150" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>weather background image WW</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>weather/backgrounds/#WorldWeather.TodayIconNumber.jpg</texture>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+	    <animation effect="fade" start="0" end="100" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>70ffffff</colordiffuse>
+			<animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+			<description>Overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>Basichome_overlay.png</texture>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>background Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>string.equals(#skin.layout,Simple and Clean)</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+			<description>Overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>Fanart_overlay.png</texture>
+      <visible>string.equals(#skin.layout,Simple and Clean)</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+			<description>Overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>Fanart_overlay2.png</texture>
+      <visible>!string.equals(#skin.layout,Simple and Clean)</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when WorldWeather Lite is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(79770,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <control>
+      <description>Current Weather Provider BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>262</posX>
+      <posY>927</posY>
+      <width>472</width>
+      <height>60</height>
+      <texture>WeaProBackPanel.png</texture>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>TWC Logo</description>
+      <type>image</type>
+      <id>101</id>
+      <posX>405</posX>
+      <posY>933</posY>
+      <width>180</width>
+      <height>46</height>
+      <texture>#WorldWeather.ProviderImage</texture>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Weather BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>-15</posY>
+      <width>900</width>
+      <height>1020</height>
+      <texture>panel2c.png</texture>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+			<description>Current condition static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>232</posX>
+			<posY>138</posY>
+      <width>540</width>
+      <height>30</height>
+			<align>center</align>
+			<label>#WorldWeather.TranslationCurrentCondition</label>
+			<font>font14tc</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <description>Forecast Provider BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1177</posX>
+      <posY>927</posY>
+      <width>472</width>
+      <height>60</height>
+      <texture>WeaProBackPanel.png</texture>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      </control>
+    <control>
+      <description>Forecast Provider Logo</description>
+      <type>image</type>
+      <id>101</id>
+      <posX>1320</posX>
+      <posY>933</posY>
+      <width>180</width>
+      <height>46</height>
+      <texture>#WorldWeather.ForecastProviderImage</texture>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+     <control>
+      <description>Current Weather BG2</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1020</posX>
+      <posY>-15</posY>
+      <width>900</width>
+      <height>1020</height>
+      <texture>panel2d.png</texture>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+			<description>Forecast static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1140</posX>
+			<posY>138</posY>
+      <width>540</width>
+      <height>30</height>
+			<align>center</align>
+			<label>#WorldWeather.TranslationForecastCondition</label>
+			<font>font14tc</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <description>location label</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>135</posX>
+      <posY>210</posY>
+      <width>735</width>
+      <height>30</height>
+      <font>font14tc</font>
+      <label>#WorldWeather.Location</label>
+      <textcolor>White</textcolor>
+      <align>center</align>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>location country</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>135</posX>
+      <posY>240</posY>
+      <width>735</width>
+      <height>30</height>
+      <font>font13</font>
+      <label>(#WorldWeather.LocationCountry)</label>
+      <textcolor>White</textcolor>
+      <align>center</align>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>update time </description>
+      <type>label</type>
+      <id>11</id>
+      <posX>132</posX>
+      <posY>285</posY>
+      <width>747</width>
+      <label>#WorldWeather.TranslationRefreshDateTime - #WorldWeather.RefreshDate  #WorldWeather.RefreshTime</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <align>center</align>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ******************** Current Weather Information ***************************** -->
+    <control>
+      <description>current weather icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>600</posX>
+      <posY>292</posY>
+      <width>225</width>
+      <height>225</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Condition Label</description>
+      <type>label</type>
+      <id>22</id>
+      <posX>210</posX>
+      <posY>453</posY>
+      <width>780</width>
+      <label>#WorldWeather.TodayCondition</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>210</posX>
+      <posY>337</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>WorldWeather\Temperature.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Temp static label</description>
+      <type>label</type>
+      <id>223</id>
+      <posX>247</posX>
+      <posY>340</posY>
+      <label>Temp</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current temp label</description>
+      <type>label</type>
+      <id>23</id>
+      <posX>247</posX>
+      <posY>367</posY>
+      <height>108</height>
+      <align>left</align>
+      <label>#WorldWeather.TodayTemperature</label>
+      <font>font28tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>132</posX>
+      <posY>531</posY>
+      <width>747</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+   <control>
+      <description>MoonPhase Backdrop Banner</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>133</posX>
+      <posY>682</posY>
+      <width>744</width>
+      <height>180</height>
+      <texture>WorldWeather\Moon\BackBanner.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+
+    <control>
+      <description>Current Feels like icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>210</posX>
+      <posY>585</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>WorldWeather\FeelsLike.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current feels like temperature</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>270</posX>
+      <posY>592</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayTemperatureFeelsLike</label>
+      <font>font14tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current feels like temperature</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>270</posX>
+      <posY>592</posY>
+      <align>left</align>
+      <label>n/a</label>
+      <font>font14</font>
+      <textcolor>khaki</textcolor>
+	    <visible>string.equals(#WorldWeather.TodayTemperatureFeelsLike,)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Humidity icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>585</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>WorldWeather\Humidity.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current humidity value</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>465</posX>
+      <posY>592</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayHumidity</label>
+      <font>font14</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Wind Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>630</posX>
+      <posY>607</posY>
+      <width>165</width>
+      <height>165</height>
+      <texture>WorldWeather\Condition\stormwarning.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current wind direction</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>630</posX>
+      <posY>682</posY>
+	    <width>165</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>#WorldWeather.TodayWindDirection</label>
+      <font>font16tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current wind direction degree</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>630</posX>
+      <posY>720</posY>
+	    <width>165</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>(#WorldWeather.TodayWindDirectionDegree)</label>
+      <font>font14tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>current wind speed</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>630</posX>
+      <posY>757</posY>
+	    <width>165</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>#WorldWeather.TodayWindSpeed</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+   <control>
+      <description>Dew Point Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>210</posX>
+      <posY>652</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>WorldWeather\DewPoint.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Dew Point value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>660</posY>
+      <label>#WorldWeather.TodayDewPoint</label>
+      <width>270</width>
+      <height>37</height>
+      <font>font14</font>
+      <textcolor>white</textcolor>
+      <visible>!string.equals(#WorldWeather.LocationDaylightStart,)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Barometric Pressure Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>652</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>WorldWeather\Barometer.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Barometric Pressure</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>465</posX>
+      <posY>652</posY>
+      <label>#WorldWeather.TodayPressure</label>
+      <width>150</width>
+      <height>90</height>
+      <font>font13</font>
+      <lineSpacing>0.6</lineSpacing>
+      <textcolor>white</textcolor>
+      <spinPosX>4000</spinPosX>
+      <spinPosY>4000</spinPosY>
+      <visible>!string.equals(#WorldWeather.TranslationBarometricPressure,)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Barometric Pressure</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>465</posX>
+      <posY>660</posY>
+      <label>n/a</label>
+      <width>150</width>
+      <height>90</height>
+      <font>font14</font>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#WorldWeather.TodayPressure,)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Current Visibility icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>210</posX>
+      <posY>735</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>WorldWeather\Visibility.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Current Visibility value</description>
+      <type>label</type>
+      <id>27</id>
+      <posX>270</posX>
+      <posY>742</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayVisibility</label>
+      <font>font14</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+   <control>
+      <description>Current Visibility value</description>
+      <type>label</type>
+      <id>27</id>
+      <posX>270</posX>
+      <posY>742</posY>
+      <align>left</align>
+      <label>n/a</label>
+      <font>font14</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+string.equals(#WorldWeather.TodayVisibility,)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+   </control>
+
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>132</posX>
+      <posY>847</posY>
+      <width>747</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+ 
+    <control>
+      <description>Daylight label</description>
+      <type>label</type>
+	    <id>201</id>
+      <posX>315</posX>
+      <posY>862</posY>
+      <label>#WorldWeather.TranslationDaylight:</label>
+      <font>font11</font>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Daylight value label</description>
+      <type>fadelabel</type>
+      <id>200</id>
+      <posX>322</posX>
+      <posY>862</posY>
+	    <width>600</width>
+      <align>left</align>
+      <label>#WorldWeather.LocationDaylightStart - #WorldWeather.LocationDaylightEnd</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+     
+    <!-- ********************** Weather Forecast for Google/Yahoo/MSN *********************** -->
+    
+    <!-- ***************************** Day 0 Weather Forcast ******************************** -->
+    <control>
+      <description>DAY 0 LABEL</description>
+      <type>label</type>
+      <id>31</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <width>300</width>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay0Day</label>
+      <font>font11tc</font>
+      <textalign>center</textalign>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 ICON</description>
+      <type>image</type>
+      <id>35</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <height>120</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>White</textcolor>
+      <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX VALUE</description>
+      <type>label</type>
+      <id>32</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font11tc</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>White</textcolor>
+      <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN VALUE</description>
+      <type>label</type>
+      <id>33</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font11tc</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>34</id>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 1 Weather ************************************************* -->
+    <control>
+      <description>DAY 1 LABEL</description>
+      <type>label</type>
+      <id>41</id>
+      <posX>1020</posX>
+      <posY>219</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay0Day, #WorldWeather.ForecastDay0Date</label>
+      <font>font11</font>
+      <textalign>center</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 ICON</description>
+      <type>image</type>
+      <id>45</id>
+      <posX>1597</posX>
+      <posY>210</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay0IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>262</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN VALUE</description>
+      <type>label</type>
+      <id>42</id>
+      <posX>1245</posX>
+      <posY>262</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>262</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>43</id>
+      <posX>1455</posX>
+      <posY>262</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>44</id>
+      <posX>1095</posX>
+      <posY>300</posY>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>363</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 2 Weather ************************************************* -->
+    <control>
+      <description>DAY 2 LABEL</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>1020</posX>
+      <posY>405</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay1Day, #WorldWeather.ForecastDay1Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 ICON</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>1597</posX>
+      <posY>390</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay1IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>445</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN VALUE</description>
+      <type>label</type>
+      <id>52</id>
+      <posX>1245</posX>
+      <posY>445</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>445</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>1455</posX>
+      <posY>445</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1095</posX>
+      <posY>483</posY>
+      <label>#WorldWeather.ForecastDay1Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>544</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 3 Weather ************************************************* -->
+    <control>
+      <description>DAY 3 LABEL</description>
+      <type>label</type>
+      <id>61</id>
+      <posX>1020</posX>
+      <posY>580</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay2Day, #WorldWeather.ForecastDay2Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 ICON</description>
+      <type>image</type>
+      <id>65</id>
+      <posX>1597</posX>
+      <posY>570</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay2IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>625</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN VALUE</description>
+      <type>label</type>
+      <id>62</id>
+      <posX>1245</posX>
+      <posY>625</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>625</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX VALUE</description>
+      <type>label</type>
+      <id>63</id>
+      <posX>1455</posX>
+      <posY>625</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>64</id>
+      <posX>1095</posX>
+      <posY>663</posY>
+      <label>#WorldWeather.ForecastDay2Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>723</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 4 Weather ************************************************* -->
+    <control>
+      <description>DAY 4 LABEL</description>
+      <type>label</type>
+      <id>71</id>
+      <posX>1020</posX>
+      <posY>757</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay3Day, #WorldWeather.ForecastDay3Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 ICON</description>
+      <type>image</type>
+      <id>75</id>
+      <posX>1597</posX>
+      <posY>750</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay3IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>807</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN VALUE</description>
+      <type>label</type>
+      <id>72</id>
+      <posX>1245</posX>
+      <posY>807</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>807</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX VALUE</description>
+      <type>label</type>
+      <id>73</id>
+      <posX>1455</posX>
+      <posY>807</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 </description>
+      <type>label</type>
+      <id>74</id>
+      <posX>1095</posX>
+      <posY>844</posY>
+      <label>#WorldWeather.ForecastDay3Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,Google)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    
+    <!-- **************************** 5 Days Weather Forecast ****************************** -->
+    
+    <!-- ***************************** Day 0 Weather Forcast ******************************** -->
+    <control>
+      <description>DAY 0 LABEL</description>
+      <type>label</type>
+      <id>31</id>
+      <posX>1020</posX>
+      <posY>219</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay0Day, #WorldWeather.ForecastDay0Date</label>
+      <font>font11</font>
+      <textalign>center</textalign>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 ICON</description>
+      <type>image</type>
+      <id>35</id>
+      <posX>1597</posX>
+      <posY>184</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay0IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>240</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN VALUE</description>
+      <type>label</type>
+      <id>32</id>
+      <posX>1245</posX>
+      <posY>240</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font11tc</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>240</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX VALUE</description>
+      <type>label</type>
+      <id>33</id>
+      <posX>1455</posX>
+      <posY>240</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>34</id>
+      <posX>1095</posX>
+      <posY>277</posY>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>322</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 1 Weather ************************************************* -->
+    <control>
+      <description>DAY 1 LABEL</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>1020</posX>
+      <posY>361</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay1Day, #WorldWeather.ForecastDay1Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 ICON</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>1597</posX>
+      <posY>324</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay1IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>379</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN VALUE</description>
+      <type>label</type>
+      <id>52</id>
+      <posX>1245</posX>
+      <posY>379</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>379</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>1455</posX>
+      <posY>379</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1095</posX>
+      <posY>417</posY>
+      <label>#WorldWeather.ForecastDay1Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>465</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 2 Weather ************************************************* -->
+    <control>
+      <description>DAY 2 LABEL</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>1020</posX>
+      <posY>502</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay2Day, #WorldWeather.ForecastDay2Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 ICON</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>1597</posX>
+      <posY>465</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay2IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>520</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN VALUE</description>
+      <type>label</type>
+      <id>52</id>
+      <posX>1245</posX>
+      <posY>520</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>520</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>1455</posX>
+      <posY>520</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1095</posX>
+      <posY>558</posY>
+      <label>#WorldWeather.ForecastDay2Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>607</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 3 Weather ************************************************* -->
+    <control>
+      <description>DAY 3 LABEL</description>
+      <type>label</type>
+      <id>61</id>
+      <posX>1020</posX>
+      <posY>645</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay3Day, #WorldWeather.ForecastDay3Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 ICON</description>
+      <type>image</type>
+      <id>65</id>
+      <posX>1597</posX>
+      <posY>607</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay3IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>667</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN VALUE</description>
+      <type>label</type>
+      <id>62</id>
+      <posX>1245</posX>
+      <posY>667</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>667</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX VALUE</description>
+      <type>label</type>
+      <id>63</id>
+      <posX>1455</posX>
+      <posY>667</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>64</id>
+      <posX>1095</posX>
+      <posY>705</posY>
+      <label>#WorldWeather.ForecastDay3Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>750</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 4 Weather ************************************************* -->
+    <control>
+      <description>DAY 4 LABEL</description>
+      <type>label</type>
+      <id>71</id>
+      <posX>1020</posX>
+      <posY>787</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay4Day, #WorldWeather.ForecastDay4Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 ICON</description>
+      <type>image</type>
+      <id>75</id>
+      <posX>1597</posX>
+      <posY>750</posY>
+      <width>142</width>
+      <height>165</height>
+      <texture>#WorldWeather.ForecastDay4IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>810</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN VALUE</description>
+      <type>label</type>
+      <id>72</id>
+      <posX>1245</posX>
+      <posY>810</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay4Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>810</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX VALUE</description>
+      <type>label</type>
+      <id>73</id>
+      <posX>1455</posX>
+      <posY>810</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay4High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 General Weather</description>
+      <type>label</type>
+      <id>74</id>
+      <posX>1095</posX>
+      <posY>847</posY>
+      <label>#WorldWeather.ForecastDay4Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,World Weather Online)|string.equals(#WorldWeather.ForecastProvider,foreca)|string.equals(#WorldWeather.ForecastProvider,accuweather)|string.equals(#WorldWeather.ForecastProvider,msn)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    
+	  <!-- *************************** 7 Days Weather Forecast ******************************* -->
+    
+    <!-- ***************************** Day 0 Weather Forcast ******************************** -->
+    <control>
+      <description>DAY 0 LABEL</description>
+      <type>label</type>
+      <id>31</id>
+      <posX>1020</posX>
+      <posY>207</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay0Day, #WorldWeather.ForecastDay0Date</label>
+      <font>font11</font>
+      <textalign>center</textalign>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+		  <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 ICON</description>
+      <type>image</type>
+      <id>35</id>
+      <posX>1612</posX>
+      <posY>177</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay0IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>222</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MIN VALUE</description>
+      <type>label</type>
+      <id>32</id>
+      <posX>1245</posX>
+      <posY>222</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font11tc</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>222</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 MAX VALUE</description>
+      <type>label</type>
+      <id>33</id>
+      <posX>1455</posX>
+      <posY>222</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 0 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>34</id>
+      <posX>1095</posX>
+      <posY>255</posY>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>286</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 1 Weather ************************************************* -->
+    <control>
+      <description>DAY 1 LABEL</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>1020</posX>
+      <posY>306</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay1Day, #WorldWeather.ForecastDay1Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 ICON</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>1612</posX>
+      <posY>279</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay1IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>318</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN VALUE</description>
+      <type>label</type>
+      <id>52</id>
+      <posX>1245</posX>
+      <posY>318</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>318</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>1455</posX>
+      <posY>318</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay1High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1095</posX>
+      <posY>351</posY>
+      <label>#WorldWeather.ForecastDay1Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>385</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 2 Weather ************************************************* -->
+    <control>
+      <description>DAY 2 LABEL</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>1020</posX>
+      <posY>405</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay2Day, #WorldWeather.ForecastDay2Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 ICON</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>1612</posX>
+      <posY>378</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay2IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>420</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN VALUE</description>
+      <type>label</type>
+      <id>52</id>
+      <posX>1245</posX>
+      <posY>420</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>420</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>1455</posX>
+      <posY>420</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay2High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1095</posX>
+      <posY>453</posY>
+      <label>#WorldWeather.ForecastDay2Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>486</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 3 Weather ************************************************* -->
+    <control>
+      <description>DAY 3 LABEL</description>
+      <type>label</type>
+      <id>61</id>
+      <posX>1020</posX>
+      <posY>507</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay3Day, #WorldWeather.ForecastDay3Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 ICON</description>
+      <type>image</type>
+      <id>65</id>
+      <posX>1612</posX>
+      <posY>480</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay3IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>522</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN VALUE</description>
+      <type>label</type>
+      <id>62</id>
+      <posX>1245</posX>
+      <posY>522</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>522</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX VALUE</description>
+      <type>label</type>
+      <id>63</id>
+      <posX>1455</posX>
+      <posY>522</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay3High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>64</id>
+      <posX>1095</posX>
+      <posY>555</posY>
+      <label>#WorldWeather.ForecastDay3Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>585</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 4 Weather ************************************************* -->
+    <control>
+      <description>DAY 4 LABEL</description>
+      <type>label</type>
+      <id>71</id>
+      <posX>1020</posX>
+      <posY>609</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay4Day, #WorldWeather.ForecastDay4Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 ICON</description>
+      <type>image</type>
+      <id>75</id>
+      <posX>1612</posX>
+      <posY>582</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay4IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>623</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN VALUE</description>
+      <type>label</type>
+      <id>72</id>
+      <posX>1245</posX>
+      <posY>623</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay4Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>623</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX VALUE</description>
+      <type>label</type>
+      <id>73</id>
+      <posX>1455</posX>
+      <posY>623</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay4High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 General Weather</description>
+      <type>label</type>
+      <id>74</id>
+      <posX>1095</posX>
+      <posY>657</posY>
+      <label>#WorldWeather.ForecastDay4Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>690</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 5 Weather ************************************************* -->
+    <control>
+      <description>DAY 5 LABEL</description>
+      <type>label</type>
+      <id>61</id>
+      <posX>1020</posX>
+      <posY>711</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay5Day, #WorldWeather.ForecastDay5Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 ICON</description>
+      <type>image</type>
+      <id>65</id>
+      <posX>1612</posX>
+      <posY>684</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay5IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>726</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 MIN VALUE</description>
+      <type>label</type>
+      <id>62</id>
+      <posX>1245</posX>
+      <posY>726</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay5Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>726</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 MAX VALUE</description>
+      <type>label</type>
+      <id>63</id>
+      <posX>1455</posX>
+      <posY>726</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay5High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 5 GENERAL WEATHER</description>
+      <type>label</type>
+      <id>64</id>
+      <posX>1095</posX>
+      <posY>758</posY>
+      <label>#WorldWeather.ForecastDay5Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>792</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- ************************************************* Day 6 Weather ************************************************* -->
+    <control>
+      <description>Day 6 LABEL</description>
+      <type>label</type>
+      <id>71</id>
+      <posX>1020</posX>
+      <posY>816</posY>
+      <width>780</width>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay6Day, #WorldWeather.ForecastDay6Date</label>
+      <font>font11</font>
+      <textalign>left</textalign>
+      <textcolor>lightgray</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 ICON</description>
+      <type>image</type>
+      <id>75</id>
+      <posX>1612</posX>
+      <posY>789</posY>
+      <width>142</width>
+      <height>120</height>
+      <texture>#WorldWeather.ForecastDay6IconImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1095</posX>
+      <posY>831</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 MIN VALUE</description>
+      <type>label</type>
+      <id>72</id>
+      <posX>1245</posX>
+      <posY>831</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay6Low</label>
+      <font>font11tc</font>
+      <textcolor>white</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>831</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 MAX VALUE</description>
+      <type>label</type>
+      <id>73</id>
+      <posX>1455</posX>
+      <posY>831</posY>
+      <align>right</align>
+      <label>#WorldWeather.ForecastDay6High</label>
+      <font>font11tc</font>
+      <textcolor>coral</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day 6 General Weather</description>
+      <type>label</type>
+      <id>74</id>
+      <posX>1095</posX>
+      <posY>864</posY>
+      <label>#WorldWeather.ForecastDay6Condition</label>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+	    <visible>!control.hasfocus(20)+[string.equals(#WorldWeather.ForecastProvider,wetter.com)|string.equals(#WorldWeather.ForecastProvider,weather underground)|string.equals(#WorldWeather.ForecastProvider,weatherbug)]+!control.hasfocus(200005)</visible>
+	    <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Actual Weather Feed</description>
+      <type>textboxscrollup</type>
+      <id>123</id>
+      <posX>1065</posX>
+      <posY>202</posY>
+      <width>712</width>
+      <height>697</height>
+      <label>#WorldWeather.Feed</label>
+      <visible>string.equals(#WorldWeather.FeedEnabled,true)+control.hasfocus(200005)</visible>
+      <font>font13</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="slide" start="1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.wweather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.wweather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.wweather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.wweather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.wweather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.wweather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.wweather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>1455</posX>
+      <posY>0</posY>
+      <width>435</width>
+      <height>57</height>
+      <texture>WorldWeather/WorldWeatherLite_logo.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>FFffffff</colordiffuse>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <!-- *** Buttons *** -->
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>105</posX>
+      <posY>990</posY>
+      <layout>StackLayout(5,Horizontal,true)</layout>
+      <animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,100" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+     <control Style="Wbutton">
+        <description>Location</description>
+        <type>button</type>
+        <id>2</id>
+        <width>337</width>
+        <font>font13b</font>
+        <onup>50</onup>
+        <onleft>2</onleft>
+        <onright>3</onright>
+        <label>-</label>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+      </control>
+      <control Style="Wbutton">
+        <description>Refresh</description>
+        <type>button</type>
+        <id>3</id>
+        <width>337</width>
+        <font>font13b</font>
+        <onup>50</onup>
+        <onleft>2</onleft>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',3))</onfocus>
+        <label>-</label>
+        <textcolorNoFocus>ff272727</textcolorNoFocus>
+        <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+      </control>
+    </control>
+  </controls>
+</window>

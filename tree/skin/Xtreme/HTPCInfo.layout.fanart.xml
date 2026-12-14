@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>false</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#HTPCInfo.SectionName</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <visible>!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#HTPCInfo.SectionName</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <visible>!string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#HTPCInfo.SectionName</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

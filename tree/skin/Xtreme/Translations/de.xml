@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<strings>
+	<!--<string Field="ExampleTranslation">Example of translated string</string>-->
+	<!--<string Field="ExampleTranslationFromMediaPortal">874</string>-->
+
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="AllMovies">Alle Filme</string>
+
+	<!-- B -->
+	<string Field="BasicHomeSettings">BasicHome Einstellungen...</string>
+	<string Field="BasicHomeMenuType">BasicHome Menü eingeben:</string>
+	<string Field="BigAnalogClock">Analog Clock großen in BasicHome:</string>
+	<string Field="BigAnalogClockLabel">Wählen Big Analog Clock Typ in BasicHome</string>
+	<string Field="BasicHomeBigClockType">Big Clock Typ in BasicHome:</string>
+	<string Field="BasicHomeBigClockTypeLabel">Wählen Big Clock Typ in BasicHome</string>
+
+	<!-- C -->
+	<string Field="CDRotationMyMusic">CD rotation animation in Meine Musik</string>
+	<string Field="CDRotationMyVideos">CD rotation animation in Meine Videos</string>
+	<string Field="CDRotationMovingPicture">CD rotation animation in Moving Pictures</string>
+	<string Field="CDRotationTVSeries">CD rotation animation in TV-Serie</string>
+	<string Field="CDRotationMyFilms">CD rotation animation in Meine Films</string>
+	<string Field="ChooseBasicHomeMenu">Wählen BasicHome Menütyp verwendet werden</string>
+	<string Field="ChooseTVGuideRows">Wählen bevorzugten TV Guide Zeilen Anzahl</string>
+	<string Field="ChooseTVMiniGuideRows">Wählen bevorzugten TV Mini Guide Zeilen Anzahl</string>
+	<string Field="ChooseRadioGuideRows">Wählen bevorzugten Senderdienstes Zeilen Anzahl</string>
+	<string Field="ChooseMoviesPlugin">Wählen Filme Plugin verwendet werden</string>
+	<string Field="ChooseWeatherPlugin">Wählen Wetter-Plugin verwendet werden</string>
+	<string Field="ChooseLatestAddedPosition">Wählen Zuletzt hinzugefügt lage</string>
+	<string Field="ChooseTVSeriesWBLayout">Wählen TV-Serie große Banner Layout</string>
+	<string Field="ChooseTVSeriesSeriesImage">Wählen grafiken für die Serie</string>
+	<string Field="ChooseTVSeriesSeasonImage">Wählen grafiken für die Staffeln</string>
+
+	<!-- D -->
+	<string Field="DigitalClocksTimeFormat">Zeitformat Digitaluhren</string>
+	<string Field="DigitalClocksTimeFormatLabel">Bevorzugte Zeitformat für Digitaluhren</string>
+
+	<!-- E -->
+	<string Field="ExitShutdownMenu">Optionen zum Abschalten/Beenden</string>
+
+	<!-- F -->
+	<string Field="FanartLayout">Fanart Oriented-Layout</string>
+	<string Field="FanartHandlerBackdrops">Fanart Handler Hintergründe in BasicHome</string>
+
+	<!-- G -->
+	<string Field="GeneralSettings">Xtreme Allgemeine Einstellungen...</string>
+
+	<!-- H -->
+	<string Field="HydeTopbar">Wichtigsten topbar ausblenden</string>
+	<string Field="HydeNaviDock">Navigationsdock ausblenden</string>
+
+	<!-- I -->
+
+	<!-- J -->
+
+	<!-- K -->
+
+	<!-- L -->
+	<string Field="LatestAddedVisibility">Sichtbarkeit Kürzlich hinzugefügt...</string>
+	<string Field="LatestAddedPictures">Zuletzt hinzugefügte Bilder aktiviert</string>
+	<string Field="LatestAddedMusics">Zuletzt hinzugefügte Musik aktiviert</string>
+	<string Field="LatestAddedVideos">Zuletzt hinzugefügte Videos aktiviert</string>
+	<string Field="LatestAddedMovies">Zuletzt hinzugefügte Filme aktiviert</string>
+	<string Field="LatestAddedSeries">Zuletzt hinzugefügte TV-Serie aktiviert</string>
+	<string Field="LatestAddedOverlayPosition">Zuletzt hinzugefügt lage</string>
+
+	<!-- M -->
+	<string Field="MoviesPlugin">Filme Plugin:</string>
+
+	<!-- N -->
+<string Field="NotAvailableProvider">Für diese Anbieter nicht verfügbar</string>
+
+	<!-- O -->
+	<string Field="OtherSettings">Andere Einstellungen...</string>
+	<string Field="OnlineVideos">Online-Videos</string>
+
+	<!-- P -->
+
+	<!-- Q -->
+
+	<!-- R -->
+	<string Field="RadioGuideWith">Senderdienstes Anzahl der Zeilen...</string>
+	<string Field="RoundedMenuBack">Abgerundete Menühintergrund</string>
+
+	<!-- S -->
+	<string Field="SystemRestart">Neustarten des Systems</string>
+	<string Field="ShowTopLeftAnaClock">Zeigen oben links analoge Uhr</string>
+	<string Field="ShowTopRightWClock">Zeigen oben rechts Wetter Uhr</string>
+	<string Field="ShowContextLabels">Zeigen kontext etiketten</string>
+	<string Field="ShowNowPlayingOverlay">Zeigen Aktueller titel</string>
+	<string Field="SwitchToBasicMenu">Direkt zum BasicHome Menü</string>
+	<string Field="SwitchToClassicMenu">Direkt zum Klassischen Menü</string>
+
+	<!-- T -->
+	<string Field="ToprightWeatherClock">Top richtige Wetter Uhr Typ:</string>
+	<string Field="ToprightWeatherClockLabel">Wählen Sie oben rechts Wetter Uhr Typ</string>
+	<string Field="TopleftAnalogClock">Oben links Analoguhr Typ:</string>
+	<string Field="TopleftAnalogClockLabel">Wählen Sie oben links Analoguhr Typ</string>
+	<string Field="TransparentTopbar">Top bar Transparent</string>
+	<string Field="TransparentTopbarBackdrop">Top bar Hintergrund transparent</string>
+	<string Field="TVSettings">TV Abschnitt Einstellungen...</string>
+	<string Field="TVGuideWith">TV Guide Anzahl der Zeilen...</string>
+	<string Field="TVMiniGuideWith">TV Mini Guide Anzahl der Zeilen...</string>
+	<string Field="TVSeriesWideBannerLayout">TV-Serie große Banner Layout...</string>
+	<string Field="TVSeriesSeriesImage">TV-Serie: für die Serie use...</string>
+	<string Field="TVSeriesSeasonImage">TV-Serie: für die Staffeln use...</string>
+
+	<!-- U -->
+	<string Field="SmallerFontForBasicHome">Kleinere Schrift für BasicHome Menü</string>
+	<string Field="UnWatched">Unbeobachteten</string>
+	<string Field="UseCdartMyVideos">Verwenden CDArt/ClearArt in Meine Videos</string>
+	<string Field="UseCdartMyMusic">Verwenden CDArt/ClearArt in Meine Musik</string>
+	<string Field="UseCdartTVSeries">Use CDArt/Clear Art in TV Series</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="WeatherForecastBackdrop">Wetter mit Hintergründe in BasicHome</string>
+	<string Field="WeatherRelatedBackgrounds">Wetter verwandten Hintergründe in BasicHome</string>
+	<string Field="WeatherPlugin">Wetter Plugin:</string>
+
+	<!-- X -->
+
+	<!-- Y -->
+
+	<!-- Z -->
+
+</strings>

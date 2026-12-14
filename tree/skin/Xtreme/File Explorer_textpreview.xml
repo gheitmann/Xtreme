@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>557312</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Text Preview</define>
+  <define>#header.hover:blacksolid.png</define>
+  <define>#header.BG.overlay:-.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <controls>
+    <control>
+      <description>Background image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>165</posX>
+      <posY>75</posY>
+      <width>1590</width>
+      <height>1005</height>
+      <texture>WWImagesFlatBkg.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type Style="NoShadow">textbox</type>
+      <id>2</id>
+      <posX>198</posX>
+      <posY>192</posY>
+      <width>1522</width>
+      <height>810</height>
+      <font>font14</font>
+      <textcolor>White</textcolor>
+      <spinColor>ff87CEEB</spinColor>
+      <spinPosX>1560</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinWidth>52</spinWidth>
+      <spinHeight>37</spinHeight>
+      <textureUp>page_up_nofocus.png</textureUp>
+      <textureDown>page_down_nofocus.png</textureDown>
+      <textureUpFocus>page_up_focus.png</textureUpFocus>
+      <textureDownFocus>page_down_focus.png</textureDownFocus>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>

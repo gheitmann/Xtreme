@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>8080</id>
+    <defaultcontrol>1</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <control>
+            <type>image</type>
+            <posX>0</posX>
+            <posY>0</posY>
+        </control>
+        <control>
+            <id>1</id>
+            <description>hidden</description>
+            <type>button</type>
+            <visible>false</visible>
+        </control>
+        <control>
+            <type>image</type>
+            <colordiffuse>ffffffff</colordiffuse>
+            <posX>0</posX>
+            <posY>0</posY>
+            <texture>logo_bluray.png</texture>
+            <animation effect="Fade" time="500">WindowOpen</animation>
+        </control>
+    </controls>
+</window>

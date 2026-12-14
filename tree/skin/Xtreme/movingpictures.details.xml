@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the details view
+-->
+<window>
+  <defaultcontrol>6</defaultcontrol>
+  <controls>
+
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)+string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>background overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>fanart_overlay2.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+    </control>
+    <control>
+      <description>background overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>80</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>fanart_overlay2.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+control.hasfocus(999)</visible>
+    </control>
+
+    <!--            :: MAIN DETAILS ::            -->
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>60</id>
+      <posX>96</posX>
+      <posY>403</posY>
+      <width>387</width>
+      <height>565</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png" mask="video_poster_mask.png">#MovingPictures.Coverart</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)+[string.equals(#MovingPictures.LocalMedia.videoresolution,720p)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080i)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080p)]</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>61</id>
+      <posX>97</posX>
+      <posY>383</posY>
+      <width>384</width>
+      <height>585</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png" mask="video_poster_mask.png">#MovingPictures.Coverart</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)+![string.equals(#MovingPictures.LocalMedia.videoresolution,720p)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080i)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080p)]</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>DVD Case Overlay</description>
+      <type>image</type>
+      <id>70</id>
+      <posX>45</posX>
+      <posY>370</posY>
+      <width>450</width>
+      <height>618</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">DVDCase.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)+![string.equals(#MovingPictures.LocalMedia.videoresolution,720p)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080i)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080p)]</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Bluray Case Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>370</posY>
+      <width>450</width>
+      <height>612</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">BRCase.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)+[string.equals(#MovingPictures.LocalMedia.videoresolution,720p)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080i)|string.equals(#MovingPictures.LocalMedia.videoresolution,1080p)]</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>438</posX>
+      <posY>428</posY>
+      <width>48</width>
+      <height>58</height>
+      <texture>overlaywubg.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+Control.HasThumb(60)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>448</posX>
+      <posY>434</posY>
+      <width>34</width>
+      <height>34</height>
+      <texture>overlaywatched2.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+control.isvisible(9)+Control.HasThumb(60)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>448</posX>
+      <posY>434</posY>
+      <width>34</width>
+      <height>34</height>
+      <texture>overlayunwatched.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.isvisible(9)+Control.HasThumb(60)+!control.hasthumb(564)+!control.hasthumb(565)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+		<!-- CDArt Blank-->
+		<control>
+      <description>Blank disc</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>380</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!control.hasfocus(999)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   </control>
+
+		<!-- CDArt MePoTools-->
+    <control>
+      <description>Movie disc MePo Tools</description>
+      <type>image</type>
+      <id>564</id>
+      <posX>40</posX>
+      <posY>380</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture>..\..\..\thumbs\CDArt\Movies\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="4000" loop="true" condition="string.equals(#skin.CDRotation.MovingPicture,True)">Conditional</animation>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+<!-- m3rcury : DVDArt -->
+		<control>
+      <description>Movie disc DVDArt</description>
+      <type>image</type>
+      <id>565</id>
+      <posX>40</posX>
+      <posY>380</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture mask="playing_mask.png">..\..\..\thumbs\MovingPictures\DVDArt\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!control.hasthumb(564)+!control.hasfocus(999)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="4000" loop="true" condition="string.equals(#skin.CDRotation.MovingPicture,True)">Conditional</animation>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+	<!-- ClearArt MePoTools-->
+   	<control>
+     	<description>Clear Art</description>
+     	<type>image</type>
+     	<id>566</id>
+     	<posX>80</posX>
+  		<posY>852</posY>
+  		<width>400</width>
+		  <align>center</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\ClearArt\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+     	<visible>!Control.IsVisible(50)+!control.isvisible(51)+[control.hasthumb(564)|control.hasthumb(565)]+!control.hasfocus(999)</visible> 
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+	 
+<!-- ClearArt DVDArt-->
+   	<control>
+     	<description>Clear Art</description>
+     	<type>image</type>
+     	<id>567</id>
+     	<posX>80</posX>
+  		<posY>852</posY>
+  		<width>400</width>
+  		<align>center</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\thumbs\MovingPictures\ClearArt\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+     	<visible>!Control.IsVisible(50)+!control.isvisible(51)+[control.hasthumb(564)|control.hasthumb(565)]+!control.hasthumb(566)+!control.hasfocus(999)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+
+	<!-- ClearLogo MePoTools-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>568</id>
+     	<posX>40</posX>
+  		<posY>882</posY>
+  		<width>450</width>
+  		<align>center</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+     	<visible>!Control.IsVisible(50)+!control.isvisible(51)+[control.hasthumb(564)|control.hasthumb(565)]+!control.hasthumb(566)+!control.hasthumb(567)+!control.hasfocus(999)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+	 
+<!-- ClearLogo DVDArt-->
+   	<control>
+     	<description>Clear Logo</description>
+     	<type>image</type>
+     	<id>987657</id>
+     	<posX>80</posX>
+  		<posY>852</posY>
+  		<width>400</width>
+  		<align>center</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+     	<visible>!Control.IsVisible(50)+!control.isvisible(51)+[control.hasthumb(564)|control.hasthumb(565)]+!control.hasthumb(566)+!control.hasthumb(567)+!control.hasthumb(568)+!control.hasfocus(999)</visible>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+    
+	<!-- No ClearArt/ClearLogo Available-->
+   	<control>
+     	<description>Clear Art</description>
+     	<type>image</type>
+     	<id>0</id>
+     	<posX>80</posX>
+  		<posY>852</posY>
+  		<width>400</width>
+		  <align>center</align>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture>NoClearArt.png</texture>
+     	<visible>!Control.IsVisible(50)+!control.isvisible(51)+[control.hasthumb(564)|control.hasthumb(565)]+!control.hasthumb(566)+!control.hasthumb(567)+!control.hasthumb(568)+!control.hasthumb(987657)+!control.hasfocus(999)</visible> 
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+
+    <!-- Details Box -->
+    <control>
+      <description>details background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>500</posX>
+      <posY>340</posY>
+      <width>1420</width>
+      <height>800</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Movie Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>543</posX>
+      <posY>360</posY>
+      <width>1260</width>
+      <font>font16tc</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+      <textcolor>ffFFFFFF</textcolor>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+      <id>0</id>
+      <posX>544</posX>
+      <posY>397</posY>
+      <width>1260</width>
+      <font>font14</font>
+      <textcolor>khaki</textcolor>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Star Rating Image</description>
+      <type>image</type>
+      <id>101</id>
+      <width>315</width>
+      <height>33</height>
+      <posX>544</posX>
+      <posY>445</posY>
+      <align>left</align>
+			<textcolor>ffFFFFFF</textcolor>
+      <texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Star Rating Value</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.score.localized / 10 (#MovingPictures.SelectedMovie.popularity.raw #MovingPictures.Translation.Votes.Label)</label>
+      <posX>870</posX>
+      <posY>440</posY>
+      <width>900</width>
+      <align>left</align>
+      <font>font13</font>
+			<textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+string.equals(#MovingPictures.UserMovieSettings.user_rating,)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+      <description>Star Rating Value (normalize userrating to 10star rating)</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.score.localized (#MovingPictures.Translation.Rated.Label: #(mul(cint(#MovingPictures.UserMovieSettings.user_rating),2))) (#MovingPictures.SelectedMovie.popularity.localized #MovingPictures.Translation.Votes.Label)</label>
+      <posX>870</posX>
+      <posY>440</posY>
+      <width>900</width>
+      <align>left</align>
+      <font>font13</font>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!string.equals(#MovingPictures.UserMovieSettings.user_rating,)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>400</posX>
+      <posY>486</posY>
+      <width>1600</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>544</posX>
+      <posY>491</posY>
+      <width>1330</width>
+      <height>338</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>font14</font>
+      <scrollYOffset>0</scrollYOffset>
+      <lineSpacing>0.66</lineSpacing>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+			<scrollStartDelaySec>15</scrollStartDelaySec>
+      <label>#MovingPictures.SelectedMovie.summary</label>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>400</posX>
+      <posY>830</posY>
+      <width>1600</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Directors Label</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Directors.Label</label>
+      <id>0</id>
+      <posX>544</posX>
+      <posY>832</posY>
+      <width>172</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Directors</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>757</posX>
+      <posY>827</posY>
+      <width>562</width>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.directors,''),#MovingPictures.SelectedMovie.directors,'N/A'))</label>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Writers</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Writers.Label</label>
+      <id>0</id>
+      <posX>544</posX>
+      <posY>868</posY>
+      <width>220</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Writer</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>757</posX>
+      <posY>863</posY>
+      <width>562</width>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.writers,''),#MovingPictures.SelectedMovie.writers,'N/A'))</label>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>actors</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Actors.Label</label>
+      <id>0</id>
+      <posX>544</posX>
+      <posY>904</posY>
+      <width>180</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>actors</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>757</posX>
+      <posY>899</posY>
+      <width>1120</width>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.actors,''),#MovingPictures.SelectedMovie.actors,'N/A'))</label>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Year.Label</label>
+      <id>0</id>
+      <posX>1327</posX>
+      <posY>868</posY>
+      <width>1260</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.year</label>
+      <id>0</id>
+      <posX>1477</posX>
+      <posY>863</posY>
+      <width>340</width>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Runtime.Label</label>
+      <id>0</id>
+      <posX>1327</posX>
+      <posY>832</posY>
+      <width>1260</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>runtime</description>
+      <type>fadelabel</type>
+      <label>#MovingPictures.SelectedMovie.runtime.localized.long</label>
+      <id>0</id>
+      <posX>1477</posX>
+      <posY>827</posY>
+      <width>340</width>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <!--            :: BUTTONS ::            -->
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>544</posX>
+      <posY>950</posY>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+    <control>
+      <description>Play Movie</description>
+      <type>button</type>
+      <id>6</id>
+      <label>2553</label>
+      <onup>#Skin.Navi.Onup</onup>
+      <ondown>999</ondown>
+      <onright>4755</onright>
+      <onleft>97270</onleft>
+      <posX>1612</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font13</font>
+      <textYOff>2</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+			<textureFocus>tvguide_button_middle.png</textureFocus>
+			<textureNoFocus>tvguide_button_light_middle.png</textureNoFocus>
+      <visible allowhiddenfocus="true">!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Trailer (Online Videos/IMDb Trailers)</description>
+      <type>button</type>
+      <id>4755</id>
+      <label>Trailer</label>
+      <hyperlink>4755</hyperlink>
+			<!-- Search by IMDB ID if available otherwise by Title -->
+      <hyperlinkParameter>site:IMDb Movie Trailers|search:#(iif(neq(#MovingPictures.SelectedMovie.imdb_id,''),#MovingPictures.SelectedMovie.imdb_id,#MovingPictures.SelectedMovie.title))|return:Locked</hyperlinkParameter>
+      <onup>#Skin.Navi.Onup</onup>
+      <ondown>999</ondown>
+      <onright>11899</onright>
+      <onleft>6</onleft>
+      <posX>1387</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font13</font>
+      <textYOff>2</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+			<textureFocus>tvguide_button_middle.png</textureFocus>
+			<textureNoFocus>tvguide_button_light_middle.png</textureNoFocus>
+      <visible allowhiddenfocus="false">!control.isvisible(50)+!control.isvisible(51)+!plugin.isenabled(Trailers)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Trailers</description>
+      <type>button</type>
+      <id>11899</id>
+      <label>#Trailers.Translation.Trailers.Label...</label>
+      <onup>#Skin.Navi.Onup</onup>
+      <ondown>999</ondown>
+      <onright>69999</onright>
+      <onleft>4755</onleft>
+      <posX>1387</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font13</font>
+      <textYOff>2</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+			<textureFocus>tvguide_button_middle.png</textureFocus>
+			<textureNoFocus>tvguide_button_light_middle.png</textureNoFocus>
+      <visible allowhiddenfocus="false">!control.isvisible(50)+!control.isvisible(51)+plugin.isenabled(Trailers)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Subtitles</description>
+      <type>button</type>
+      <id>69999</id>
+      <label>287</label>
+      <hyperlink>84623</hyperlink>
+      <onup>#Skin.Navi.Onup</onup>
+      <ondown>999</ondown>
+      <onright>97270</onright>
+      <onleft>11899</onleft>
+      <posX>1162</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font13</font>
+      <textYOff>2</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+			<textureFocus>tvguide_button_middle.png</textureFocus>
+			<textureNoFocus>tvguide_button_light_middle.png</textureNoFocus>
+      <visible allowhiddenfocus="false">!control.isvisible(50)+!control.isvisible(51)+plugin.isenabled(SubCentral)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Trakt</description>
+      <type>button</type>
+      <id>97270</id>
+      <label>Trakt</label>
+      <onup>#Skin.Navi.Onup</onup>
+      <ondown>999</ondown>
+      <onright>#Skin.Navi.Onright</onright>
+      <onleft>69999</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',97270))</onfocus>
+      <posX>1162</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font13</font>
+      <textYOff>2</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+			<textureFocus>tvguide_button_middle.png</textureFocus>
+			<textureNoFocus>tvguide_button_light_middle.png</textureNoFocus>
+      <visible allowhiddenfocus="false">!control.isvisible(50)+!control.isvisible(51)+plugin.isenabled(Trakt)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+   </control>
+    <control>
+      <description>Dummy for FullSize Fanart</description>
+      <type>button</type>
+      <id>999</id>
+      <label>-</label>
+      <onup>6</onup>
+      <ondown>6</ondown>
+      <onright>6</onright>
+      <onleft>6</onleft>
+      <posX>-150</posX>
+      <posY>-150</posY>
+    </control>
+
+    <control>
+      <description>Movie Title for FullSize Fanart</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1050</posY>
+      <width>1920</width>
+      <font>font16tc</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+      <align>center</align>
+      <textcolor>ffFFFFFF</textcolor>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+control.hasfocus(999)</visible>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <!-- Certification Logo -->
+    <control>
+      <description>Certification</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1175</posX>
+      <posY>1015</posY>
+      <width>388</width>
+      <height>65</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+<!-- Banners MePoTools-->
+		<control>
+			<description>Banner</description>
+			<type>image</type>
+			<id>777</id>
+			<posX>1360</posX>
+			<posY>1015</posY>
+			<width>600</width>
+			<height>65</height>
+			<texture flipY="true" diffuse="Thumb_Mask2.png" mask="TVSeriesMask.png">..\..\..\Thumbs\Banner\Movies\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+			<align>center</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+<!-- Banners DVDArt-->
+		<control>
+			<description>Banner</description>
+			<type>image</type>
+			<id>778</id>
+			<posX>1360</posX>
+			<posY>1015</posY>
+			<width>600</width>
+			<height>65</height>
+			<texture flipY="true" diffuse="Thumb_Mask2.png" mask="TVSeriesMask.png">..\..\..\Thumbs\MovingPictures\Banner\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+			<align>center</align>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+      <visible>!control.isvisible(50)+!control.isvisible(51)+!control.hasfocus(999)+!control.hasthumb(777)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+  </controls>
+</window>

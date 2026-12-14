@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>7982</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Skin Info</define>
+  <define>#header.image:info_logo.png</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#plugin1:MY VIDEOS</define>
+  <define>#plugin2:MY TV</define>
+  <define>#plugin3:MY MUSIC</define>
+  <define>#plugin4:MY PICTURES</define>
+  <define>#plugin5:MY SETTINGS</define>
+  <define>#plugin6:MY RADIO</define>
+  <define>#plugin7:MY TRAILERS</define>
+  <define>#plugin8:MY LYRICS</define>
+  <define>#plugin9:MY TETRIS</define>
+  <define>#plugin10:MOVING PICTURES</define>
+  <define>#plugin11:MVCENTRAL</define>
+  <define>#plugin12:ONLINEVIDEOS</define>
+  <define>#plugin13:WORLDWEATHER</define>
+  <define>#plugin14:MP-TVSERIES</define>
+  <define>#plugin15:FANART HANDLER</define>
+  <define>#plugin16:EXTENTIONS</define>
+  <define>#plugin17:INFOSERVICE</define>
+  <define>#plugin18:RSS/NEWS</define>
+  <define>#plugin19:TRAKT</define>
+  <define>#plugin20:SHOWTIMES</define>
+  <define>#plugin21:SUBCENTRAL</define>
+  <define>#plugin22:FILE EXPLORER</define>
+  <define>#plugin23:WEBBROWSER</define>
+  <define>#plugin24:WIKIPEDIA</define>
+  <define>#plugin25:SUDOKU</define>
+  <define>#plugin26:FOR THE RECORD</define>
+  <define>#plugin27:HTPC INFO</define>
+  <define>#plugin28:RADIOTIME</define>
+  <define>#plugin29:MY FILMS</define>
+  <define>#plugin30:SLEEP CONTROL</define>
+  <define>#plugin31:ARGUS TV</define>
+  <define>#plugin32:TRAILERS</define>
+  <define>#plugin33:IMDB+</define>
+  <define>#plugin34:MY EMULATORS2</define>
+  <define>#plugin35:TVWISHLIST</define>
+  <define>#plugin36:WORLDWEATHER LT</define>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background5.jpg</texture>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>SkinInfo_Overlay_Image.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>backgroundthumbsview.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>-20</posY>
+      <width>1177</width>
+      <height>1140</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>120</posY>
+      <width>1830</width>
+      <height>900</height>
+      <texture>subsearchbg.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>160</posX>
+      <posY>140</posY>
+      <width>1008</width>
+      <height>50</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>-150</posX>
+      <posY>-150</posY>
+      <width>75</width>
+      <layout>StackLayout</layout>
+      <control>
+        <type>button</type>
+        <description>Back</description>
+        <id>2</id>
+        <action>10</action>
+        <label>Back</label>
+        <width>150</width>
+      </control>
+    </control>
+    <!-- Header -->
+    <control>
+      <description>auth txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>200</posY>
+      <label>#(L(200))</label>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <align>right</align>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>auth value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>427</posX>
+      <posY>200</posY>
+      <label>Gianni aka Marduk65</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>vers txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>237</posY>
+      <label>Version:</label>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <font>font12</font>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>vers value</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>427</posX>
+      <posY>237</posY>
+      <label>1.9.0.0</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <import>xxp.nstd.xml</import>
+    <control>
+      <description>Resolution text</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>420</posX>
+      <posY>275</posY>
+      <label>#(L(169))</label>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <font>font12</font>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Resolution value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>427</posX>
+      <posY>275</posY>
+      <label>[16:9]  (1920x1080)</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- Skin Description -->
+    <control>
+      <description>desc txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>312</posY>
+      <label>#(L(922)):</label>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <font>font12</font>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Description</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>202</posX>
+      <posY>340</posY>
+      <width>922</width>
+      <height>455</height>
+      <font>font12</font>
+      <lineSpacing>0.55</lineSpacing>
+      <label>Xtreme is a Mediaportal skin based on the old Xface skin (a special tribute goes to Harley, the author of original Xface). The Skin is designed to be as much as possible easy to use and graphically appealing, proposing again, in a renewed way, the original Xface look and feel. BasicHome screen design basically origins from StreamedMP one, while main home is very close to the original Xface one. 
+The resolution is 1920x1080 but the skin scaling perfect also on 1280x720 screens.</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- Supported Plugins -->
+    <control>
+      <description>plug txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>587</posY>
+      <label>Supported Plugins:</label>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <font>font12</font>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <!-- The Plugins are.... -->
+    <control>
+      <description>plug value line 1</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>620</posY>
+      <label>#plugin1</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 1</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>620</posY>
+      <label>#plugin2</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 1</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>620</posY>
+      <label>#plugin3</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 2</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>650</posY>
+      <label>#plugin4</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 2</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>650</posY>
+      <label>#plugin5</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 2</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>650</posY>
+      <label>#plugin6</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 3</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>680</posY>
+      <label>#plugin7</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 3</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>680</posY>
+      <label>#plugin8</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 3</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>680</posY>
+      <label>#plugin9</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 4</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>710</posY>
+      <label>#plugin10</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 4</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>710</posY>
+      <label>#plugin11</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 4</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>710</posY>
+      <label>#plugin12</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 5</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>740</posY>
+      <label>#plugin13</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 5</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>740</posY>
+      <label>#plugin14</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 5</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>740</posY>
+      <label>#plugin15</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 6</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>770</posY>
+      <label>#plugin16</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 6</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>770</posY>
+      <label>#plugin17</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 6</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>770</posY>
+      <label>#plugin18</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 7</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>800</posY>
+      <label>#plugin19</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 7</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>800</posY>
+      <label>#plugin20</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 7</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>800</posY>
+      <label>#plugin21</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 8</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>830</posY>
+      <label>#plugin22</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 8</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>830</posY>
+      <label>#plugin23</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 8</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>830</posY>
+      <label>#plugin24</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 9</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>860</posY>
+      <label>#plugin25</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 9</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>860</posY>
+      <label>#plugin26</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 9</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>860</posY>
+      <label>#plugin27</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 10</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>890</posY>
+      <label>#plugin28</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 10</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>890</posY>
+      <label>#plugin29</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 10</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>890</posY>
+      <label>#plugin30</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 11</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>920</posY>
+      <label>#plugin31</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 11</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>920</posY>
+      <label>#plugin32</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 11</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>920</posY>
+      <label>#plugin33</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 12</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>202</posX>
+      <posY>950</posY>
+      <label>#plugin34</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 12</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>950</posY>
+      <label>#plugin35</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>plug value line 12</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>832</posX>
+      <posY>950</posY>
+      <label>#plugin36</label>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

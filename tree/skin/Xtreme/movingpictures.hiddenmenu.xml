@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--            :: HIDDEN MENU ::            -->
+<window>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup2:#(iif(#skin.hyde.topbar,2,215))</define>
+	<controls>
+		<control>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>37</width>
+			<height>1080</height>
+			<texture>#Skin.ActionNoFocus.texture</texture>
+			<colorDiffuse>fffffffff</colorDiffuse>
+			<visible>control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>3</defaultcontrol>
+		  <onexit>50</onexit>
+		  <buttonX>0</buttonX>
+		  <buttonY>0</buttonY>
+		  <buttonwidth>144</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+		  <width>852</width>
+		  <height>1350</height>
+		  <dimColor>00ffffff</dimColor>
+			<control>
+				<type>image</type>
+				<posX>0</posX>
+				<posY>0</posY>
+				<width>540</width>
+				<height>1080</height>
+				<texture>Backslide2.png</texture>
+				<colorDiffuse>fffffffff</colorDiffuse>
+				<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+				<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+				<control>
+					<description>button group</description>
+					<type>group</type>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+					<posX>30</posX>
+					<posY>181</posY>
+					<width>540</width>
+          <height>1080</height>
+          <layout>StackLayout(0, Vertical, true)</layout>
+					<visible>!Control.HasFocus(50)</visible>
+					<control>
+						<description>Cycle View</description>
+						<type>button</type>
+						<id>2</id>
+						<width>460</width>
+						<label>#MovingPictures.Translation.CycleView.Label</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onright>50</onright>
+						<onup>#Skin.Navi.Onup2</onup>
+            <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+						<ondown>3</ondown>
+					</control>
+					<control>
+						<description>Change View</description>
+						<type>button</type>
+						<id>3</id>
+						<width>460</width>
+						<label>#MovingPictures.Translation.ChangeView.Label ...</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onright>50</onright>
+						<onup>2</onup>
+						<ondown>4</ondown>
+					</control>
+					<control>
+						<description>Filter By</description>
+						<type>button</type>
+						<id>4</id>
+						<width>460</width>
+						<label>#MovingPictures.Translation.FilterBy.Label ...</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onright>50</onright>
+						<onup>3</onup>
+						<ondown>14</ondown>
+					</control>
+					<control>
+						<description>Sort By</description>
+						<type>button</type>
+						<id>14</id>
+						<width>460</width>
+						<label>#MovingPictures.Translation.SortBy.Label: #MovingPictures.Sort.Field</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onright>50</onright>
+						<onup>4</onup>
+						<ondown>15</ondown>
+					</control>
+					<control>
+						<description>Parental Controls</description>
+						<type>button</type>
+						<id>15</id>
+						<width>460</width>
+						<label>#MovingPictures.Translation.ToggleParentalLock.Label</label>
+		        <font>font13b</font>
+		        <textYOff>10</textYOff>
+						<onright>50</onright>
+						<onup>14</onup>
+						<ondown>19</ondown>
+						<scrollStartDelaySec>1</scrollStartDelaySec>
+						<scrollWrapString> | </scrollWrapString>
+					</control>
+          <control>
+            <description>Search</description>
+            <type>button</type>
+            <id>19</id>
+						<width>460</width>
+            <label>#MovingPictures.Translation.Search.Label ...</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onup>15</onup>
+						<ondown>66610</ondown>
+						<onright>50</onright>
+          </control>
+					<control>
+						<description>Video Settings</description>
+						<type>button</type>
+						<id>66610</id>
+						<width>460</width>
+						<hyperlink>703</hyperlink>
+						<label>#(L(6022))</label>
+		        <font>font14b</font>
+		        <textYOff>10</textYOff>
+						<onup>19</onup>
+						<onright>50</onright>
+						<ondown>99989</ondown>
+					</control>
+        <control>
+          <description>Trailers (IMDB)</description>
+          <type>button</type>
+          <id>99989</id>
+					<width>460</width>
+          <label>#(L(5900)) IMDB</label>
+	        <font>font14b</font>
+	        <textYOff>10</textYOff>
+          <ondown>99990</ondown>
+          <onup>66610</onup>
+					<onright>50</onright>
+          <hyperlink>4755</hyperlink>
+          <hyperlinkParameter>site:IMDb Movie Trailers|return:Locked</hyperlinkParameter>
+          <visible>plugin.isenabled(OnlineVideos)</visible>
+        </control>
+        <control>
+          <description>Trailers (iTunes)</description>
+          <type>button</type>
+          <id>99990</id>
+					<width>460</width>
+          <label>#(L(5900)) iTUNES</label>
+	        <font>font14b</font>
+	        <textYOff>10</textYOff>
+          <ondown>99991</ondown>
+          <onup>99989</onup>
+					<onright>50</onright>
+          <hyperlink>4755</hyperlink>
+          <hyperlinkParameter>site:iTunes Movie Trailers|return:Locked</hyperlinkParameter>
+          <visible>plugin.isenabled(OnlineVideos)</visible>
+        </control>
+        <control>
+          <description>SubCentral</description>
+          <type>button</type>
+          <id>99991</id>
+					<width>460</width>
+          <label>287</label>
+          <hyperlink>84623</hyperlink>
+	        <font>font14b</font>
+	        <textYOff>10</textYOff>
+          <onup>99990</onup>
+          <ondown>99992</ondown>
+					<onright>50</onright>
+          <visible>plugin.isenabled(SubCentral)</visible>
+        </control>
+        <control>
+          <description>Trakt</description>
+          <type>button</type>
+          <id>99992</id>
+					<width>460</width>
+          <label>Trakt</label>
+          <hyperlink>87258</hyperlink>
+	        <font>font14b</font>
+	        <textYOff>10</textYOff>
+          <onup>99991</onup>
+          <ondown>99993</ondown>
+  				<onright>50</onright>
+          <visible>plugin.isenabled(Trakt)</visible>
+        </control>
+        <control>
+          <description>IMDb+</description>
+          <type>button</type>
+          <id>99993</id>
+					<width>460</width>
+          <label>IMDb+</label>
+          <hyperlink>31415</hyperlink>
+	        <font>font14b</font>
+	        <textYOff>10</textYOff>
+          <onup>99992</onup>
+          <ondown>2</ondown>
+          <onleft>50</onleft>
+          <visible>plugin.isenabled(IMDbPlus)</visible>
+        </control>
+				</control>
+				<control>
+					<id>0</id>
+					<label>#MovingPictures.Translation.SortDirection.Label</label>
+					<type>image</type>
+					<width>37</width>
+					<height>37</height>
+					<posX>432</posX>
+					<posY>384</posY>
+					<texture>movingpictures_Sort#MovingPictures.Sort.Direction.png</texture>
+					<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+				</control>
+		  </control>
+        <control>
+         <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>30</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+					<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        </control>
+		</control>
+	</controls>
+</window>

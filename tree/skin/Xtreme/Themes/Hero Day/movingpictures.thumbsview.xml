@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the thumbs view
+-->
+<window>
+  <controls>
+    <!-- Movie Details -->
+    <control>
+      <description>Movie Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>322</posY>
+      <width>1500</width>
+      <font>font16tc</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+      <textcolor>ff1F1F1F</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>365</posY>
+      <width>750</width>
+      <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+			<shadowAngle>0</shadowAngle>
+			<shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Star Rating -->
+    <control>
+      <type>image</type>
+      <id>1001</id>
+      <posX>30</posX>
+      <posY>418</posY>
+      <width>315</width>
+      <height>33</height>
+      <align>left</align>
+      <texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.score.rounded,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.score.localized / 10</label>
+      <posX>352</posX>
+      <posY>414</posY>
+      <width>540</width>
+      <font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.score.rounded,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>460</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>620</posX>
+      <posY>370</posY>
+      <width>1400</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>465</posY>
+      <width>750</width>
+      <height>360</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.7</lineSpacing>
+      <label>#MovingPictures.SelectedMovie.summary</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Certification Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Certification.Label</label>
+      <posX>30</posX>
+      <posY>826</posY>
+      <width>230</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Certification</description>
+      <id>1004</id>
+      <type>label</type>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.certification,''),#MovingPictures.SelectedMovie.certification,'N/A'))</label>
+      <posX>300</posX>
+      <posY>828</posY>
+      <width>300</width>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Runtime.Label</label>
+      <posX>30</posX>
+      <posY>859</posY>
+      <width>230</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime</description>
+      <id>1005</id>
+      <type>label</type>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.extra.runtime.en.pretty,''),#MovingPictures.SelectedMovie.extra.runtime.en.pretty,'N/A'))</label>
+      <posX>300</posX>
+      <posY>861</posY>
+      <width>375</width>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year Label</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Year.Label</label>
+      <posX>30</posX>
+      <posY>892</posY>
+      <width>230</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year</description>
+      <id>1006</id>
+      <type>label</type>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.year,''),#MovingPictures.SelectedMovie.year,'N/A'))</label>
+      <posX>300</posX>
+      <posY>893</posY>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Frame rate Label</description>
+      <type>label</type>
+      <label>Frame rate</label>
+      <posX>30</posX>
+      <posY>925</posY>
+      <width>230</width>
+			<font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Frame rate</description>
+      <id>1007</id>
+      <type>label</type>
+      <label>#(iif(neq(#MovingPictures.LocalMedia.videoframerate,''),#MovingPictures.LocalMedia.videoframerate,'N/A'))</label>
+      <posX>300</posX>
+      <posY>926</posY>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>975</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>640</posX>
+      <posY>1029</posY>
+      <width>1400</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+    </control>
+  </controls>
+</window>

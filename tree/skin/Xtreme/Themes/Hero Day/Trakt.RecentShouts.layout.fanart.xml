@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>80ffffff</colordiffuse>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>240</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay image 2</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>fanart_overlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current View</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>20</posY>
+      <width>360</width>
+      <font>font12</font>
+      <label>#Trakt.Translation.RecentShouts.Label</label>
+      <align>center</align>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current User</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>50</posY>
+      <width>360</width>
+      <font>font13</font>
+      <label>#Trakt.RecentShouts.CurrentUser</label>
+      <textcolor>khaki</textcolor>
+      <align>center</align>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <!-- Facade Item Counts -->
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#itemcount #Trakt.Translation.Shouts.Label</label>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>565</posY>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>460</posX>
+      <posY>560</posY>
+      <width>1220</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>6101</id>
+      <posX>46</posX>
+      <posY>461</posY>
+      <width>385</width>
+      <height>570</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Avatar</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>870</posY>
+      <height>145</height>
+      <width>145</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#Trakt.User.AvatarFileName</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Shout / Review Text</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>650</posX>
+      <posY>862</posY>
+      <width>1240</width>
+      <height>162</height>
+      <font>font14</font>
+      <lineSpacing>0.6</lineSpacing>
+      <label>#Trakt.Shout.Text</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <scrollStartDelaySec>9</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>!string.equals(#Trakt.Shout.Text,)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>300</posX>
+			<posY>610</posY>
+      <width>1700</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Recent Shouts</description>
+      <type>facadeview</type>
+      <id>50</id>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1800,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1800,0">WindowClose</animation>
+      <control>
+        <type>listcontrol</type>
+        <id>50</id>
+        <posX>550</posX>
+        <posY>615</posY>
+        <height>300</height>
+        <width>1300</width>
+        <onleft>2</onleft>
+				<onright>99000</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+        <scrollOffset>1</scrollOffset>
+        <itemWidth>48</itemWidth>
+        <itemHeight>48</itemHeight>
+        <IconXOff>83</IconXOff>
+        <IconYOff>6</IconYOff>
+        <PinIconXOff>1250</PinIconXOff>
+        <PinIconYOff>0</PinIconYOff>
+        <PinIconWidth>48</PinIconWidth>
+        <PinIconHeight>48</PinIconHeight>
+        <textXOff>73</textXOff>
+        <textYOff>0</textYOff>
+        <textXOff2>1250</textXOff2>
+        <textYOff2>0</textYOff2>
+        <font>font14</font>
+        <font2>font10</font2>
+        <textcolor>ff06729D</textcolor>
+        <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+        <textcolor2>ff04506E</textcolor2>
+        <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+        <textcolor3>ff06729D</textcolor3>
+        <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+        <selectedColor>ff6B4000</selectedColor>
+        <selectedColor2>ff7D4B00</selectedColor2>
+        <remoteColor>ff4D4D4D</remoteColor>
+        <remoteColor2>ffB26B00</remoteColor2>
+        <playedColor>ff0b5b44</playedColor>
+        <playedColor2>ff0b5b44</playedColor2>
+        <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <keepaspectratio>yes</keepaspectratio>
+        <spinPosX>1790</spinPosX>
+        <spinPosY>1035</spinPosY>
+        <spinAlign>Right</spinAlign>
+        <spinWidth>51</spinWidth>
+        <spinHeight>42</spinHeight>
+				<spinColor>ff1F1F1F</spinColor>
+				<spinCanFocus>no</spinCanFocus>
+        <unfocusedAlpha>0xFF</unfocusedAlpha>
+        <dimColor>ffffffff</dimColor>
+      </control>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>300</posX>
+			<posY>860</posY>
+      <width>1700</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>300</posX>
+			<posY>1030</posY>
+      <width>1700</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

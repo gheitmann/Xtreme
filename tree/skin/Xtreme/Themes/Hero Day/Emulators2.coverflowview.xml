@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>1032</posY>
+      <width>900</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <!-- Title / Genre will be set using Facade Properties -->
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>800</posX>
+      <posY>1012</posY>
+      <width>332</width>
+      <height>33</height>
+      <texture>star#Emulators2.CurrentItem.grade.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>980</posX>
+			<posY>1032</posY>
+      <width>1300</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

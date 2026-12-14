@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>180</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image 2</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image 3</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>filmstrip_overlay2.png</texture>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		
+    <control>
+      <description>Current View</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#Trakt.Translation.MovieCredits.Label</label>
+      <align>center</align>
+      <visible>!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(4)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		
+    <control>
+      <description>Movie</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>1032</posY>
+      <width>1425</width>
+      <font>font14tc</font>
+      <label>#Trakt.Movie.Title</label>
+      <align>left</align>
+      <textcolor>ff505050</textcolor>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" time="100" delay="0">visiblechange</animation>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#Trakt.Items</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1890</posX>
+      <posY>550</posY>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#Trakt.Items</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1890</posX>
+      <posY>545</posY>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#Trakt.Items</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1890</posX>
+      <posY>1030</posY>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+		
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="Slide" end="1200,0" time="450" condition="facadeview.list">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.smallicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.largeicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.filmstrip">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+				<animation effect="fade" time="250" delay="0">WindowClose</animation>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>1050</posX>
+          <posY>600</posY>
+          <height>480</height>
+          <width>865</width>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <scrollOffset>1</scrollOffset>
+          <itemWidth>48</itemWidth>
+          <itemHeight>48</itemHeight>
+          <IconXOff>62</IconXOff>
+          <IconYOff>6</IconYOff>
+          <textXOff>52</textXOff>
+          <textYOff>0</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>0</textYOff2>
+          <textXOff3>112</textXOff3>
+          <textYOff3>15</textYOff3>
+          <font>font14</font>
+          <font2>font14</font2>
+          <font3>font12</font3>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff6B4000</selectedColor>
+          <selectedColor2>ff7D4B00</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <keepaspectratio>yes</keepaspectratio>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1030</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+          <spinCanFocus>no</spinCanFocus>
+					<spinColor>ff1F1F1F</spinColor>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <visible>control.isvisible(50)</visible>
+          <description>Filmstrip</description>
+          <type>filmstrip</type>
+          <id>50</id>
+          <onup>2</onup>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>60</posX>
+          <posY>372</posY>
+          <width>1920</width>
+          <height>330</height>
+          <scrollOffset>4</scrollOffset>
+          <thumbWidth>345</thumbWidth>
+          <thumbHeight>510</thumbHeight>
+          <thumbPosX>6</thumbPosX>
+          <thumbPosY>6</thumbPosY>
+          <itemWidth>367</itemWidth>
+          <itemHeight>277</itemHeight>
+          <textureWidth>375</textureWidth>
+          <textureHeight>228</textureHeight>
+          <thumbPosX>10</thumbPosX>
+          <thumbPosY>10</thumbPosY>
+					<thumbs flipY="true" diffuse="Thumb_Mask2.png"/>
+          <InfoImage>
+          </InfoImage>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>-</imageFolderFocus>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <showFrame>no</showFrame>
+          <showFolder>yes</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+					<thumbAnimation effect="zoom" start="100,100" end="120,120" tween="quadratic" time="0">focus</thumbAnimation>
+          <!-- Spin Controls -->
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinPosX>885</spinPosX>
+          <spinPosY>1028</spinPosY>
+					<spinAlign>center</spinAlign>
+					<spinColor>ff1F1F1F</spinColor>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>850</posX>
+					<posY>600</posY>
+					<width>1125</width>
+					<height>490</height>
+          <!-- Small Icons 0.66 aspect ratio -->
+          <itemWidth>132</itemWidth>
+          <itemHeight>210</itemHeight>
+          <textureWidth>122</textureWidth>
+          <textureHeight>184</textureHeight>
+          <thumbWidth>121</thumbWidth>
+          <thumbHeight>181</thumbHeight>
+          <thumbPosX>3</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <!-- Large Icons 0.66 aspect ratio -->
+          <itemWidthBig>151</itemWidthBig>
+          <itemHeightBig>212</itemHeightBig>
+          <thumbWidthBig>130</thumbWidthBig>
+          <thumbHeightBig>200</thumbHeightBig>
+          <textureWidthBig>133</textureWidthBig>
+          <textureHeightBig>203</textureHeightBig>
+          <thumbPosXBig>5</thumbPosXBig>
+          <thumbPosYBig>5</thumbPosYBig>
+          <hideUnfocusTexture>yes</hideUnfocusTexture>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <showFrame>true</showFrame>
+          <zoomXPixels>10</zoomXPixels>
+          <zoomYPixels>10</zoomYPixels>
+          <textureMask>Videothumbmask.png</textureMask>
+          <frameNoFocus>mayacdborder3.png</frameNoFocus>
+          <frameFocus>mayacdborder3_focus.png</frameFocus>
+          <font>font13</font>
+          <!-- Spin Controls -->
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1035</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinCanFocus>no</spinCanFocus>
+          <dimColor>ffffffff</dimColor>
+					<spinColor>ff1F1F1F</spinColor>
+        </control>
+      </control>
+    </control>
+
+    <!-- Person List Layout -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>900</posX>
+			<posY>595</posY>
+      <width>1040</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>2001</id>
+      <posX>30</posX>
+      <posY>406</posY>
+      <width>405</width>
+      <height>595</height>
+      <texture>#selectedthumb</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Cover Art Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>25</posX>
+      <posY>401</posY>
+      <width>420</width>
+      <height>605</height>
+      <texture>mayacdborder3.png</texture>
+      <visible>Control.HasThumb(2001)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>462</posX>
+      <posY>500</posY>
+      <width>1360</width>
+      <font>font16tc</font>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Biography</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>540</posY>
+      <width>585</width>
+      <font>font14</font>
+      <label>#Trakt.Translation.Biography.Label</label>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <visible>!string.equals(#Trakt.Person.Name,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>400</posX>
+			<posY>595</posY>
+      <width>650</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>600</posY>
+      <width>600</width>
+      <height>298</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.66</lineSpacing>
+      <label>#Trakt.Person.Biography</label>
+      <visible>!string.equals(#Trakt.Person.Biography,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>400</posX>
+			<posY>900</posY>
+      <width>620</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Born Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Translation.Born.Label:</label>
+      <posX>465</posX>
+      <posY>893</posY>
+      <width>285</width>
+      <textcolor>ff06729D</textcolor>
+      <visible>!string.equals(#Trakt.Person.Birthplace,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Birthplace</description>
+      <id>0</id>
+      <type>textbox</type>
+      <label>#Trakt.Person.Birthplace</label>
+      <lineSpacing>0.55</lineSpacing>
+      <posX>660</posX>
+      <posY>894</posY>
+      <width>400</width>
+      <height>200</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!string.equals(#Trakt.Person.Birthplace,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Birthday Label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Birthday.Label:</label>
+      <posX>465</posX>
+      <posY>982</posY>
+      <width>285</width>
+      <textcolor>ff06729D</textcolor>
+      <visible>!string.equals(#Trakt.Person.Birthday,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Birthday</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Person.Birthday</label>
+      <posX>658</posX>
+      <posY>983</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>!string.equals(#Trakt.Person.Birthday,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>1025</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>920</posX>
+			<posY>1025</posY>
+      <width>1040</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- Person Thumbnails Layout -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>590</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>30</posX>
+      <posY>500</posY>
+      <width>1880</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selecteditem</label>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Biography Name</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>545</posY>
+      <width>750</width>
+      <font>font14tc</font>
+      <label>#Trakt.Translation.Biography.Label</label>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Name,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>590</posY>
+      <width>950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>595</posY>
+      <width>810</width>
+      <height>326</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.63</lineSpacing>
+      <label>#Trakt.Person.Biography</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Biography,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>923</posY>
+      <width>880</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Born Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Translation.Born.Label:</label>
+      <posX>30</posX>
+      <posY>917</posY>
+      <width>210</width>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Birthplace,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Birthplace</description>
+      <id>0</id>
+      <type>textbox</type>
+      <label>#Trakt.Person.Birthplace</label>
+      <posX>270</posX>
+      <posY>918</posY>
+      <width>570</width>
+      <height>110</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.55</lineSpacing>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Birthplace,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Birthday Label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Birthday.Label:</label>
+      <posX>30</posX>
+      <posY>990</posY>
+      <width>210</width>
+      <textcolor>ff06729D</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Birthday,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Birthday</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Person.Birthday</label>
+      <posX>270</posX>
+      <posY>991</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Person.Birthday,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>1032</posY>
+      <width>1000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>700</posX>
+			<posY>1032</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <!-- Filmstrip -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>1028</posY>
+      <width>900</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Person Name</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>30</posX>
+      <posY>970</posY>
+      <width>1920</width>
+      <align>center</align>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#Trakt.Person.Name</label>
+      <visible>facadeview.filmstrip+control.isvisible(50)+!string.equals(#Trakt.Person.Name,)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Person Birthplace</description>
+      <type>label</type>
+      <label>#Trakt.Person.Birthplace</label>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>1010</posY>
+      <width>1920</width>
+      <align>center</align>
+      <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <visible>facadeview.filmstrip+control.isvisible(50)+!string.equals(#Trakt.Person.Birthplace,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>950</posX>
+			<posY>1032</posY>
+      <width>1300</width>
+      <height>6</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

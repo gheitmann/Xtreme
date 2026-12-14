@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#headershort.label</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 1b</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Filmstrip_overlay2.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-50</posX>
+      <posY>140</posY>
+      <width>627</width>
+      <height>850</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>85</posX>
+      <posY>262</posY>
+      <width>429</width>
+      <height>38</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <posX>82</posX>
+      <posY>336</posY>
+      <layout>StackLayout</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <control>
+        <id>2</id>
+        <description>Back</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>2</onleft>
+        <onup>#Skin.Navi.Onup</onup>
+        <ondown>3</ondown>
+        <posX>106</posX>
+        <posY>159</posY>
+        <hyperlink>70943675</hyperlink>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>3</id>
+        <description>Previous</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>3</onleft>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <posX>106</posX>
+        <posY>225</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>4</id>
+        <description>Next</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>4</onleft>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <posX>106</posX>
+        <posY>291</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>5</id>
+        <description>New</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>5</onleft>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <posX>106</posX>
+        <posY>357</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>6</id>
+        <description>Delete</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>6</onleft>
+        <onup>5</onup>
+        <ondown>7</ondown>
+        <posX>106</posX>
+        <posY>423</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>7</id>
+        <description>Save</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>7</onleft>
+        <onup>6</onup>
+        <ondown>8</ondown>
+        <posX>106</posX>
+        <posY>489</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>8</id>
+        <description>Cancel</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>8</onleft>
+        <onup>7</onup>
+        <ondown>9</ondown>
+        <posX>106</posX>
+        <posY>555</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <id>9</id>
+        <description>More</description>
+        <type>button</type>
+        <onright>50</onright>
+        <onleft>9</onleft>
+        <onup>8</onup>
+        <ondown>10</ondown>
+        <posX>106</posX>
+        <posY>621</posY>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+     </control>
+    <control>
+      <id>50</id>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <onup>#Skin.Navi.Onup</onup>
+      <onleft>2</onleft>
+      <onright>#Skin.Navi.Onright</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+      <posX>700</posX>
+      <posY>430</posY>
+      <width>978</width>
+      <height>655</height>
+      <scrollOffset>1</scrollOffset>
+      <spinPosX>1770</spinPosX>
+      <spinPosY>1030</spinPosY>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+			<spinCanFocus>no</spinCanFocus>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>61</id>
+      <type>fadelabel</type>
+      <posX>561</posX>
+      <posY>1020</posY>
+      <width>984</width>
+      <label>#status.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>22</id>
+      <description>Modus</description>
+      <type>label</type>
+      <posX>770</posX>
+      <posY>330</posY>
+      <font>font16tc</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <label>#modus.label</label>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>390</posY>
+      <width>1200</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>950</posY>
+      <width>1200</width>
+      <height>3</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="500">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

@@ -1,0 +1,870 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- *** GAUGES *** -->
+    <!-- *** Processor Gauge *** -->
+    <control>
+      <description>Processor Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>205</posY>
+      <width>277</width>
+      <height>255</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.ProcessorGauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>227</posY>
+      <label>#HTPCInfo.TranslationProcessor</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>268</posY>
+      <width>270</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorUsage</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>299</posY>
+      <width>570</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorUsage%</label>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>332</posY>
+      <width>270</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorCore</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>359</posY>
+      <width>570</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.SensorTemperatureCPU/#HTPCInfo.SensorVoltageVcore1/#HTPCInfo.SensorFanFan1)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.SensorTemperatureCPU,#HTPCInfo.SensorTemperatureCPU)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>359</posY>
+      <width>570</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.SensorTemperatureCPU,#HTPCInfo.SensorTemperatureCPU)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>392</posY>
+      <width>270</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorType</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Name</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>422</posY>
+      <width>570</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorName</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Memory Gauge *** -->
+    <control>
+      <description>Memory Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>960</posX>
+      <posY>205</posY>
+      <width>277</width>
+      <height>255</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.MemoryGauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>227</posY>
+      <width>330</width>
+      <height>30</height>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <font>font14tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>268</posY>
+      <label>#HTPCInfo.TranslationMemoryUsage</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <width>292</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>299</posY>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable)</label>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>332</posY>
+      <label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <width>292</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>359</posY>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Size Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>392</posY>
+      <label>#HTPCInfo.TranslationMemorySize</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <width>292</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Size</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>422</posY>
+      <label>#HTPCInfo.MemoryPhysical</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** HD Gauges *** -->
+    <!-- *** Drive1 Gauge *** -->
+    <control>
+      <description>Drive1 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>612</posY>
+      <width>180</width>
+      <height>165</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive1Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive1 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>90</posX>
+      <posY>590</posY>
+      <width>255</width>
+      <height>234</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive1Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive2 Gauge *** -->
+    <control>
+      <description>Drive2 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>525</posX>
+      <posY>612</posY>
+      <width>180</width>
+      <height>165</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive2Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive2 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>975</posX>
+      <posY>590</posY>
+      <width>255</width>
+      <height>234</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive2Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive3 Gauge *** -->
+    <control>
+      <description>Drive3 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>975</posX>
+      <posY>612</posY>
+      <width>180</width>
+      <height>165</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive3Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive4 Gauge *** -->
+    <control>
+      <description>Drive4 Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1425</posX>
+      <posY>612</posY>
+      <width>180</width>
+      <height>165</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.Drive4Gauge</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>520</posY>
+      <width>1980</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 1 Usage *** -->
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>262</posX>
+      <posY>620</posY>
+      <width>258</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>620</posY>
+      <width>247</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>262</posX>
+      <posY>650</posY>
+      <width>258</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive1Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>650</posY>
+      <width>247</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive1Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>262</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive1Size (#HTPCInfo.Drive1InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive1Size (#HTPCInfo.Drive1InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>262</posX>
+      <posY>710</posY>
+      <width>442</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>710</posY>
+      <width>442</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>262</posX>
+      <posY>745</posY>
+      <width>442</width>
+      <height>28</height>
+      <label>(#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>745</posY>
+      <width>442</width>
+      <height>28</height>
+      <label>(#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive 2 Usage *** -->
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>712</posX>
+      <posY>620</posY>
+      <width>258</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>620</posY>
+      <width>247</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>712</posX>
+      <posY>650</posY>
+      <width>258</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive2Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>650</posY>
+      <width>247</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive2Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>712</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive2Size (#HTPCInfo.Drive2InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive2Size (#HTPCInfo.Drive2InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>712</posX>
+      <posY>710</posY>
+      <width>247</width>
+      <height>28</height>
+      <height>28</height>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>710</posY>
+      <width>247</width>
+      <height>28</height>
+      <height>28</height>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>712</posX>
+      <posY>745</posY>
+      <width>247</width>
+      <height>28</height>
+      <height>28</height>
+      <label>(#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1260</posX>
+      <posY>745</posY>
+      <width>247</width>
+      <height>28</height>
+      <height>28</height>
+      <label>(#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive2Name, )+string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive 3 Usage *** -->
+    <control>
+      <description>Drive 3 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1162</posX>
+      <posY>620</posY>
+      <width>255</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 3 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1162</posX>
+      <posY>650</posY>
+      <width>255</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive3Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 3 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1162</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive3Size (#HTPCInfo.Drive3InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 3 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1162</posX>
+      <posY>710</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive3PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 3 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1162</posX>
+      <posY>745</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive3FreeSpace #HTPCInfo.TranslationFree</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive3Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Drive 4 Usage *** -->
+    <control>
+      <description>Drive 4 Name Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1612</posX>
+      <posY>620</posY>
+      <width>255</width>
+      <height>28</height>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive4Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1612</posX>
+      <posY>650</posY>
+      <width>255</width>
+      <height>28</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#HTPCInfo.Drive4Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive4Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Size Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1612</posX>
+      <posY>690</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive4Size (#HTPCInfo.Drive4InterfaceType)</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive4Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Usage1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1612</posX>
+      <posY>710</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive4PercentUsedSpace% #HTPCInfo.TranslationUsed</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive4Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Usage2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1612</posX>
+      <posY>745</posY>
+      <width>247</width>
+      <height>28</height>
+      <label>#HTPCInfo.Drive4FreeSpace #HTPCInfo.TranslationFree</label>
+      <font>font11</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)+!string.equals(#HTPCInfo.Drive4Name, )</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

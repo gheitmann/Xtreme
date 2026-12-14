@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <!--             Weather Dashboard Visibility Code            -->
+    <control>
+      <description>dummy for Weather dashboard visibility on item1</description>
+      <type>label</type>
+      <id>110001</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,WeatherPanelBig)+[Control.isvisible(1000)|Control.isvisible(10000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item2</description>
+      <type>label</type>
+      <id>110002</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,WeatherPanelBig)+[Control.isvisible(1001)|Control.isvisible(20000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item3</description>
+      <type>label</type>
+      <id>110003</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,WeatherPanelBig)+[Control.isvisible(1002)|Control.isvisible(30000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item4</description>
+      <type>label</type>
+      <id>110004</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,WeatherPanelBig)+[Control.isvisible(1003)|Control.isvisible(40000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard on item5</description>
+      <type>label</type>
+      <id>110005</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,WeatherPanelBig)+[Control.isvisible(1004)|Control.isvisible(50000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item6</description>
+      <type>label</type>
+      <id>110006</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,WeatherPanelBig)+[Control.isvisible(1005)|Control.isvisible(60000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item7</description>
+      <type>label</type>
+      <id>110007</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item7.Overlay,WeatherPanelBig)+[Control.isvisible(1006)|Control.isvisible(70000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item8</description>
+      <type>label</type>
+      <id>110008</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item8.Overlay,WeatherPanelBig)+[Control.isvisible(1007)|Control.isvisible(80000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item9</description>
+      <type>label</type>
+      <id>110009</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item9.Overlay,WeatherPanelBig)+[Control.isvisible(1008)|Control.isvisible(90000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility on item10</description>
+      <type>label</type>
+      <id>110010</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item10.Overlay,WeatherPanelBig)+[Control.isvisible(1009)|Control.isvisible(100000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather dashboard visibility</description>
+      <type>label</type>
+      <id>110000</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[control.isvisible(110001)|control.isvisible(110002)|control.isvisible(110003)|control.isvisible(110004)|control.isvisible(110005)|control.isvisible(110006)|control.isvisible(110007)|control.isvisible(110008)|control.isvisible(110009)|control.isvisible(110010)]</visible>
+    </control>
+
+  </controls>
+</window>

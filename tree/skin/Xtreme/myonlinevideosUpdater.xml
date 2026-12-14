@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4757</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label</define>
+  <define>#header.image:</define>
+  <define>#header.logo2:onlinevideos_logo.png</define>
+  <define>#header.lbl:#OnlineVideos.Translation.ManageSites.Label</define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <controls>
+    
+    <!-- *** WINDOW DEFAULTS *** -->
+
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posX>540</posX>
+      <posY>105</posY>
+      <width>315</width>
+      <height>105</height>
+      <texture>#header.image</texture>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>810</posX>
+      <posY>135</posY>
+      <width>1080</width>
+      <label>#header.label</label>
+      <font>font12tc</font>
+      <textcolor>White</textcolor>
+    </control>
+    
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>50</id>
+      <posX>480</posX>
+      <width>1380</width>
+      <posY>225</posY>
+      <height>630</height>
+      <spinPosX>1770</spinPosX>
+      <spinPoxY>670</spinPoxY>
+      <scrollOffset>2</scrollOffset>
+      <textXOff3>900</textXOff3>
+      <PinIconXOff>18</PinIconXOff>
+      <PinIconYOff>12</PinIconYOff>
+      <IconXOff>75</IconXOff>
+      <textXOff>90</textXOff>
+      <onleft>502</onleft>
+      <animation effect="zoom" time="70" end="112" center="0,0">unfocus</animation>
+      <animation effect="slide" time="70" end="157,0">unfocus</animation>
+      <animation effect="zoom" time="70" start="112" center="0,0">focus</animation>
+      <animation effect="slide" time="70" start="157,0">focus</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <posX>97</posX>
+      <posY>300</posY>
+      <width>381</width>
+      <height>381</height>
+      <align>center</align>
+      <valign>bottom</valign>
+      <texture diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <posX>97</posX>
+      <posY>817</posY>
+      <width>1320</width>
+      <label>#selecteditem</label>
+      <font>font11tc</font>
+      <textcolor>White</textcolor>
+    </control>
+    <control>
+      <description>Owner Label</description>
+      <type>label</type>
+      <posX>97</posX>
+      <posY>862</posY>
+      <width>180</width>
+      <font>font12</font>
+      <label>#OnlineVideos.Translation.Creator.Label</label>
+      <textcolor>khaki</textcolor>
+      <visible>control.hastext(501)</visible>
+    </control>
+    <control>
+      <description>Owner</description>
+      <type>label</type>
+      <id>501</id>
+      <posX>240</posX>
+      <posY>862</posY>
+      <width>1170</width>
+      <font>font12</font>
+      <label>#OnlineVideos.owner</label>
+      <textcolor>khaki</textcolor>
+    </control>
+    <control>
+      <description>Description</description>
+      <type>textboxscrollup</type>
+      <posX>97</posX>
+      <posY>906</posY>
+      <width>1170</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <font>font13</font>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>White</textcolor>
+    </control>
+    <control>
+      <description>Number of Items Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1792</posX>
+      <posY>826</posY>
+      <label>#selectedindex/#itemcount #itemtype</label>
+      <align>right</align>
+      <textcolor>White</textcolor>
+      <font>font12</font>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.trailers.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.trailers.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+  
+    <!-- *** HIDDEN MENU *** -->
+    <control>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="0" delay="300">visible</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>-0</buttonY>
+      <buttonwidth>37</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <dimColor>00ffffff</dimColor>
+    <control>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>540</width>
+      <height>1080</height>
+      <texture>Backslide2.png</texture>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="slide" time="70" start="-550,0">visible</animation>
+      <animation effect="slide" time="70" end="-550,0">hidden</animation>
+    </control>
+    <control>
+      <description>button group</description>
+      <type>group</type>
+      <posX>37</posX>
+      <posY>153</posY>
+      <layout>StackLayout</layout>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="slide" time="70" start="-550,0">visible</animation>
+      <animation effect="slide" time="70" end="-550,0">hidden</animation>
+      <control>
+        <type>button</type>
+        <description>refresh button</description>
+        <id>502</id>
+        <onright>50</onright>
+        <onup>17</onup>
+        <label>#OnlineVideos.Translation.Refresh.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>9</textYOff>
+        <visible allowhiddenfocus="true">!Control.HasFocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>
+        <description>filter button</description>
+        <id>503</id>
+        <onright>50</onright>
+        <onup>502</onup>
+        <label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.State.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>12</textYOff>
+        <visible>!Control.HasFocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>
+        <description>filter button for Creator</description>
+        <id>506</id>
+        <onright>50</onright>
+        <onup>503</onup>
+        <label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Creator.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>12</textYOff>
+        <visible>!Control.HasFocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>
+        <description>filter button for Language</description>
+        <id>507</id>
+        <onright>50</onright>
+        <onup>506</onup>
+        <label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Language.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>12</textYOff>
+        <visible>!Control.HasFocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>
+        <description>Order By</description>
+        <id>504</id>
+        <onright>50</onright>
+        <onup>507</onup>
+        <ondown>505</ondown>
+        <label>#OnlineVideos.Translation.SortOptions.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>12</textYOff>
+        <visible>!Control.HasFocus(50)</visible>
+      </control>
+      <control>
+        <type>button</type>
+        <description>full update button</description>
+        <id>505</id>
+        <onright>50</onright>
+        <onup>504</onup>
+        <ondown>508</ondown>
+        <label>#OnlineVideos.Translation.FullUpdate.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>9</textYOff>
+      </control>
+      <control>
+        <type>button</type>
+        <description>automatic update button</description>
+        <id>508</id>
+        <onright>50</onright>
+        <onup>505</onup>
+        <ondown>50</ondown>
+        <label>#OnlineVideos.Translation.AutomaticUpdate.Label</label>
+        <font>font12</font>
+        <width>430</width>
+        <height>55</height>
+        <textYOff>9</textYOff>
+      </control>
+    </control>
+    <control>
+      <description>MP Logo</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>135</posX>
+      <posY>30</posY>
+      <width>225</width>
+      <height>225</height>
+      <texture>mplogo_xtreme.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="slide" time="70" start="-550,0" reversible="false">visible</animation>
+      <animation effect="slide" time="70" end="-550,0" reversible="false">hidden</animation>
+    </control>
+   </control>
+
+  </controls>
+</window>

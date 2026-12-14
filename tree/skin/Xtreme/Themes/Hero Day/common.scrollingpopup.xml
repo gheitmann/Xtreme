@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>Scrolling Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1275</posX>
+      <posY>1025</posY>
+      <label>#selecteditem.scrolllabel</label>
+      <font>font24tc</font>
+      <align>center</align>
+      <valign>middle</valign>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.list+[string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)]+string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,75" end="0,0" delay="250" time="150" reversible="true">visiblechange</animation>
+    </control>
+    <control>
+      <description>Scrolling Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1275</posX>
+      <posY>1042</posY>
+      <label>#selecteditem.scrolllabel</label>
+      <font>font24tc</font>
+      <align>center</align>
+      <valign>middle</valign>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.list+[string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)]+string.equals(#skin.layout,Fanart Oriented)</visible>
+      <animation effect="slide" start="0,75" end="0,0" delay="250" time="150" reversible="true">visiblechange</animation>
+    </control>
+    <control>
+      <description>Scrolling Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1100</posX>
+      <posY>1040</posY>
+      <label>#selecteditem.scrolllabel</label>
+      <font>font24tc</font>
+      <align>center</align>
+      <valign>middle</valign>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.list+[string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)]+string.equals(#skin.layout,Simple and Clean)</visible>
+      <animation effect="slide" start="0,75" end="0,0" delay="250" time="150" reversible="true">visiblechange</animation>
+    </control>
+  </controls>
+</window>

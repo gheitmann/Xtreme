@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>false</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <type>label</type>
+      <description>Topbar label</description>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font13</font>
+      <align>center</align>
+      <visible>!Control.HasFocus(2)+!Control.HasFocus(9)+!Control.HasFocus(20)+!Control.HasFocus(21)+!Control.HasFocus(22)+!Control.HasFocus(23)+!Control.HasFocus(24)+!Control.HasFocus(25)+!Control.HasFocus(30)+!Control.HasFocus(40)</visible>
+      <label>#(L(136))</label>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>!string.equals(#skin.layout,Simple and Clean)+string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>70ffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Main Screen Overlay Image</description>
+      <type>image</type>
+      <visible>control.isvisible(50)+!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <posX>0</posX>
+      <posY>225</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Main Screen Overlay Image</description>
+      <type>image</type>
+      <visible>control.isvisible(50)+facadeview.filmstrip</visible>
+      <posX>0</posX>
+      <posY>195</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG Overlay coverflow view</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>filmstrip_overlay2.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG Overlay 2</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <visible>!facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Menu Background Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>black.png</texture>
+      <posX>1065</posX>
+      <posY>623</posY>
+      <width>1165</width>
+      <height>385</height>
+      <colordiffuse>88ffffff</colordiffuse>
+      <visible>facadeview.playlist</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Media Count Label</description>
+      <type>label</type>
+      <label>#mvCentral.Playlist.Count #(L(30000))</label>
+      <id>0</id>
+      <posX>1898</posX>
+      <posY>583</posY>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.playlist</visible>
+    </control>
+    <control>
+      <description>Media Count Label</description>
+      <type>label</type>
+      <label>#mvCentral.Playlist.Count #(L(30000))</label>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>562</posY>
+      <font>font12</font>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+    </control>
+    <control>
+      <description>Media Count Label filmstrip view</description>
+      <type>label</type>
+      <label>#mvCentral.Playlist.Count #(L(30000))</label>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>1020</posY>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>Selected Artist Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>555</posY>
+      <width>1470</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selectedartist - #selecteditem</label>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <animation effect="fade" time="300" delay="300">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+      <visible>!facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <description>Selected Artist Label filmstrip view</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>495</posX>
+      <posY>520</posY>
+      <width>1395</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#selectedartist - #selecteditem</label>
+      <animation effect="fade" time="300" delay="300">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>605</posY>
+      <width>1050</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.playlist|facadeview.smallicons|facadeview.largeicons</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-100</posX>
+      <posY>575</posY>
+      <width>1950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <description>Video Image</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>22</posX>
+      <posY>635</posY>
+      <width>450</width>
+      <height>333</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#mvCentral.VideoImage</texture>
+      <visible>facadeview.playlist</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Video Image filmstrip view</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>22</posX>
+      <posY>435</posY>
+      <width>450</width>
+      <height>333</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <valign>bottom</valign>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#mvCentral.VideoImage</texture>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Track Description (List)</description>
+      <type>textboxscrollup</type>
+      <posX>480</posX>
+      <posY>615</posY>
+      <width>600</width>
+      <height>387</height>
+      <label>#mvCentral.Description</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.67</lineSpacing>
+      <textcolor>ff1F1F1F</textcolor>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.playlist]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist Bio (Filmstrip)</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>580</posY>
+      <width>1395</width>
+      <height>192</height>
+      <label>#mvCentral.Description</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.72</lineSpacing>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <scrollStartDelaySec>4</scrollStartDelaySec>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Track Description (Thumbnails)</description>
+      <type>textboxscrollup</type>
+      <posX>45</posX>
+      <posY>615</posY>
+      <width>745</width>
+      <height>387</height>
+      <label>#mvCentral.Description</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.67</lineSpacing>
+      <textcolor>ff1F1F1F</textcolor>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-100</posX>
+      <posY>1010</posY>
+      <width>1950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.playlist|facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-100</posX>
+      <posY>775</posY>
+      <width>1950</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <!-- ************************************** -->
+    <!--          Facade Layouts                -->
+    <!-- ************************************** -->
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>List Layout</description>
+          <type>listcontrol</type>
+          <id>50</id>
+        </control>
+        <control>
+          <description>Filmstrip Layout</description>
+          <type>filmstrip</type>
+          <id>50</id>
+          <onup>2</onup>
+          <onleft>50</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>120</posX>
+          <posY>810</posY>
+          <width>1920</width>
+          <scrollOffset>4</scrollOffset>
+          <itemWidth>337</itemWidth>
+          <itemHeight>150</itemHeight>
+          <textureWidth>310</textureWidth>
+          <textureHeight>174</textureHeight>
+          <thumbWidth>300</thumbWidth>
+          <thumbHeight>169</thumbHeight>
+          <thumbPosX>9</thumbPosX>
+          <thumbPosY>4</thumbPosY>
+          <thumbs flipY="true" diffuse="diffusemirrorwide.png"/>
+          <InfoImage/>
+          <imageFolder>mayacdborder2.png</imageFolder>
+          <imageFolderFocus>mayacdborder2_focus.png</imageFolderFocus>
+          <frame>mayacdborder2.png</frame>
+          <frameFocus>mayacdborder2_focus.png</frameFocus>
+          <showFrame>no</showFrame>
+          <showFolder>yes</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <thumbAnimation effect="zoom" start="100,100" end="120,120" tween="quadratic" time="0">focus</thumbAnimation>
+          <!-- Spin Controls -->
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+          <spinPosX>855</spinPosX>
+          <spinPosY>1021</spinPosY>
+          <spinAlign>center</spinAlign>
+          <spinColor>ff1F1F1F</spinColor>
+          <textureUp>osd_next_nofocus.png</textureUp>
+          <textureDown>osd_back_nofocus.png</textureDown>
+          <textureUpFocus>osd_next_focus.png</textureUpFocus>
+          <textureDownFocus>osd_back_focus.png</textureDownFocus>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>800</posX>
+          <posY>615</posY>
+          <height>495</height>
+          <width>1155</width>
+          <scrollOffset>0</scrollOffset>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <itemWidth>185</itemWidth>
+          <itemHeight>130</itemHeight>
+          <textureWidth>171</textureWidth>
+          <textureHeight>100</textureHeight>
+          <thumbWidth>160</thumbWidth>
+          <thumbHeight>90</thumbHeight>
+          <thumbPosX>7</thumbPosX>
+          <thumbPosY>7</thumbPosY>
+          <itemWidthBig>281</itemWidthBig>
+          <itemHeightBig>195</itemHeightBig>
+          <textureWidthBig>256</textureWidthBig>
+          <textureHeightBig>150</textureHeightBig>
+          <thumbWidthBig>240</thumbWidthBig>
+          <thumbHeightBig>135</thumbHeightBig>
+          <thumbPosXBig>7</thumbPosXBig>
+          <thumbPosYBig>7</thumbPosYBig>
+          <zoomXPixels>0</zoomXPixels>
+          <zoomYPixels>0</zoomYPixels>
+          <thumbZoom>yes</thumbZoom>
+          <enableFocusZoom>no</enableFocusZoom>
+          <keepaspectratio>yes</keepaspectratio>
+          <hideUnfocusTexture>no</hideUnfocusTexture>
+          <renderFocusText>yes</renderFocusText>
+          <renderUnfocusText>yes</renderUnfocusText>
+          <textYOff>0</textYOff>
+          <font>font11</font>
+          <textcolor>ff1F1F1F</textcolor>
+          <playedColor>ff808080</playedColor>
+          <!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+          <spinWidth>48</spinWidth>
+          <spinHeight>40</spinHeight>
+          <spinPosX>1795</spinPosX>
+          <spinPosY>1025</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff1F1F1F</spinColor>
+          <textureUp>page_up_nofocus.png</textureUp>
+          <textureDown>page_down_nofocus.png</textureDown>
+          <textureUpFocus>page_up_focus.png</textureUpFocus>
+          <textureDownFocus>page_down_focus.png</textureDownFocus>
+          <imageFolder>mayacdborder2.png</imageFolder>
+          <imageFolderFocus>mayacdborder2_focus.png</imageFolderFocus>
+          <frameNoFocus>mayacdborder2.png</frameNoFocus>
+          <frameFocus>mayacdborder2_focus.png</frameFocus>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+        </control>
+        <control>
+          <description>Playlist Layout</description>
+          <type>playlistcontrol</type>
+          <id>50</id>
+          <dimColor>ffffffff</dimColor>
+          <scrollOffset>3</scrollOffset>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>1080</posX>
+          <posY>630</posY>
+          <width>855</width>
+          <height>450</height>
+          <font>font14</font>
+          <textXOff>-30</textXOff>
+          <textYOff>0</textYOff>
+          <textXOff2>727</textXOff2>
+          <upBtnXOffset>690</upBtnXOffset>
+          <downBtnXOffset>742</downBtnXOffset>
+          <deleteBtnXOffset>793</deleteBtnXOffset>
+          <upBtnYOffset>2</upBtnYOffset>
+          <downBtnYOffset>2</downBtnYOffset>
+          <deleteBtnYOffset>2</deleteBtnYOffset>
+          <upBtnWidth>52</upBtnWidth>
+          <downBtnWidth>52</downBtnWidth>
+          <deleteBtnWidth>52</deleteBtnWidth>
+          <upBtnHeight>60</upBtnHeight>
+          <downBtnHeight>60</downBtnHeight>
+          <deleteBtnHeight>60</deleteBtnHeight>
+          <!-- Watched/Unwatched Icons -->
+          <IconYOff>14</IconYOff>
+          <IconXOff>645</IconXOff>
+          <itemHeight>33</itemHeight>
+          <itemWidth>33</itemWidth>
+          <!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+          <spinPosX>1795</spinPosX>
+          <spinPosY>1025</spinPosY>
+          <spinAlign>Right</spinAlign>
+					<spinColor>ff1F1F1F</spinColor>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+					<dimColor>ffffffff</dimColor>
+          <textureUp>page_up_nofocus.png</textureUp>
+          <textureDown>page_down_nofocus.png</textureDown>
+          <textureUpFocus>page_up_focus.png</textureUpFocus>
+          <textureDownFocus>page_down_focus.png</textureDownFocus>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

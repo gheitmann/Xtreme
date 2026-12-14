@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>BG Overlay for List View</description>
+      <type>image</type>
+      <id>1</id>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay for List View</description>
+      <type>image</type>
+      <id>1</id>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[control.isvisible(91919291)+control.isvisible(91919293)]|[control.isvisible(91919292)+control.isvisible(91919293)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Topbar Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>33</height>
+      <label>#currentmodule</label>
+      <font>font12</font>
+      <align>center</align>
+      <textcolor>ff606060</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>99</id>
+      <posX>0</posX>
+      <posY>180</posY>
+      <width>1920</width>
+      <height>37</height>
+      <align>center</align>
+      <font>font16tc</font>
+      <label>#selecteditem</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>640</posX>
+      <posY>240</posY>
+      <width>1360</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>Control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="slide" time="70" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="70" end="1200,0">WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control style="NoShadow">
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <posX>750</posX>
+          <posY>250</posY>
+          <width>1155</width>
+          <height>830</height>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <scrollOffset>2</scrollOffset>
+          <font>font14</font>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff6B4000</selectedColor>
+          <selectedColor2>ff7D4B00</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <IconXOff>15</IconXOff>
+          <textYOff>0</textYOff>
+          <unfocusedAlpha>160</unfocusedAlpha>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1035</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinColor>ff2D2D2D</spinColor>
+          <explicitlyEnableScrollLabel>yes</explicitlyEnableScrollLabel>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+      </control>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>640</posX>
+      <posY>1030</posY>
+      <width>1360</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-20</posX>
+      <posY>200</posY>
+      <width>660</width>
+      <height>645</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2b.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Logo image</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Xtreme_Logo3.png</texture>
+      <posX>185</posX>
+      <posY>288</posY>
+      <width>318</width>
+      <height>33</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="230">WindowClose</animation>
+      <posX>102</posX>
+      <posY>360</posY>
+      <width>490</width>
+      <height>568</height>
+      <dimColor>0xddffffff</dimColor>
+      <layout>StackLayout</layout>
+      <control>
+        <type>button</type>
+        <description>Search Phrase Button</description>
+        <id>2</id>
+        <onup>17</onup>
+        <width>490</width>
+        <label>#GlobalSearch.Translation.SearchPhrase.Label</label>
+        <font>font14b</font>
+        <onleft>2</onleft>
+        <onright>50</onright>
+        <onup>210</onup>
+        <ondown>7</ondown>
+      </control>
+      <control>
+        <type>button</type>
+        <description>Search History</description>
+        <id>7</id>
+        <width>490</width>
+        <label>#GlobalSearch.Translation.SearchHistory.Label</label>
+        <font>font14b</font>
+        <onleft>7</onleft>
+        <onright>50</onright>
+        <onup>2</onup>
+        <ondown>6</ondown>
+      </control>
+      <control>
+        <type>button</type>
+        <description>Search Fields</description>
+        <id>6</id>
+        <width>490</width>
+        <label>#GlobalSearch.Translation.SearchFields.Label</label>
+        <font>font14b</font>
+        <onleft>6</onleft>
+        <onright>50</onright>
+        <onup>7</onup>
+        <ondown>10</ondown>
+      </control>
+      <control>
+        <type>button</type>
+        <description>Search Type</description>
+        <id>10</id>
+        <width>490</width>
+        <label>#GlobalSearch.Translation.SearchType.Label</label>
+        <font>font14b</font>
+        <onleft>10</onleft>
+        <onright>50</onright>
+        <onup>6</onup>
+        <ondown>3</ondown>
+      </control>
+      <control>
+        <type>checkbutton</type>
+        <description>Case Sensitivity</description>
+        <id>3</id>
+        <width>490</width>
+        <label>#GlobalSearch.Translation.CaseSensitive.Label</label>
+        <font>font13b</font>
+        <textXOff>18</textXOff>
+        <textYOff>10</textYOff>
+        <onleft>3</onleft>
+        <onright>50</onright>
+        <onup>10</onup>
+        <ondown>2</ondown>
+        <markWidth>60</markWidth>
+        <markHeight>60</markHeight>
+        <markXOff>20</markXOff>
+        <markYOff>10</markYOff>
+        <textureCheckmark>check-box1.png</textureCheckmark>
+        <textureCheckmarkNoFocus>check-boxNF1.png</textureCheckmarkNoFocus>
+      </control>
+    </control>
+
+  </controls>
+</window>

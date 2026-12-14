@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>[[control.isvisible(91919292)|control.isvisible(91919291)]+control.isvisible(91919293)]+string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>!facadeview.coverflow+[[control.isvisible(91919292)|control.isvisible(91919291)]+control.isvisible(91919293)]</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!facadeview.coverflow</visible>
+    </control>
+    <control>
+      <description>Coverflow BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>filmstrip_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.coverflow</visible>
+    </control>
+
+    <!-- info visible when in list view for titles -->
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>110</posX>
+      <posY>430</posY>
+      <width>330</width>
+      <height>507</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">missing_coverart_video.png</texture>
+      <visible>facadeview.list+[string.equals(#selectedthumb,DefaultFolderBig.png)|string.equals(#selectedthumb,defaultVideoBig.png)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>110</posX>
+      <posY>400</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">defaultDVDRomBig.png</texture>
+      <visible>facadeview.list+string.equals(#selectedthumb,DefaultDVDRomBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>130</posX>
+      <posY>400</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">defaultRemovableBig.png</texture>
+      <visible>facadeview.list+string.equals(#selectedthumb,defaultRemovableBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>130</posX>
+      <posY>400</posY>
+      <width>450</width>
+      <height>450</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">htpcinfo_device.png</texture>
+      <visible>facadeview.list+string.equals(#selectedthumb,defaultHardDiskBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <id>501</id>
+      <type>image</type>
+      <posX>112</posX>
+      <posY>430</posY>
+      <width>330</width>
+      <height>510</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#selectedthumb</texture>
+      <visible>facadeview.list+!string.equals(#selectedthumb,DefaultFolderBig.png)+!string.equals(#selectedthumb,DefaultDVDRomBig.png)+!string.equals(#selectedthumb,defaultVideoBig.png)+!string.equals(#selectedthumb,defaultHardDiskBig.png)+!string.equals(#selectedthumb,defaultRemovableBig.png)+!string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>80</posX>
+      <posY>330</posY>
+      <width>600</width>
+      <height>620</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <visible>facadeview.list+!string.equals(#selectedthumb,DefaultFolderBig.png)+!string.equals(#selectedthumb,DefaultDVDRomBig.png)+!string.equals(#selectedthumb,defaultVideoBig.png)+!string.equals(#selectedthumb,defaultHardDiskBig.png)+!string.equals(#selectedthumb,defaultRemovableBig.png)+string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>65</posX>
+      <posY>419</posY>
+      <width>390</width>
+      <height>540</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <visible>facadeview.list+!string.equals(#selectedthumb,DefaultDVDRomBig.png)+!string.equals(#selectedthumb,defaultHardDiskBig.png)+!string.equals(#selectedthumb,defaultRemovableBig.png)+!string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="90,90" center="100,450" reversible="true" condition="control.hastext(1111)">conditional</animation>
+    </control>
+
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>110</posX>
+      <posY>410</posY>
+      <width>330</width>
+      <height>507</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">missing_coverart_video.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.hasthumb(500)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="150">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="85,85" center="100,400" reversible="true" condition="control.hastext(1112)">conditional</animation>
+    </control>
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>110</posX>
+      <posY>410</posY>
+      <width>330</width>
+      <height>507</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="dvdcase_mask.png">#selectedthumb</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="85,85" center="100,400" reversible="true" condition="control.hastext(1112)">conditional</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>65</posX>
+      <posY>399</posY>
+      <width>390</width>
+      <height>540</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="85,85" center="100,400" reversible="true" condition="control.hastext(1112)">conditional</animation>
+    </control>
+
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1895</posX>
+      <posY>365</posY>
+      <width>450</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>facadeview.list+string.equals(#selectedindex)+string.equals(#itemcount)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>330</posY>
+      <width>450</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font14</font>
+      <align>right</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#selectedindex)+string.equals(#itemcount)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1895</posX>
+      <posY>1030</posY>
+      <width>450</width>
+      <label>#selectedindex / #itemcount</label>
+      <font>font13</font>
+      <align>right</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]+string.equals(#selectedindex)+string.equals(#itemcount)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>80</posX>
+      <posY>325</posY>
+      <width>1830</width>
+      <label>#selecteditem</label>
+      <font>font14tc</font>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>80</posX>
+      <posY>365</posY>
+      <width>637</width>
+      <label>#selecteditem2</label>
+      <font>font13</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Video Title Thumbnails Views</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>330</posY>
+      <width>1630</width>
+      <font>font16tc</font>
+      <align>left</align>
+      <label>#selecteditem</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Video Title Filmstrip View</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>940</posY>
+      <width>1920</width>
+      <font>font12tc</font>
+      <align>center</align>
+      <label>#selecteditem</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1111</id>
+      <posX>45</posX>
+      <posY>900</posY>
+      <width>735</width>
+      <height>176</height>
+      <label>#plot</label>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>facadeview.list+control.hasfocus(50)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1112</id>
+      <posX>30</posX>
+      <posY>860</posY>
+      <width>560</width>
+      <height>216</height>
+      <label>#plot</label>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+		  <seperator>__________________________________________</seperator>
+      <textcolor>FFFFFFFF</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.hasfocus(50)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

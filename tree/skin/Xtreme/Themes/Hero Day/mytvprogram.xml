@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>748</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.image:television_logo.png</define>
+  <define>#header.label: </define>
+  <define>#Top.label: </define>
+  <define>#header.hover:hover_my tv.png</define>
+  <define>#selecteditem:</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5.jpg</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay to darken FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when TV is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <include condition="#(eq(#skin.layout,'Standard'))">mytvprogram.layout.normal.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">mytvprogram.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">mytvprogram.layout.fanart.xml</include>
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>123</posY>
+      <width>600</width>
+      <height>712</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2c.png</texture>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>162</posX>
+      <posY>219</posY>
+      <width>354</width>
+      <height>40</height>
+      <texture>Xtreme_Logo.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.left.xml</include>
+
+    <control>
+      <type>group</type>
+      <layout>StackLayout</layout>
+      <description>group element</description>
+      <posX>122</posX>
+      <posY>292</posY>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 450" delay="230">WindowClose</animation>
+      <control>
+        <description>Record</description>
+        <type>button</type>
+        <id>2</id>
+        <onup>215</onup>
+        <ondown>3</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',2))</onfocus>
+      </control>
+      <control>
+        <description>Advanced Record</description>
+        <type>button</type>
+        <id>3</id>
+        <label>1038</label>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',3))</onfocus>
+      </control>
+      <control>
+        <description>Keep</description>
+        <type>button</type>
+        <id>4</id>
+        <label>1042</label>
+        <onup>2</onup>
+        <ondown>6</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',4))</onfocus>
+      </control>
+      <control>
+        <description>Quality</description>
+        <type>button</type>
+        <id>6</id>
+        <label>882</label>
+        <onup>4</onup>
+        <ondown>7</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',6))</onfocus>
+      </control>
+      <control>
+        <description>Episodes</description>
+        <type>button</type>
+        <id>7</id>
+        <label>888</label>
+        <onup>6</onup>
+        <ondown>8</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',7))</onfocus>
+      </control>
+      <control>
+        <description>PreRecord</description>
+        <type>button</type>
+        <id>8</id>
+        <label>1444</label>
+        <onup>7</onup>
+        <ondown>9</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',8))</onfocus>
+      </control>
+      <control>
+        <description>PostRecord</description>
+        <type>button</type>
+        <id>9</id>
+        <label>1445</label>
+        <onup>8</onup>
+        <ondown>99</ondown>
+        <onright>10</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',9))</onfocus>
+      </control>
+    </control>
+    <control>
+      <description>upcoming episodes label</description>
+      <type>label</type>
+      <id>11</id>
+      <posX>3708</posX>
+      <posY>90</posY>
+      <align>left</align>
+      <width>1200</width>
+      <label>646</label>
+      <textcolor>FFFFFFFF</textcolor>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>520</posX>
+			<posY>570</posY>
+      <width>1450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>upcoming episodes listcontrol</description>
+      <type>listcontrol</type>
+      <id>10</id>
+      <posX>643</posX>
+      <posY>580</posY>
+      <height>543</height>
+      <width>1227</width>
+      <textXOff>75</textXOff>
+      <textYOff>18</textYOff>
+      <textXOff2>1200</textXOff2>
+      <textYOff2>51</textYOff2>
+      <textXOff3>265</textXOff3>
+      <textYOff3>45</textYOff3>
+      <IconXOff>75</IconXOff>
+      <iconYOff>10</iconYOff>
+      <PinIconXOff>1080</PinIconXOff>
+      <PinIconYOff>18</PinIconYOff>
+      <PinIconWidth>52</PinIconWidth>
+      <PinIconHeight>37</PinIconHeight>
+      <spinPosX>1780</spinPosX>
+      <spinPosY>1023</spinPosY>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <itemWidth>84</itemWidth>
+      <itemHeight>84</itemHeight>
+      <spaceBetweenItems>0</spaceBetweenItems>
+      <keepaspectratio>yes</keepaspectratio>
+      <textureHeight>85</textureHeight>
+      <font>font12tc</font>
+      <font2>font10</font2>
+      <font3>font11</font3>
+      <textcolor>ff06729D</textcolor>
+      <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+      <textcolor2>ff04506E</textcolor2>
+      <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+      <textcolor3>ff06729D</textcolor3>
+      <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+      <selectedColor>ff6B4000</selectedColor>
+      <selectedColor2>ff7D4B00</selectedColor2>
+      <remoteColor>ff4D4D4D</remoteColor>
+      <remoteColor2>ffB26B00</remoteColor2>
+      <playedColor>ff0b5b44</playedColor>
+      <playedColor2>ff0b5b44</playedColor2>
+      <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>2</onup>
+      <ondown>2</ondown>
+  		<spinColor>ff1F1F1F</spinColor>
+      <dimColor>0xffffffff</dimColor>
+      <unfocusedAlpha>0xFF</unfocusedAlpha>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>520</posX>
+			<posY>1013</posY>
+      <width>1450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <posX>610</posX>
+      <posY>145</posY>
+      <width>100</width>
+      <height>89</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>right</align>
+      <valign>bottom</valign>
+      <zoom>no</zoom>
+      <texture>#selectedthumb</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>channel</description>
+      <id>16</id>
+      <type>fadelabel</type>
+      <posX>720</posX>
+      <posY>150</posY>
+      <width>540</width>
+      <align>left</align>
+      <font>font14tc</font>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program time</description>
+      <id>14</id>
+      <type>label</type>
+      <posX>720</posX>
+      <posY>225</posY>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program genre</description>
+      <type>label</type>
+      <id>17</id>
+      <posX>1880</posX>
+      <posY>225</posY>
+      <width>570</width>
+      <align>right</align>
+      <font>font12</font>
+      <textcolor>FF993333</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program title</description>
+      <type>fadelabel</type>
+      <id>13</id>
+      <posX>720</posX>
+      <posY>187</posY>
+      <width>1190</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>650</posX>
+      <posY>265</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>15</id>
+      <posX>720</posX>
+      <posY>268</posY>
+      <width>1180</width>
+      <height>261</height>
+      <label>#TV.RecordedTV.Description</label>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <scrollYOffset>0</scrollYOffset>
+      <textcolor>ff1F1F1F</textcolor>
+		  <seperator>__________________________________________________________________</seperator>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+		<!-- :::::::::: MEDIA OVERLAYS :::::::::: -->
+    <control>
+      <description>TV background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>840</posY>
+      <width>362</width>
+      <height>243</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">LCD_TV3.png</texture>
+      <visible>!Player.HasVideo+!Player.HasAudio</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>TV background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>840</posY>
+      <width>362</width>
+      <height>243</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">LCD_TV3.png</texture>
+      <visible>Player.HasVideo</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>TV preview window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>141</posX>
+      <posY>846</posY>
+      <width>353</width>
+      <height>201</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+			<visible>Player.HasVideo+!Control.HasFocus(99000)+!Control.HasFocus(99001)+!Control.HasFocus(99002)+!Control.HasFocus(99003)+!Control.HasFocus(99004)+!Control.HasFocus(99005)+!Control.HasFocus(99006)+!Control.HasFocus(99007)+!Control.HasFocus(99008)+!Control.HasFocus(99009)+!Control.HasFocus(99010)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>play logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1000</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>play_enabled.png</texture>
+      <visible>Player.HasVideo+!player.paused+!player.forwarding+!player.rewinding</visible>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>55</posX>
+      <posY>1000</posY>
+      <width>70</width>
+      <height>70</height>
+      <texture>pause_enabled.png</texture>
+      <visible>Player.HasVideo+player.paused</visible>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>55</posX>
+      <posY>1000</posY>
+      <width>70</width>
+      <height>70</height>
+      <texture>fastforward_enabled.png</texture>
+      <visible>Player.HasVideo+player.forwarding</visible>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>55</posX>
+      <posY>1000</posY>
+      <width>70</width>
+      <height>70</height>
+      <texture>fastrew_enabled.png</texture>
+      <visible>Player.HasVideo+player.rewinding</visible>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+
+   <control>
+      <description>Now Playing background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>39</posX>
+      <posY>903</posY>
+      <width>453</width>
+      <height>127</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Music_Playing.png</texture>
+      <visible>Player.HasAudio</visible>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>192</posX>
+      <posY>942</posY>
+      <width>58</width>
+      <height>21</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>player.playing+player.HasAudio</visible>
+    </control>
+		<control>
+			<description>Selectable Button</description>
+			<type>button</type>
+			<id>1701</id>
+			<posX>349</posX>
+			<posY>967</posY>
+			<width>79</width>
+			<height>72</height>
+			<textureFocus>thumbborder5.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>510</hyperlink>
+			<colordiffuse>f1ffffff</colordiffuse>
+			<visible>player.HasAudio</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>352</posX>
+      <posY>967</posY>
+      <width>75</width>
+      <height>67</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+			<visible>player.HasAudio</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>361</posX>
+      <posY>972</posY>
+      <width>63</width>
+      <height>61</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">missing_Coverart.png</texture>
+      <visible>player.HasAudio+!control.hasthumb(500)</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>361</posX>
+      <posY>972</posY>
+      <width>63</width>
+      <height>61</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#Play.Current.Thumb</texture>
+			<visible>player.HasAudio</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>352</posX>
+      <posY>967</posY>
+      <width>75</width>
+      <height>67</height>
+      <texture>CDcase2.png</texture>
+			<visible>player.HasAudio</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+  </controls>
+</window>

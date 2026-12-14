@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>49855</id>
+  <defaultcontrol>8</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label: </define>
+  <define>#selecteditem:</define>
+
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>backgroundthumbsview.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay2.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when TV is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when TV is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(1,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <control>
+      <description>Background Panel</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>75</posX>
+      <posY>135</posY>
+      <width>1770</width>
+      <height>847</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">OSD_background2.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Section label</description>
+      <id>0</id>
+      <posX>630</posX>
+      <posY>185</posY>
+      <width>697</width>
+      <height>30</height>
+      <font>font14tc</font>
+      <align>center</align>
+      <visible>yes</visible>
+      <label>#(L(6028))</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">BasicHomeToprightWeatherClock.Minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <import>ARGUS_common.window.xml</import>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.left.xml</include>
+
+    <control>
+      <description>Top Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>172</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font13</font>
+      <align>center</align>
+      <label>Server Settings</label>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Top Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font13</font>
+      <align>center</align>
+      <label>Server Settings</label>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>pre record</description>
+      <type>spinbutton</type>
+      <id>8</id>
+      <posX>180</posX>
+      <posY>270</posY>
+      <width>760</width>
+      <showrange>no</showrange>
+      <reverse>yes</reverse>
+      <height>67</height>
+      <textXOff>15</textXOff>
+      <textYOff>12</textYOff>
+      <spinXOff>20</spinXOff>
+      <spinYOff>10</spinYOff>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <font>font14b</font>
+      <spinalign>right</spinalign>
+      <spinvalign>middle</spinvalign>
+      <spinWidth>48</spinWidth>
+      <spinHeight>45</spinHeight>
+      <spinColor>ffffffff</spinColor>
+      <disabledcolor>60ffffff</disabledcolor>
+      <textureUp>sort_up2.png</textureUp>
+      <textureDown>sort_down2.png</textureDown>
+      <textureUpFocus>sort_up_focus.png</textureUpFocus>
+      <textureDownFocus>sort_down_focus.png</textureDownFocus>
+      <ondown>9</ondown>
+      <onup>8</onup>
+      <onright>17</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',8))</onfocus>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>wol timeout</description>
+      <type>spinbutton</type>
+      <id>9</id>
+      <posX>180</posX>
+      <posY>345</posY>
+      <width>760</width>
+      <showrange>no</showrange>
+      <reverse>yes</reverse>
+      <height>67</height>
+      <textXOff>15</textXOff>
+      <textYOff>12</textYOff>
+      <spinXOff>20</spinXOff>
+      <spinYOff>10</spinYOff>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <font>font14b</font>
+      <spinalign>right</spinalign>
+      <spinvalign>middle</spinvalign>
+      <spinWidth>48</spinWidth>
+      <spinHeight>45</spinHeight>
+      <spinColor>ffffffff</spinColor>
+      <disabledcolor>60ffffff</disabledcolor>
+      <textureUp>sort_up2.png</textureUp>
+      <textureDown>sort_down2.png</textureDown>
+      <textureUpFocus>sort_up_focus.png</textureUpFocus>
+      <textureDownFocus>sort_down_focus.png</textureDownFocus>
+      <ondown>6</ondown>
+      <onup>8</onup>
+      <onright>18</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',9))</onfocus>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>keep until label</description>
+      <type>label</type>
+      <posX>195</posX>
+      <posY>429</posY>
+      <font>font14b</font>
+      <label>1042</label>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>keep until mode</description>
+      <type>button</type>
+      <id>6</id>
+      <posX>180</posX>
+      <posY>420</posY>
+      <width>760</width>
+      <font>font14b</font>
+      <textalign>right</textalign>
+      <textcolor>khaki</textcolor>
+      <textcolorNoFocus>ffF0E68C</textcolorNoFocus>
+      <onup>9</onup>
+      <ondown>7</ondown>
+      <onright>11</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',6))</onfocus>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>keep until value label</description>
+      <type>label</type>
+      <id>20</id>
+      <posX>195</posX>
+      <posY>504</posY>
+      <font>font14b</font>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>keep until value</description>
+      <type>button</type>
+      <id>7</id>
+      <posX>180</posX>
+      <posY>495</posY>
+      <width>760</width>
+      <font>font14b</font>
+      <textalign>right</textalign>
+      <textcolor>khaki</textcolor>
+      <textcolorNoFocus>ffF0E68C</textcolorNoFocus>
+      <onup>6</onup>
+      <ondown>5</ondown>
+      <onright>12</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',7))</onfocus>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>guide source label</description>
+      <type>label</type>
+      <id>19</id>
+      <posX>195</posX>
+      <posY>654</posY>
+      <font>font14b</font>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>guide source</description>
+      <type>button</type>
+      <id>5</id>
+      <onup>7</onup>
+      <ondown>4</ondown>
+      <onright>2</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',5))</onfocus>
+      <posX>180</posX>
+      <posY>645</posY>
+      <width>760</width>
+      <font>font14b</font>
+      <textalign>right</textalign>
+      <textcolor>khaki</textcolor>
+      <textcolorNoFocus>ffF0E68C</textcolorNoFocus>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Delete all guide data</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>305</posX>
+      <posY>720</posY>
+      <width>450</width>
+      <onup>5</onup>
+      <ondown>8</ondown>
+      <onright>3</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',4))</onfocus>
+      <textalign>center</textalign>
+      <textvalign>middle</textvalign>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>free disk space</description>
+      <type>spinbutton</type>
+      <id>17</id>
+      <posX>990</posX>
+      <posY>270</posY>
+      <width>760</width>
+      <onup>17</onup>
+      <ondown>18</ondown>
+      <onright>17</onright>
+      <onleft>8</onleft>
+      <showrange>no</showrange>
+      <reverse>yes</reverse>
+      <height>67</height>
+      <textXOff>15</textXOff>
+      <textYOff>12</textYOff>
+      <spinXOff>20</spinXOff>
+      <spinYOff>10</spinYOff>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <font>font14b</font>
+      <spinalign>right</spinalign>
+      <spinvalign>middle</spinvalign>
+      <spinWidth>48</spinWidth>
+      <spinHeight>45</spinHeight>
+      <spinColor>ffffffff</spinColor>
+      <disabledcolor>60ffffff</disabledcolor>
+      <textureUp>sort_up2.png</textureUp>
+      <textureDown>sort_down2.png</textureDown>
+      <textureUpFocus>sort_up_focus.png</textureUpFocus>
+      <textureDownFocus>sort_down_focus.png</textureDownFocus>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>min free disk space</description>
+      <type>spinbutton</type>
+      <id>18</id>
+      <posX>990</posX>
+      <posY>345</posY>
+      <width>760</width>
+      <onup>17</onup>
+      <ondown>11</ondown>
+      <onright>18</onright>
+      <onleft>9</onleft>
+      <showrange>no</showrange>
+      <reverse>yes</reverse>
+      <height>67</height>
+      <textXOff>15</textXOff>
+      <textYOff>12</textYOff>
+      <spinXOff>20</spinXOff>
+      <spinYOff>10</spinYOff>
+      <textureFocus>Argus_settings_focus.png</textureFocus>
+      <textureNoFocus>Argus_settings_nofocus.png</textureNoFocus>
+      <font>font14b</font>
+      <spinalign>right</spinalign>
+      <spinvalign>middle</spinvalign>
+      <spinWidth>48</spinWidth>
+      <spinHeight>45</spinHeight>
+      <spinColor>ffffffff</spinColor>
+      <disabledcolor>60ffffff</disabledcolor>
+      <textureUp>sort_up2.png</textureUp>
+      <textureDown>sort_down2.png</textureDown>
+      <textureUpFocus>sort_up_focus.png</textureUpFocus>
+      <textureDownFocus>sort_down_focus.png</textureDownFocus>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>thumbs</description>
+      <type>checkbutton</type>
+      <id>11</id>
+      <posX>990</posX>
+      <posY>420</posY>
+      <onup>18</onup>
+      <ondown>12</ondown>
+      <onright>11</onright>
+      <onleft>6</onleft>
+      <width>790</width>
+      <height>67</height>
+      <font>font14b</font>
+      <textcolor>ffffffff</textcolor>
+      <textalign>left</textalign>
+      <textvalign>middle</textvalign>
+      <textXOff>15</textXOff>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>67</markWidth>
+      <markHeight>67</markHeight>
+      <markXOff>35</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>metadata</description>
+      <type>checkbutton</type>
+      <id>12</id>
+      <posX>990</posX>
+      <posY>495</posY>
+      <onup>11</onup>
+      <ondown>2</ondown>
+      <onright>12</onright>
+      <onleft>6</onleft>
+      <width>790</width>
+      <height>67</height>
+      <font>font14b</font>
+      <textcolor>ffffffff</textcolor>
+      <textalign>left</textalign>
+      <textvalign>middle</textvalign>
+      <textXOff>15</textXOff>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>67</markWidth>
+      <markHeight>67</markHeight>
+      <markXOff>35</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>show logs</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1170</posX>
+      <posY>645</posY>
+      <width>450</width>
+      <onup>12</onup>
+      <ondown>3</ondown>
+      <onright>2</onright>
+      <onleft>5</onleft>
+      <textalign>center</textalign>
+      <textvalign>middle</textvalign>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>restore</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>1170</posX>
+      <posY>720</posY>
+      <width>450</width>
+      <onup>2</onup>
+      <ondown>17</ondown>
+      <onright>3</onright>
+      <onleft>4</onleft>
+      <textalign>center</textalign>
+      <textvalign>middle</textvalign>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>info</description>
+      <id>21</id>
+      <type>fadelabel</type>
+      <posX>240</posX>
+      <posY>1005</posY>
+      <align>left</align>
+      <width>1545</width>
+      <textcolor>black</textcolor>
+      <font>font14</font>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+  </controls>
+</window>

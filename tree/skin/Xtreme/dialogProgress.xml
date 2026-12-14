@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>101</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <import>common.dialog.xml</import>
+    <control>
+      <type>image</type>
+      <id>100</id>
+      <posX>625</posX>
+      <posY>615</posY>
+      <width>732</width>
+      <texture>-</texture>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>progress control</description>
+      <type>progress</type>
+      <id>20</id>
+      <posX>600</posX>
+      <posY>720</posY>
+      <width>690</width>
+      <height>33</height>
+      <innerheight>24</innerheight>
+      <texturebg>CoverflowScrollbar.png</texturebg>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>-</righttexture>
+      <onlymidtexture>yes</onlymidtexture>
+      <midoffsetX>16</midoffsetX>
+      <midoffsetY>2</midoffsetY>
+      <midwidth>660</midwidth>
+      <midheight>30</midheight>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cancel button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>1325</posX>
+      <posY>381</posY>
+      <width>79</width>
+      <height>41</height>
+      <textureFocus>dialogue_exit_focus.png</textureFocus>
+      <textureNoFocus>dialogue_exit_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

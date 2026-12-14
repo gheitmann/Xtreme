@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+    <!-- BACKGROUNDS FRAME -->
+    <control>
+      <description>Gold frame</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>525</posX>
+      <posY>120</posY>
+      <width>1407</width>
+      <height>900</height>
+      <texture>frame-gold.png</texture>
+      <visible>[control.isvisible(1000)|control.isvisible(1001)|control.isvisible(1002)|control.isvisible(1003)|control.isvisible(1004)|control.isvisible(1005)|control.isvisible(1006)|control.isvisible(1007)|control.isvisible(1008)|control.isvisible(1009)]+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Gold frame</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>525</posX>
+      <posY>120</posY>
+      <width>1407</width>
+      <height>900</height>
+      <texture>frame-gold.png</texture>
+      <visible>[control.isvisible(10000)|control.isvisible(20000)|control.isvisible(30000)|control.isvisible(40000)|control.isvisible(50000)|control.isvisible(60000)|control.isvisible(70000)|control.isvisible(80000)|control.isvisible(90000)|control.isvisible(100000)]+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Gold frame</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>525</posX>
+      <posY>120</posY>
+      <width>1407</width>
+      <height>900</height>
+      <texture>frame-gold.png</texture>
+      <visible>[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)|Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)|Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)|Control.HasFocus(919199910)|Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)|control.hasfocus(91919984)|control.hasfocus(91919985)|control.hasfocus(91919986)]+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- SINGLE IMAGE DEFAULT BACKGROUND -->
+    <control>
+      <description>Default Bottom Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>Settings\GUIsettings.jpg</texture>
+      <visible>control.isvisible(1000)|control.isvisible(1001)|control.isvisible(1002)|control.isvisible(1003)|control.isvisible(1004)|control.isvisible(1005)|control.isvisible(1006)|control.isvisible(1007)|control.isvisible(1008)|control.isvisible(1009)</visible>
+      <animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+      <animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+      <animation effect="fade" time="350">WindowOpen</animation>
+      <animation effect="fade" time="20">WindowClose</animation>
+    </control>
+    <control>
+      <description>Default Bottom Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>Settings\GUIsettings.jpg</texture>
+      <visible>control.isvisible(10000)|control.isvisible(20000)|control.isvisible(30000)|control.isvisible(40000)|control.isvisible(50000)|control.isvisible(60000)|control.isvisible(70000)|control.isvisible(80000)|control.isvisible(90000)|control.isvisible(100000)</visible>
+      <animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+      <animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+      <animation effect="fade" time="350">WindowOpen</animation>
+      <animation effect="fade" time="20">WindowClose</animation>
+    </control>
+    <control>
+      <description>Default Bottom Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>Settings\GUIsettings.jpg</texture>
+      <visible>Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)|Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)|Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)|Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)|control.hasfocus(91919984)|control.hasfocus(91919985)|control.hasfocus(91919986)</visible>
+      <animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+      <animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+      <animation effect="fade" time="350">WindowOpen</animation>
+      <animation effect="fade" time="20">WindowClose</animation>
+    </control>
+    <!-- SINGLE IMAGE BACKGROUNDS -->
+    <control>
+      <description>Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.BackgroundImage, )+[control.isvisible(1000)|control.isvisible(10000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.BackgroundImage, )+[control.isvisible(1001)|control.isvisible(20000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.BackgroundImage, )+[control.isvisible(1002)|control.isvisible(30000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.BackgroundImage, )+[control.isvisible(1003)|control.isvisible(40000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.BackgroundImage, )+[control.isvisible(1004)|control.isvisible(50000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item6 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.BackgroundImage, )+[control.isvisible(1005)|control.isvisible(60000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item7 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.BackgroundImage, )+[control.isvisible(1006)|control.isvisible(70000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item8 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.BackgroundImage, )+[control.isvisible(1007)|control.isvisible(80000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item9 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.BackgroundImage, )+[control.isvisible(1008)|control.isvisible(90000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Item10 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.BackgroundImage, )+[control.isvisible(1009)|control.isvisible(100000)]</visible>
+      <animation effect="fade" time="20" reversible="false">visible</animation>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+  </controls>
+</window>

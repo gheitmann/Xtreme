@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CustomMenu>
+  <Editor>
+    <ClearCache>0</ClearCache>
+    <CreateBackup>1</CreateBackup>
+  </Editor>
+  <General>
+    <ShowRSS>1</ShowRSS>
+    <ShowContextLabel>1</ShowContextLabel>
+    <BackgroundAnimated>0</BackgroundAnimated>
+    <ShowSubItemBackground>0</ShowSubItemBackground>
+    <DefaultItemIndex>0</DefaultItemIndex>
+    <MultiImageTime>30000</MultiImageTime>
+  </General>
+  <Items>
+    <Item>
+      <Context>Check The</Context>
+      <Caption>Weather</Caption>
+      <XmlFile>WorldWeather</XmlFile>
+      <Hyperlink>7977</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>weatherbg</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\weather.png</Icon>
+      <Overlay>WeatherPanelBig</Overlay>
+    </Item>
+    <Item>
+      <Context>Watch</Context>
+      <Caption>TV</Caption>
+      <XmlFile>mytvhomeServer</XmlFile>
+      <Hyperlink>1</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>TV</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\TV.png</Icon>
+      <Overlay>RecordedTV</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>Recorded TV</Caption>
+          <XmlFile>mytvrecordedtv</XmlFile>
+          <Hyperlink>603</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>TV Guide</Caption>
+          <XmlFile>mytvguide</XmlFile>
+          <Hyperlink>600</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Teletext</Caption>
+          <XmlFile>myteletext</XmlFile>
+          <Hyperlink>7700</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Settings</Caption>
+          <XmlFile>settings_tv</XmlFile>
+          <Hyperlink>700</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my tv.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>Watch Your</Context>
+      <Caption>Videos</Caption>
+      <XmlFile>myvideo</XmlFile>
+      <Hyperlink>6</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>Videos</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\Videos.png</Icon>
+      <Overlay>LatestVideos</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>Online Videos</Caption>
+          <XmlFile>myonlinevideos</XmlFile>
+          <Hyperlink>4755</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>YouTube</Caption>
+          <XmlFile>myonlinevideos</XmlFile>
+          <Hyperlink>4755</Hyperlink>
+          <HyperlinkParameter>site:YouTube|return:Locked</HyperlinkParameter>
+          <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Settings</Caption>
+          <XmlFile>settings_MyVideos</XmlFile>
+          <Hyperlink>703</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_OnlineVideos.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>Browse Your</Context>
+      <Caption>Plugins</Caption>
+      <XmlFile>myHomePlugIns</XmlFile>
+      <Hyperlink>34</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>plugins</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\plugins.png</Icon>
+      <Overlay />
+      <SubItems>
+        <SubItem>
+          <Caption>News</Caption>
+          <XmlFile>infoservice.feeds</XmlFile>
+          <Hyperlink>16001</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_InfoService.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>File Manager</Caption>
+          <XmlFile>File Explorer_main</XmlFile>
+          <Hyperlink>557311</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_File Explorer.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Extensions</Caption>
+          <XmlFile>myextensions2</XmlFile>
+          <Hyperlink>801</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_extensions.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Wikipedia</Caption>
+          <XmlFile>wikipedia</XmlFile>
+          <Hyperlink>4711</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_wikipedia.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>HTPC Info</Caption>
+          <XmlFile>HTPCInfo</XmlFile>
+          <Hyperlink>7972</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_htpcinfo.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>Configure</Context>
+      <Caption>Settings</Caption>
+      <XmlFile>settings</XmlFile>
+      <Hyperlink>4</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>settings</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\settings.png</Icon>
+      <Overlay />
+      <SubItems>
+        <SubItem>
+          <Caption>General</Caption>
+          <XmlFile>settings_general</XmlFile>
+          <Hyperlink>1016</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>Settings\General.jpg</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>GUI</Caption>
+          <XmlFile>settings_GUI</XmlFile>
+          <Hyperlink>1021</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>Settings\GUIsettings.jpg</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Skin</Caption>
+          <XmlFile>settings_GUI_Skin</XmlFile>
+          <Hyperlink>705</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_SkinInfo.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Blu Ray</Caption>
+          <XmlFile>settings_BluRay</XmlFile>
+          <Hyperlink>1024</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>Settings\Bluray.jpg</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>DVD</Caption>
+          <XmlFile>settings_dvd</XmlFile>
+          <Hyperlink>704</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>Settings\DVD.jpg</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+    <Item>
+      <Context>View Your</Context>
+      <Caption>Pictures</Caption>
+      <XmlFile>mypics</XmlFile>
+      <Hyperlink>2</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>pictures</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\Pictures.png</Icon>
+      <Overlay>LatestPictures</Overlay>
+    </Item>
+    <Item>
+      <Context>Listen To</Context>
+      <Caption>Music</Caption>
+      <XmlFile>mymusicsongs</XmlFile>
+      <Hyperlink>501</Hyperlink>
+      <HyperlinkParameter />
+      <BackgroundImage />
+      <BackgroundFolder>music</BackgroundFolder>
+      <FanartHandler />
+      <Icon>Icons\Music.png</Icon>
+      <Overlay>LatestMusic</Overlay>
+      <SubItems>
+        <SubItem>
+          <Caption>Playlist</Caption>
+          <XmlFile>mymusicplaylist</XmlFile>
+          <Hyperlink>500</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my music.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Now Playing</Caption>
+          <XmlFile>MyMusicPlayingNow</XmlFile>
+          <Hyperlink>510</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_play disc.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Lyrics</Caption>
+          <XmlFile>myLyrics</XmlFile>
+          <Hyperlink>90478</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my lyrics.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Radio</Caption>
+          <XmlFile>myradio</XmlFile>
+          <Hyperlink>30</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_my radio.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+        <SubItem>
+          <Caption>Settings</Caption>
+          <XmlFile>settings_MyMusic</XmlFile>
+          <Hyperlink>14</Hyperlink>
+          <HyperlinkParameter />
+          <BackgroundImage>hover_settings.png</BackgroundImage>
+          <Icon />
+        </SubItem>
+      </SubItems>
+    </Item>
+  </Items>
+</CustomMenu>

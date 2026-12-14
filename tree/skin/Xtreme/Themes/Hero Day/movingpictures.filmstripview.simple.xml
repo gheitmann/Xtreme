@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the list view
+-->
+<window>
+	<controls>
+	
+		<control>
+		  <description>Cover Art</description>
+		  <type>image</type>
+		  <id>80</id>
+		  <posX>143</posX>
+		  <posY>297</posY>
+		  <width>292</width>
+		  <height>434</height>
+		  <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#MovingPictures.Coverart</texture>
+		  <visible>facadeview.filmstrip+!string.equals(#MovingPictures.LocalMedia.videoresolution,sd)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Cover Art</description>
+		  <type>image</type>
+		  <id>81</id>
+		  <posX>144</posX>
+		  <posY>287</posY>
+		  <width>290</width>
+		  <height>443</height>
+		  <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#MovingPictures.Coverart</texture>
+		  <visible>facadeview.filmstrip+string.equals(#MovingPictures.LocalMedia.videoresolution,sd)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Bluray Case Overlay</description>
+		  <type>image</type>
+		  <id>90</id>
+		  <posX>105</posX>
+		  <posY>279</posY>
+		  <width>340</width>
+		  <height>464</height>
+		  <texture>BRCase.png</texture>
+		  <visible>facadeview.filmstrip+Control.IsVisible(80)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>DVD Case Overlay</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>105</posX>
+		  <posY>279</posY>
+		  <width>340</width>
+		  <height>464</height>
+		  <texture>DVDCase.png</texture>
+		  <visible>facadeview.filmstrip+control.hasthumb(81)+Control.IsVisible(81)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+		  <description>Watched Icon Background</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>399</posX>
+		  <posY>320</posY>
+		  <width>40</width>
+		  <height>50</height>
+		  <texture>overlaywubg.png</texture>
+		  <visible>facadeview.filmstrip+[control.hasthumb(80)|control.hasthumb(81)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Watched Icon</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>407</posX>
+		  <posY>325</posY>
+		  <width>28</width>
+		  <height>28</height>
+		  <texture>overlaywatched2.png</texture>
+		  <visible>facadeview.filmstrip+control.isvisible(9)+[control.hasthumb(80)|control.hasthumb(81)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Un-Watched Icon</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>407</posX>
+		  <posY>325</posY>
+		  <width>28</width>
+		  <height>28</height>
+		  <texture>overlayunwatched.png</texture>
+		  <visible>facadeview.filmstrip+!control.isvisible(9)+[control.hasthumb(80)|control.hasthumb(81)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+		  <description>Movie Title</description>
+		  <type>fadelabel</type>
+		  <id>0</id>
+		  <posX>110</posX>
+		  <posY>157</posY>
+		  <width>1480</width>
+		  <font>font16tc</font>
+		  <label>#MovingPictures.SelectedMovie.title</label>
+		  <textcolor>ff1F1F1F</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Genres</description>
+		  <type>label</type>
+		  <label>#MovingPictures.SelectedMovie.genres</label>
+		  <posX>110</posX>
+		  <posY>192</posY>
+		  <width>645</width>
+		  <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Star Images</description>
+		  <type>image</type>
+		  <id>1001</id>
+		  <posX>110</posX>
+		  <posY>240</posY>
+		  <width>315</width>
+		  <height>34</height>
+		  <align>left</align>
+		  <texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Score</description>
+		  <type>label</type>
+		  <label>#MovingPictures.SelectedMovie.score.localized / 10</label>
+		  <posX>440</posX>
+		  <posY>233</posY>
+		  <width>540</width>
+		  <font>font13</font>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>275</posY>
+      <width>2000</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+		<control>
+		  <description>Summary</description>
+		  <type>textboxscrollup</type>
+		  <id>0</id>
+		  <posX>460</posX>
+		  <posY>285</posY>
+		  <width>1385</width>
+		  <height>261</height>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <font>font14</font>
+      <lineSpacing>0.67</lineSpacing>
+		  <label>#MovingPictures.SelectedMovie.summary</label>
+		  <seperator>-----------------------------</seperator>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>550</posY>
+      <width>1600</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Year Label</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Year.Label:</label>
+      <posX>460</posX>
+      <posY>550</posY>
+      <width>230</width>
+			<font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+		  <description>Year</description>
+		  <type>label</type>
+		  <label>#MovingPictures.SelectedMovie.year</label>
+		  <posX>715</posX>
+		  <posY>550</posY>
+		  <width>540</width>
+		  <font>font13</font>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Runtime Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Runtime.Label:</label>
+      <posX>460</posX>
+      <posY>585</posY>
+      <width>230</width>
+			<font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+		  <description>Runtime</description>
+		  <type>label</type>
+		  <label>#MovingPictures.SelectedMovie.runtime.localized.long</label>
+		  <posX>715</posX>
+		  <posY>585</posY>
+		  <width>540</width>
+		  <font>font13</font>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Language Label</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Language.Label:</label>
+      <posX>460</posX>
+      <posY>620</posY>
+      <width>230</width>
+			<font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Language</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#(iif(neq(#MovingPictures.SelectedMovie.language,''),#MovingPictures.SelectedMovie.language,'N/A'))</label>
+      <posX>715</posX>
+      <posY>620</posY>
+			<font>font13</font>
+			<textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Certification Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Certification.Label:</label>
+      <posX>460</posX>
+      <posY>655</posY>
+      <width>230</width>
+			<font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+		  <description>Certification / Rating</description>
+		  <type>label</type>
+		  <label>#MovingPictures.Translation.Rated.Label #MovingPictures.SelectedMovie.certification</label>
+		  <posX>715</posX>
+		  <posY>655</posY>
+		  <width>540</width>
+		  <font>font13</font>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>frame rate Label</description>
+      <type>label</type>
+      <label>#(L(300010)):</label>
+      <posX>460</posX>
+      <posY>690</posY>
+      <width>230</width>
+			<font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+		  <description>Frame Rate</description>
+		  <type>label</type>
+		  <label>#MovingPictures.LocalMedia.videoframerate fps</label>
+		  <posX>715</posX>
+		  <posY>690</posY>
+		  <width>540</width>
+		  <font>font13</font>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+		  <description>Director Label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1052</posX>
+		  <posY>550</posY>
+		  <width>450</width>
+		  <font>font12tc</font>
+		  <label>#MovingPictures.Translation.Director.Label</label>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Director</description>
+		  <id>0</id>
+		  <type>fadelabel</type>
+		  <label>#MovingPictures.SelectedMovie.extra.directors.1</label>
+		  <posX>1052</posX>
+		  <posY>580</posY>
+		  <width>617</width>
+		  <height>50</height>
+		  <font>font13</font>
+      <lineSpacing>0.7</lineSpacing>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <seperator>-----------------------------</seperator>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+		  <description>Actors Label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1052</posX>
+		  <posY>628</posY>
+		  <width>450</width>
+		  <font>font12tc</font>
+		  <label>#MovingPictures.Translation.Actors.Label</label>
+      <textcolor>ff06729D</textcolor>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <id>0</id>	
+		  <type>textboxscrollup</type>
+		  <label>#MovingPictures.SelectedMovie.actors</label>
+		  <posX>1052</posX>
+		  <posY>657</posY>
+		  <width>730</width>
+		  <height>82</height>
+		  <font>font13</font>
+      <lineSpacing>0.7</lineSpacing>
+		  <textcolor>ff1F1F1F</textcolor>
+		  <seperator>-----------------------------</seperator>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-100</posX>
+      <posY>741</posY>
+      <width>2000</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+		  <visible>facadeview.filmstrip+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	</controls>
+</window>

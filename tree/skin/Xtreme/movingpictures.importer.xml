@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>96743</id>
+  <defaultcontrol>310</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <define>#header.label:</define>
+	<define>#header.image:movies_logo.png</define>
+  <define>#header.hover:hover_moving pictures.png</define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <controls>
+    <control>
+      <description>DEFAULT BACKGROUND</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>hover_moving pictures.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+    <control>
+      <description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+      <type>image</type>
+      <id>400</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#MovingPictures.Backdrop</texture>
+      <animation effect="fade" time="150">visible</animation>
+      <animation effect="fade" time="150">hidden</animation>
+    </control>
+    <control>
+      <description>Alternate Movie Backdrop - Toggles Load with Component 400 for animations on visibiltiy</description>
+      <type>image</type>
+      <id>401</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#MovingPictures.Backdrop2</texture>
+      <animation effect="fade" time="150">visible</animation>
+      <animation effect="fade" time="150">hidden</animation>
+    </control>
+    <control>
+      <description>Backdrop Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-3</posX>
+      <posY>-3</posY>
+      <width>1926</width>
+      <height>1086</height>
+      <texture>Fanart_overlay2.png</texture>
+      <animation effect="fade" time="150">visible</animation>
+      <animation effect="fade" time="150">hidden</animation>
+    </control>
+    <control>
+      <description>Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>109</posX>
+      <posY>180</posY>
+      <width>1749</width>
+      <height>885</height>
+      <texture>OSD_background2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>Control.isvisible(310)|Control.isvisible(311)|Control.isvisible(312)</visible>
+      <animation effect="fade" time="300">hidden</animation>
+    </control>
+    <control>
+      <description>all files list</description>
+      <type>listcontrol</type>
+      <id>310</id>
+      <posX>195</posX>
+      <posY>300</posY>
+      <height>699</height>
+      <width>1599</width>
+      <textXOff>34</textXOff>
+      <textYOff>6</textYOff>
+      <textXOff2>1560</textXOff2>
+      <textYOff2>6</textYOff2>
+      <textXOff3>2499</textXOff3>
+      <PinIconXOff>7</PinIconXOff>
+      <PinIconYOff>4</PinIconYOff>
+      <IconYOff>4999</IconYOff>
+      <dimColor>ffffffff</dimColor>
+      <spinPosX>1620</spinPosX>
+      <spinPosY>970</spinPosY>
+      <onright>311</onright>
+      <onleft>19</onleft>
+      <visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+      
+    </control>
+    <control>
+      <description>pending List</description>
+      <type>listcontrol</type>
+      <id>311</id>
+      <scrollOffset>1</scrollOffset>
+      <posX>195</posX>
+      <posY>300</posY>
+      <height>699</height>
+      <width>1599</width>
+      <textXOff>34</textXOff>
+      <textYOff>6</textYOff>
+      <textXOff2>1560</textXOff2>
+      <textYOff2>6</textYOff2>
+      <textXOff3>2499</textXOff3>
+      <PinIconXOff>7</PinIconXOff>
+      <PinIconYOff>4</PinIconYOff>
+      <IconYOff>4999</IconYOff>
+      <dimColor>ffffffff</dimColor>
+      <spinPosX>1620</spinPosX>
+      <spinPosY>970</spinPosY>
+      <onright>312</onright>
+      <onleft>310</onleft>
+      <visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+      
+    </control>
+    <control>
+      <description>complete List</description>
+      <type>listcontrol</type>
+      <id>312</id>
+      <scrollOffset>1</scrollOffset>
+      <posX>195</posX>
+      <posY>300</posY>
+      <height>699</height>
+      <width>1599</width>
+      <textXOff>34</textXOff>
+      <textYOff>6</textYOff>
+      <textXOff2>1560</textXOff2>
+      <textYOff2>6</textYOff2>
+      <textXOff3>2499</textXOff3>
+      <PinIconXOff>7</PinIconXOff>
+      <PinIconYOff>4</PinIconYOff>
+      <IconYOff>4999</IconYOff>
+      <dimColor>ffffffff</dimColor>
+      <spinPosX>1620</spinPosX>
+      <spinPosY>970</spinPosY>
+      <onleft>311</onleft>
+      <onright>312</onright>
+      <visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+      
+    </control>
+    <control>
+      <description>status label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>139</posX>
+      <posY>993</posY>
+      <label>#MovingPictures.Importer.Status</label>
+      <align>left</align>
+    </control>
+  <control>
+    <description>all files label</description>
+    <type>label</type>
+    <id>0</id>
+    <label>#MovingPictures.Translation.AllFiles.Label</label>
+    <align>left</align>
+    <posX>165</posX>
+    <posY>228</posY>
+    <width>1635</width>
+    <height>28</height>
+    <font>font14tc</font>
+    <align>center</align>
+    <textcolor>khaki</textcolor>
+    <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+    <animation effect="fade" time="100">Hidden</animation>
+    <animation effect="fade" delay="100" time="100">Visible</animation>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>pending files label</description>
+    <type>label</type>
+    <id>0</id>
+    <label>#MovingPictures.Translation.FilesNeedingAttention.Label</label>
+    <align>left</align>
+    <posX>165</posX>
+    <posY>228</posY>
+    <width>1635</width>
+    <height>28</height>
+    <font>font14tc</font>
+    <align>center</align>
+    <textcolor>khaki</textcolor>
+    <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+    <animation effect="fade" time="100">Hidden</animation>
+    <animation effect="fade" delay="100" time="100">Visible</animation>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+  <control>
+    <description>completed files label</description>
+    <type>label</type>
+    <id>0</id>
+    <label>#MovingPictures.Translation.CompletedFiles.Label</label>
+    <align>left</align>
+    <posX>165</posX>
+    <posY>228</posY>
+    <width>1635</width>
+    <height>28</height>
+    <font>font14tc</font>
+    <align>center</align>
+    <textcolor>khaki</textcolor>
+    <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+    <animation effect="fade" time="100">Hidden</animation>
+    <animation effect="fade" delay="100" time="100">Visible</animation>
+    <animation effect="fade" time="250">WindowOpen</animation>
+    <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+    <control>
+      <description>Left arrow</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>919</posX>
+      <posY>264</posY>
+      <width>30</width>
+      <height>27</height>
+      <texture>arrow_round_left_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1020</posX>
+      <posY>264</posY>
+      <width>30</width>
+      <height>27</height>
+      <texture>arrow_round_right_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>954</posX>
+      <posY>267</posY>
+      <layout>StackLayout(0, Horizontal, true)</layout>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+        <texture>circle-full.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <visible>!string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+        <texture>circle-empty.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+        <texture>circle-full.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <visible>!string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+        <texture>circle-empty.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <keepaspectratio>true</keepaspectratio>
+        <visible>string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+        <texture>circle-full.png</texture>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>19</width>
+        <height>19</height>
+        <visible>!string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+        <texture>circle-empty.png</texture>
+      </control>
+    </control>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(eq(#skin.topright.wclockType,'Hero Style'))">common.weather.topright.hero.xml</include>
+    <include condition="#(eq(#skin.topright.wclockType,'LG 3D Style'))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(eq(#skin.topright.wclockType,'Samurize Style'))">common.weather.topright.samurize.xml</include>
+		<control>
+		  <description>Topbar label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>172</posX>
+		  <posY>34</posY>
+		  <width>360</width>
+		  <height>30</height>
+		  <font>font13</font>
+		  <align>center</align>
+		  <label>#MovingPictures.Translation.Importer.Label</label>
+		  <textcolor>ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+		  <visible>!skin.hassetting(#skin.fanart.layout)+!Control.HasFocus(19)+!Control.HasFocus(20)+!Control.HasFocus(66610)+!Control.HasFocus(66611)+!Control.HasFocus(66612)+!Control.HasFocus(66613)+!Control.HasFocus(66611)+!Control.HasFocus(66661)</visible>
+		</control>
+		<control>
+		  <description>Topbar label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>22</posX>
+		  <posY>34</posY>
+		  <width>360</width>
+		  <height>30</height>
+		  <font>font13</font>
+		  <align>center</align>
+		  <label>#MovingPictures.Translation.Importer.Label</label>
+		  <textcolor>ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+		  <visible>skin.hassetting(#skin.fanart.layout)+!Control.HasFocus(19)+!Control.HasFocus(20)+!Control.HasFocus(66610)+!Control.HasFocus(66611)+!Control.HasFocus(66612)+!Control.HasFocus(66613)+!Control.HasFocus(66611)+!Control.HasFocus(66661)</visible>
+		</control>
+
+		<control>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>37</width>
+			<height>1080</height>
+			<texture>#Skin.ActionNoFocus.texture</texture>
+			<colorDiffuse>fffffffff</colorDiffuse>
+			<visible>control.isvisible(310)|control.isvisible(311)|control.isvisible(312)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>19</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>144</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
+      <width>42</width>
+      <height>798</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>540</width>
+        <height>1080</height>
+        <texture>Backslide2.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+      </control>
+      <control>
+          <type>group</type>
+          <description>group element</description>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	      <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+          <visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
+          <layout>StackLayout(0, Vertical, true)</layout>
+          <posX>30</posX>
+          <posY>181</posY>
+        <control>
+          <description>Empty button</description>
+          <type>button</type>
+          <id>2</id>
+          <label>-</label>
+          <visible>false</visible>
+          <onup>215</onup>
+          <ondown>19</ondown>
+        </control>
+         <control>
+          <description>scan for more movies</description>
+          <type>button</type>
+          <id>19</id>
+          <width>460</width>
+          <label>#MovingPictures.Translation.ScanForNewMovies.Label</label>
+          <onright>310</onright>
+          <ondown>20</ondown>
+          <onup>2</onup>
+        </control>
+        <control>
+          <description>restore ignored movies</description>
+          <type>button</type>
+          <id>20</id>
+          <width>460</width>
+          <label>#MovingPictures.Translation.RestoreIgnoredFiles.Label</label>
+          <onright>310</onright>
+          <ondown>66610</ondown>
+          <onup>19</onup>
+        </control>
+        <control>
+          <description>Video Settings</description>
+          <type>button</type>
+          <id>66610</id>
+          <width>460</width>
+          <label>6022</label>
+          <hyperlink>703</hyperlink>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>20</onup>
+          <ondown>66612</ondown>
+        </control>
+        <control>
+          <description>Skin Settings</description>
+          <type>button</type>
+          <id>66612</id>
+          <width>460</width>
+          <label>#(L(100705))</label>
+          <hyperlink>705</hyperlink>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>66610</onup>
+          <ondown>66613</ondown>
+        </control>
+        <control>
+          <description>Trailers</description>
+          <id>66613</id>
+          <width>460</width>
+          <type>button</type>
+          <label>#(L(5900))</label>
+          <hyperlink>4755</hyperlink>
+          <hyperlinkParameter>site:#Titan.TrailerSite|search:#MovingPictures.SelectedMovie.title|return:Locked</hyperlinkParameter>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>66612</onup>
+          <ondown>66611</ondown>
+        </control>
+        <control>
+          <description>SubCentral</description>
+          <id>66611</id>
+          <width>460</width>
+          <type>button</type>
+          <label>287</label>
+          <hyperlink>84623</hyperlink>
+          <visible>plugin.isenabled(SubCentral)</visible>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>66613</onup>
+          <ondown>66661</ondown>
+        </control>
+        <control>
+          <description>Trakt</description>
+          <type>button</type>
+          <id>66661</id>
+          <width>460</width>
+          <label>Trakt</label>
+          <onup>66611</onup>
+          <ondown>19</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <visible>plugin.isenabled(Trakt)</visible>
+        </control>
+    </control>
+        <control>
+         <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>45</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+          <visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+	        <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        </control>
+  </control>
+</controls>
+</window>

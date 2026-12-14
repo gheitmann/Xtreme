@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#latestMediaHandler.tvseries.latest1.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+			<visible>control.hasfocus(91919994)</visible>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+		</control>
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#latestMediaHandler.tvseries.latest2.thumb</texture>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <shouldCache>true</shouldCache>
+			<visible>control.hasfocus(91919995)</visible>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+		</control>
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#latestMediaHandler.tvseries.latest3.thumb</texture>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <shouldCache>true</shouldCache>
+			<visible>control.hasfocus(91919996)</visible>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+		</control>
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#latestMediaHandler.tvseries.selected.fanart1</texture>
+      <shouldCache>true</shouldCache>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+			<visible>control.hasfocus(919199940)</visible>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+		</control>
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#latestMediaHandler.tvseries.selected.fanart2</texture>
+      <shouldCache>true</shouldCache>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+			<visible>control.hasfocus(919199940)</visible>
+      <animation effect="fade" time="20" delay="20" reversible="false">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+		</control>
+	</controls>
+</window>

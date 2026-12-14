@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>	
+	
+    <control>
+      <description>Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <texture>Black.png</texture>
+      <visible>facadeview.filmstrip+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Background ovelay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <texture>filmstrip_overlay2.png</texture>
+      <visible>facadeview.filmstrip+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Display Series Poster in Season View so we dont see empty Poster if season poster does not exist -->
+    <control>
+      <description>Series Poster</description>
+      <type>image</type>
+      <id>63</id>
+		  <posX>145</posX>
+		  <posY>238</posY>
+		  <width>298</width>
+		  <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#TVSeries.SeriesPoster</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Season Cover Art</description>
+      <type>image</type>
+      <id>64</id>
+		  <posX>145</posX>
+		  <posY>238</posY>
+		  <width>298</width>
+		  <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#TVSeries.SeasonPoster</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1238)+[string.equals(#skin.TVSeries.SeasonImage,Cover)|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+!control.hasthumb(54300)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>105</posX>
+		  <posY>229</posY>
+		  <width>350</width>
+		  <height>484</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>105</posX>
+		  <posY>229</posY>
+		  <width>350</width>
+		  <height>484</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1238)+Control.HasThumb(64)+[string.equals(#skin.TVSeries.SeasonImage,Cover)|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+!control.hasthumb(54300)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Watched Icons for Series/Season View in Filmstrip Layout -->
+    <control>
+      <description>Series Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>412</posX>
+		  <posY>273</posY>
+		  <width>40</width>
+		  <height>50</height>
+      <texture>overlaywubg.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>420</posX>
+		  <posY>278</posY>
+		  <width>28</width>
+		  <height>28</height>
+      <texture>tvseries_Watched.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+control.isvisible(1243)+control.isvisible(1244)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>420</posX>
+		  <posY>278</posY>
+		  <width>28</width>
+		  <height>28</height>
+      <texture>tvseries_UnWatched.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+!control.isvisible(1243)+control.isvisible(1244)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Not Available and Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>420</posX>
+		  <posY>278</posY>
+		  <width>28</width>
+		  <height>28</height>
+      <texture>tvseries_WatchedNA.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+control.isvisible(1243)+!control.isvisible(1244)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Not Available and Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>420</posX>
+		  <posY>278</posY>
+		  <width>28</width>
+		  <height>28</height>
+      <texture>tvseries_UnWatchedNA.png</texture>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+!control.isvisible(1243)+!control.isvisible(1244)+[Control.HasThumb(63)|Control.HasThumb(64)]+[string.equals(#skin.TVSeries.SeriesImage,Cover)|[string.equals(#skin.TVSeries.SeriesImage,CDArt)+!control.hasthumb(5430)]]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+<!-- CDArt MePoTools-->
+		<control>
+      <description>Series Disc</description>
+      <type>image</type>
+      <id>5430</id>
+      <posX>80</posX>
+      <posY>223</posY>
+      <width>350</width>
+      <height>350</height>
+      <texture>..\..\..\thumbs\CDArt\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip+control.isvisible(1237)+string.equals(#skin.TVSeries.SeriesImage,CDArt)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="3000" loop="true" condition="string.equals(#skin.CDRotation.TVSeries,True)">Conditional</animation>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+		<control>
+      <description>Season Disc</description>
+      <type>image</type>
+      <id>54300</id>
+      <posX>80</posX>
+      <posY>223</posY>
+      <width>350</width>
+      <height>350</height>
+      <texture>..\..\..\thumbs\CDArt\Seasons\#(string.trim(#TVSeries.Season.ID)).png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>control.isvisible(1238)+facadeview.filmstrip+string.equals(#skin.TVSeries.SeasonImage,CDArt)</visible>
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="3000" loop="true" condition="string.equals(#skin.CDRotation.TVSeries,True)">Conditional</animation>
+     	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+		</control>
+
+	<!-- ClearArt MePoTools-->
+   	<control>
+     	<description>Clear Art</description>
+     	<type>image</type>
+     	<id>5440</id>
+     	<posX>120</posX>
+  		<posY>580</posY>
+  		<width>300</width>
+  		<height>140</height>
+		  <align>center</align>
+  		<valign>bottom</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+ 		  <texture flipY="true" diffuse="Thumb_Mask2.png" mask="Picturethumbmask2.png">..\..\..\Thumbs\ClearArt\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+      <visible>facadeview.filmstrip+[[string.equals(#skin.TVSeries.SeriesImage,CDArt)+[control.isvisible(1237)+control.hasthumb(5430)]]|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+[control.isvisible(1238)+control.hasthumb(54300)]]]</visible>
+     	<animation effect="fade" time="250">visible</animation>
+     	<animation effect="fade" time="250">hidden</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+	 
+<!-- ClearArt DVDArt-->
+   	<control>
+     	<description>Clear Art</description>
+     	<type>image</type>
+     	<id>5450</id>
+     	<posX>120</posX>
+  		<posY>580</posY>
+  		<width>300</width>
+  		<height>140</height>
+  		<align>center</align>
+  		<valign>bottom</valign>
+     	<keepaspectratio>yes</keepaspectratio>
+     	<texture flipY="true" diffuse="Thumb_Mask2.png" mask="Picturethumbmask2.png">..\..\..\thumbs\TVSeries\ClearArt\FullSize\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+      <visible>facadeview.filmstrip+[[string.equals(#skin.TVSeries.SeriesImage,CDArt)+[control.isvisible(1237)+control.hasthumb(5430)]]|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+[control.isvisible(1238)+control.hasthumb(54300)]]]+!control.hasthumb(5440)</visible>
+     	<animation effect="fade" time="250" delay="100">visible</animation>
+     	<animation effect="fade" time="50">hidden</animation>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+   	</control>
+
+<!-- ClearLogo MePoTools-->
+	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>5460</id>
+    <posX>200</posX>
+    <posY>490</posY>
+    <width>400</width>
+    <height>230</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>center</align>
+    <valign>top</valign>
+ 		<texture flipY="true" diffuse="Thumb_Mask2.png">..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+    <visible>facadeview.filmstrip+[[string.equals(#skin.TVSeries.SeriesImage,CDArt)+[control.isvisible(1237)+control.hasthumb(5430)]]|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+[control.isvisible(1238)+control.hasthumb(54300)]]]+!control.hasthumb(5440)+!control.hasthumb(5450)]</visible>
+   	<animation effect="fade" time="250">visible</animation>
+   	<animation effect="fade" time="50">hidden</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+<!-- ClearLogo DVDArt-->
+<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+    <posX>200</posX>
+    <posY>490</posY>
+    <width>400</width>
+    <height>230</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>center</align>
+    <valign>top</valign>
+ 		<texture flipY="true" diffuse="Thumb_Mask2.png">#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+    <visible>facadeview.filmstrip+[[string.equals(#skin.TVSeries.SeriesImage,CDArt)+[control.isvisible(1237)+control.hasthumb(5430)]]|[string.equals(#skin.TVSeries.SeasonImage,CDArt)+[control.isvisible(1238)+control.hasthumb(54300)]]]+!control.hasthumb(5440)+!control.hasthumb(5450)+!control.hasthumb(5460)</visible>
+   	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+    <control>
+      <description>Series Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>94</posY>
+      <width>1480</width>
+      <font>font16tc</font>
+      <label>#TVSeries.Series.Pretty_Name</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+control.isvisible(1237)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Season Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>94</posY>
+      <width>1480</width>
+      <font>font16tc</font>
+      <label>#TVSeries.Series.Pretty_Name #TVSeries.Season.SeasonLabel</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip+control.isvisible(1238)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine1Value</label>
+      <posX>105</posX>
+      <posY>134</posY>
+      <width>1595</width>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>105</posX>
+			<posY>174</posY>
+			<width>330</width>
+			<height>33</height>
+			<texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Rating</description>
+			<type>label</type>
+			<label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine44Value</label>
+			<id>0</id>
+			<posX>455</posX>
+			<posY>170</posY>
+			<width>1000</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-50</posX>
+      <posY>215</posY>
+      <width>1960</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>495</posX>
+      <posY>220</posY>
+      <width>1395</width>
+      <height>205</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.63</lineSpacing>
+      <scrollYOffset>0</scrollYOffset>
+      <label>#TVSeries.Series.Summary</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>426</posY>
+      <width>1500</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>TVSeries Details Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>495</posX>
+      <posY>425</posY>
+      <width>420</width>
+      <font>font12tc</font>
+      <label>#TVSeries.Translation.SeriesDetails.Label</label>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>450</posX>
+      <posY>463</posY>
+      <width>780</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Key:</label>
+      <type>label</type>
+      <posX>495</posX>
+      <posY>462</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Value</label>
+      <type>label</type>
+      <posX>750</posX>
+      <posY>460</posY>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Key:</label>
+      <type>label</type>
+      <posX>495</posX>
+      <posY>492</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Value</label>
+      <type>label</type>
+      <posX>750</posX>
+      <posY>490</posY>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Key:</label>
+      <type>label</type>
+      <posX>495</posX>
+      <posY>527</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Value</label>
+      <type>label</type>
+      <posX>495</posX>
+      <posY>557</posY>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>601</posY>
+      <width>780</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>TVSeries Episodes Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>495</posX>
+      <posY>600</posY>
+      <width>420</width>
+      <font>font12tc</font>
+      <label>#TVSeries.Translation.Episodes.Label</label>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>638</posY>
+      <width>780</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine6Value</label>
+      <posX>495</posX>
+      <posY>637</posY>
+      <width>510</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine7Value</label>
+      <posX>495</posX>
+      <posY>673</posY>
+      <width>510</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Actors Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1175</posX>
+      <posY>425</posY>
+      <width>450</width>
+      <font>font12tc</font>
+      <label>#TVSeries.Translation.Actors.Label</label>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1105</posX>
+      <posY>463</posY>
+      <width>780</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <type>textboxscrollup</type>
+      <label>#TVSeries.Series.Actors</label>
+      <posX>1175</posX>
+      <posY>469</posY>
+      <width>690</width>
+      <height>202</height>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font13</font>
+      <lineSpacing>0.6</lineSpacing>
+      <scrollYOffset>0</scrollYOffset>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1105</posX>
+      <posY>673</posY>
+      <width>780</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-60</posX>
+      <posY>720</posY>
+      <width>2000</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>facadeview.filmstrip</visible>
+    </control>
+
+	</controls>
+</window>

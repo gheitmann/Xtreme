@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>background Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>black.png</texture>
+			<colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>background Overlay 2</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Channel name label</description>
+      <type>label</type>
+      <id>12</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>-</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>Ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <posY>160</posY>
+        <height>595</height>
+        <onleft>2</onleft>
+				<onright>#Skin.Navi.Onright</onright>
+        <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+  			<textXOff>52</textXOff>
+				<textYOff>0</textYOff>
+        <itemWidth>0</itemWidth>
+				<spinPosX>1755</spinPosX>
+        <spinPosY>705</spinPosY>
+				<spinWidth>51</spinWidth>
+				<spinHeight>42</spinHeight>
+        <spinColor>FFFFFFFF</spinColor>
+        <textcolor>FFFFFFFF</textcolor>
+				<dimColor>0xffffffff</dimColor>
+				<spinCanFocus>no</spinCanFocus>
+      </control>
+      <control>
+        <description>Chosen Story description</description>
+        <type>textboxscrollup</type>
+        <id>506</id>
+        <posX>82</posX>
+        <posY>750</posY>
+        <width>1747</width>
+        <height>317</height>
+        <label>-</label>
+        <font>font14</font>
+        <textcolor>white</textcolor>
+        <lineSpacing>0.7</lineSpacing>
+		    <seperator>_______________________________________________________________________________________________________</seperator>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+  </controls>
+</window>

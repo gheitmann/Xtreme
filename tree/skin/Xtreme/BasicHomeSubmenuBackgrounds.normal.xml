@@ -1,0 +1,766 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+    <!-- SINGLE IMAGE BACKGROUNDS -->
+    <control>
+      <description>Submenu1 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(10001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu1 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(10002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu1 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(10003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu1 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(10004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu1 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item1.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(10005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu2 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(20001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu2 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(20002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu2 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(20003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu2 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(20004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu2 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item2.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(20005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu3 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(30001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu3 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(30002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu3 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(30003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu3 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(30004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu3 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item3.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(30005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu4 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(40001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu4 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(40002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu4 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(40003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu4 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(40004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu4 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item4.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(40005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu5 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(50001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu5 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(50002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu5 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(50003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu5 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(50004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu5 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item5.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(50005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu6 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(60001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu6 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(60002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu6 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(60003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu6 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(60004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu6 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item6.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(60005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu7 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(70001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu7 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(70002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu7 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(70003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu7 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(70004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu7 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item7.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(70005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu8 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(80001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu8 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(80002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu8 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(80003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu8 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(80004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu8 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item8.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(80005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu9 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(90001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu9 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(90002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu9 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(90003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu9 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(90004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu9 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item9.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(90005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Submenu10 Item1 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.SubItems.SubItem1.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.SubItem1.BackgroundImage, )+Control.HasFocus(100001)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu10 Item2 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.SubItems.SubItem2.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.SubItem2.BackgroundImage, )+Control.HasFocus(100002)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu10 Item3 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.SubItems.SubItem3.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.SubItem3.BackgroundImage, )+Control.HasFocus(100003)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu10 Item4 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.SubItems.SubItem4.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.SubItem4.BackgroundImage, )+Control.HasFocus(100004)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+    <control>
+      <description>Submenu10 Item5 Single Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#skin.CustomMenu.Items.Item10.SubItems.SubItem5.BackgroundImage</texture>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.SubItem5.BackgroundImage, )+Control.HasFocus(100005)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="5">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+  </controls>
+</window>

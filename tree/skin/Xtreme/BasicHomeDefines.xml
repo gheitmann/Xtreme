@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <!--     *****************************************************************************************************  -->
+  <!--     ********************************  DEFINES FOR MAIN MENU  ***********************************  -->
+  <!--     *****************************************************************************************************  -->
+  <define property="true" evaluateNow="true">#menuitemFocus:FFFFFFFF</define>
+  <define property="true" evaluateNow="true">#menuitemNoFocus:80C0C0C0</define>
+  <define property="true" evaluateNow="true">#labelFont:font16tc</define>
+  <define property="true" evaluateNow="true">#skin.menu.posx:#(iif(eq(L(342),'Kvikmyndir'),525,iif(#skin.menufont.small,525,iif(eq(#skin.basichome.roundedmenu,'True'),505,502))))</define>
+  <define property="true" evaluateNow="true">#skin.context.posx:#(iif(eq(L(342),'Kvikmyndir'),521,iif(#skin.menufont.small,521,498)))</define>
+  <define property="true" evaluateNow="true">#selectedFont:#(iif(eq(L(342),'Kvikmyndir'),'font20tc',iif(#skin.menufont.small,'font20tc','font24tc')))</define>
+
+  <!--     ********************************************************************************************************************  -->
+  <!--     ********************************  DEFINES FOR BACKGROUND IMAGES  ***********************************  -->
+  <!--     ********************************************************************************************************************  -->
+  <define property="true" evaluateNow="true">#skin.bg.posx:#(iif(eq(#skin.currenttheme,'Horus'),0,iif(eq(#skin.currenttheme,'Horus Vision'),0,iif(eq(#skin.currenttheme,'Hero Vision'),160,iif(eq(#skin.basichome.roundedmenu,'True'),510,555)))))</define>
+  <define property="true" evaluateNow="true">#skin.bg.posy:#(iif(eq(#skin.currenttheme,'Horus'),0,iif(eq(#skin.currenttheme,'Horus Vision'),0,iif(eq(#skin.currenttheme,'Hero Vision'),100,150))))</define>
+  <define property="true" evaluateNow="true">#skin.bg.width:#(iif(eq(#skin.currenttheme,'Horus'),1920,iif(eq(#skin.currenttheme,'Horus Vision'),1920,iif(eq(#skin.currenttheme,'Hero Vision'),1745,iif(eq(#skin.basichome.roundedmenu,'True'),1395,1350)))))</define>
+  <define property="true" evaluateNow="true">#skin.bg.height:#(iif(eq(#skin.currenttheme,'Horus'),1080,iif(eq(#skin.currenttheme,'Horus Vision'),1080,iif(eq(#skin.currenttheme,'Hero Vision'),980,840))))</define>
+  
+  <controls>
+  </controls>
+</window>

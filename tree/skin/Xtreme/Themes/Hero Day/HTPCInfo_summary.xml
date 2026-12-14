@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- *** PROGRESSBARS *** -->
+    <!-- *** Processor *** -->
+    <control>
+      <description>Machine</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>107</posX>
+      <posY>352</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>HTPC_Info_CPU.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>357</posY>
+      <width>230</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationProcessor</label>
+      <font>font12tc</font>
+      <align>left</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>487</posX>
+      <posY>360</posY>
+      <width>415</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>481</posX>
+      <posY>362</posY>
+      <width>378</width>
+      <height>27</height>
+      <midheight>5</midheight>
+      <midoffsetX>0</midoffsetX>
+      <midoffsetY>0</midoffsetY>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.ProcessorUsage</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.starts(#HTPCInfo.ProcessorUsage,#)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>562</posX>
+      <posY>360</posY>
+      <width>435</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>543</posX>
+      <posY>355</posY>
+      <width>378</width>
+      <height>27</height>
+      <midheight>5</midheight>
+      <midoffsetX>0</midoffsetX>
+      <midoffsetY>0</midoffsetY>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.ProcessorUsage</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.starts(#HTPCInfo.ProcessorUsage,#)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>390</posY>
+      <width>285</width>
+      <label>#HTPCInfo.TranslationProcessorUsage:</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>390</posY>
+      <width>540</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorCurrentClock / #HTPCInfo.ProcessorMaximumClock / #HTPCInfo.ProcessorUsage%</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>390</posY>
+      <width>480</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorCurrentClock / #HTPCInfo.ProcessorMaximumClock / #HTPCInfo.ProcessorUsage%</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>left</align>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Temperature Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>420</posY>
+      <width>285</width>
+      <label>#(L(401)):</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Temeprature Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>420</posY>
+      <width>540</width>
+      <height>27</height>
+      <label>#HTPCInfo.SensorTemperatureCPU (Max #HTPCInfo.SensorTemperatureCPUPeak)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SensorTemperatureCPU,)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>420</posY>
+      <width>540</width>
+      <height>20</height>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>darkred</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.starts(#HTPCInfo.SensorTemperatureCPU,#)|string.equals(#HTPCInfo.SensorTemperatureCPU,)]+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Temeprature Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>420</posY>
+      <width>480</width>
+      <height>27</height>
+      <label>#HTPCInfo.SensorTemperatureCPU (Max #HTPCInfo.SensorTemperatureCPUPeak)+!string.equals(#HTPCInfo.SensorTemperatureCPU,)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Sensors Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>420</posY>
+      <width>480</width>
+      <height>20</height>
+      <font>font12</font>
+      <label>#(L(161))</label>
+			<textcolor>darkred</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.starts(#HTPCInfo.SensorTemperatureCPU,#)|string.equals(#HTPCInfo.SensorTemperatureCPU,)]+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>450</posY>
+      <width>285</width>
+      <label>#HTPCInfo.TranslationProcessorCore:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>450</posY>
+      <width>540</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>450</posY>
+      <width>480</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>480</posY>
+      <label>#HTPCInfo.TranslationProcessorType:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>480</posY>
+      <width>540</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorDescription</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>480</posY>
+      <width>480</width>
+      <height>27</height>
+      <label>#HTPCInfo.ProcessorDescription</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>535</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Memory *** -->
+    <control>
+      <description>Memory Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>107</posX>
+      <posY>555</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>HTPC_Info_RAM.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>487</posX>
+      <posY>555</posY>
+      <width>415</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>481</posX>
+      <posY>552</posY>
+      <width>378</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.MemoryPercentUsed</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>562</posX>
+      <posY>555</posY>
+      <width>345</width>
+      <height>27</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>543</posX>
+      <posY>546</posY>
+      <width>378</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.MemoryPercentUsed</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>555</posY>
+      <width>180</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>555</posY>
+      <width>255</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>585</posY>
+      <width>270</width>
+      <label>#HTPCInfo.TranslationMemoryUsage:</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>585</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>585</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>615</posY>
+      <label>#HTPCInfo.TranslationMemoryPagefileUsage:</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>615</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>615</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Size Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>645</posY>
+      <label>#HTPCInfo.TranslationMemorySize:</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Size</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>645</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.MemoryPhysical</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Size</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>562</posX>
+      <posY>645</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.MemoryPhysical</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+string.equals(#HTPCInfo.TranslationMemory,Hauptspeicher)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>700</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** GPU *** -->
+    <control>
+      <description>GPU Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>107</posX>
+      <posY>720</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>HTPC_Info_GPU.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Processor</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>720</posY>
+      <label>#HTPCInfo.TranslationSensorTypeGraphicProcessor:</label>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>GPU Description</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>720</posY>
+      <width>570</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.DisplayDevice1Description</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>GPU Temperature Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>750</posY>
+      <width>285</width>
+      <label>#(L(401)):</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>GPU Temperature Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>750</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.GPUSensorTemperature0 (Max #HTPCInfo.GPUSensorTemperature0Peak)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>VSync Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>780</posY>
+      <width>285</width>
+      <label>Vertical Sync:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>VSync Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>780</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.DisplayDevice1MinimumRefreshRate / #HTPCInfo.DisplayDevice1MaximumRefreshRate</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Video RAM Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>230</posX>
+      <posY>810</posY>
+      <width>285</width>
+      <label>Video RAM:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Video RAM Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>810</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.DisplayDevice1MemoryPhysical</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>865</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+		<!-- *** Label Alert Status Info *** -->
+    <control>
+      <description>System Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>107</posX>
+      <posY>885</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_system.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>Uptime Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>230</posX>
+			<posY>885</posY>
+			<label>#HTPCInfo.TranslationUpTime:</label>
+			<align>left</align>
+			<font>font12</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Uptime Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>487</posX>
+			<posY>885</posY>
+			<width>540</width>
+			<label>#HTPCInfo.Uptime</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Alert Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>230</posX>
+			<posY>915</posY>
+			<label>#HTPCInfo.TranslationAlert:</label>
+			<align>left</align>
+			<font>font12</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>System Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>915</posY>
+			<width>495</width>
+			<label>#HTPCInfo.TranslationSystem - #HTPCInfo.AlertSystemSensorStatus</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+!string.starts(#HTPCInfo.AlertSystemSensorStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>System Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>915</posY>
+			<width>495</width>
+			<label>#(L(736))</label>
+			<font>font12</font>
+			<textcolor>darkred</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+string.starts(#HTPCInfo.AlertSystemSensorStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>487</posX>
+      <posY>924</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView,Summary)+[string.equals(#HTPCInfo.AlertSystemSensorStatus,normal)|string.equals(#HTPCInfo.AlertSystemSensorStatus,normale)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>924</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertSystemSensorStatus,warning)|string.equals(#HTPCInfo.AlertSystemSensorStatus,avviso)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertSystemSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertSystemSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>924</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertSystemSensorStatus,failure)|string.equals(#HTPCInfo.AlertSystemSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertSystemSensorStatus,falen)]|string.equals(#HTPCInfo.AlertSystemSensorStatus,échec)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>924</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertSystemSensorStatus,critical)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critico)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertSystemSensorStatus,kritische)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>Graphic Card Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>945</posY>
+			<width>495</width>
+			<label>#HTPCInfo.TranslationDisplayDevice - #HTPCInfo.AlertGraphicCardSensorStatus</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+!string.starts(#HTPCInfo.AlertGraphicCardSensorStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Graphic Card Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>945</posY>
+			<width>495</width>
+			<label>#(L(736))</label>
+			<font>font12</font>
+			<textcolor>darkred</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+string.starts(#HTPCInfo.AlertGraphicCardSensorStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>954</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normal)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normale)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>954</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,warning)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,avviso)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>954</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,failure)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,falen)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,échec)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>954</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critical)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critico)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,kritische)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>975</posY>
+			<width>495</width>
+			<label>#HTPCInfo.TranslationDrive #HTPCInfo.TranslationDriveCapacity - #HTPCInfo.AlertDiskCapacityStatus</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+!string.starts(#HTPCInfo.AlertDiskCapacityStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>525</posX>
+			<posY>975</posY>
+			<width>495</width>
+			<label>#(L(736))</label>
+			<font>font12</font>
+			<textcolor>darkred</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+string.starts(#HTPCInfo.AlertDiskCapacityStatus,#)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>983</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,normal)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,normale)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>983</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,warning)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,avviso)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Warnung)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,waarschuwing)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>983</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,failure)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,fallimento)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Fehler)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,falen)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,échec)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>487</posX>
+      <posY>983</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,critical)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critico)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Kritisch)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,kritische)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** HD progressbars *** -->
+    <!-- *** Drive 1 *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>352</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_device.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>353</posY>
+      <width>700</width>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive1Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>391</posY>
+      <width>435</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1116</posX>
+      <posY>388</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive1PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>420</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>450</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1Model (#HTPCInfo.Drive1InterfaceType)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 1 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1130</posX>
+			<posY>480</posY>
+      <width>700</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive1SMARTHealthStatus (#HTPCInfo.Drive1SMARTHealthPercent)</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>489</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>489</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>489</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,échec)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>489</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>521</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 2 *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>522</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_device.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>523</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive2Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>561</posY>
+      <width>435</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1116</posX>
+      <posY>558</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive2PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>590</posY>
+      <width>700</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>620</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive2Model (#HTPCInfo.Drive2InterfaceType)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 2 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1130</posX>
+			<posY>650</posY>
+      <width>700</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive2SMARTHealthStatus (#HTPCInfo.Drive2SMARTHealthPercent)</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+!string.equals(#HTPCInfo.Drive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>659</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>659</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>659</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,échec)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>659</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive2Name,)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>691</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 3 *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>692</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_device.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive3 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>693</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive3Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>731</posY>
+      <width>435</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>123</id>
+      <posX>1116</posX>
+      <posY>728</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive3PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive3 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>760</posY>
+      <width>700</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.Drive3PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive3FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 3 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>790</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive3Model (#HTPCInfo.Drive3InterfaceType)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 3 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1130</posX>
+			<posY>820</posY>
+      <width>700</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive3SMARTHealthStatus (#HTPCInfo.Drive3SMARTHealthPercent)</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>828</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive3SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>828</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive3SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>828</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive3SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,échec)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>828</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive3Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive3SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive3SMARTHealthStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>861</posY>
+      <width>1000</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 4 *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>862</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_device.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>863</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive4Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>901</posY>
+      <width>435</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1116</posX>
+      <posY>898</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive4PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive4 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>930</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive4PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive4FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 4 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>960</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive4Model (#HTPCInfo.Drive4InterfaceType)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 3 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1130</posX>
+			<posY>990</posY>
+      <width>700</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive4SMARTHealthStatus (#HTPCInfo.Drive4SMARTHealthPercent)</label>
+			<font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>998</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive4SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,Normal)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>998</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive4SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,d'alerte)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>998</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive4SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,échec)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1092</posX>
+      <posY>998</posY>
+      <width>27</width>
+      <height>27</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.Drive4Name,)+string.equals(#HTPCInfo.SharedDrive1Name,)+[string.equals(#HTPCInfo.Drive4SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive4SMARTHealthStatus,critique)]</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Share progressbars *** -->
+    <!-- *** SharedDrive 1 Usage *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>692</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_NetHDU.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>SharedDrive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>697</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.SharedDrive1Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>731</posY>
+      <width>420</width>
+      <height>27</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1103</posX>
+      <posY>722</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.SharedDrive1PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>SharedDrive1 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>760</posY>
+      <width>540</width>
+      <height>27</height>
+      <label>#HTPCInfo.SharedDrive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** SharedDrive 2 Usage *** -->
+    <control>
+      <description>Drive Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1002</posX>
+      <posY>862</posY>
+      <width>112</width>
+      <height>112</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_NetHDU.png</texture>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>867</posY>
+      <width>700</width>
+      <height>27</height>
+      <label>#HTPCInfo.SharedDrive2Name</label>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1122</posX>
+      <posY>901</posY>
+      <width>420</width>
+      <height>27</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1103</posX>
+      <posY>892</posY>
+      <width>445</width>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.SharedDrive2PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1130</posX>
+      <posY>930</posY>
+      <width>540</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#HTPCInfo.SharedDrive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

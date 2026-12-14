@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>background Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+			<animation effect="fade" time="400" delay="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>background Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+			<animation effect="fade" time="400" delay="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>background Overlay 2</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+			<animation effect="fade" time="400" delay="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Top Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>34</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font13</font>
+      <align>center</align>
+      <label>#(L(104711))</label>
+      <textcolor>ff626262</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Button Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>123</posY>
+      <width>600</width>
+      <height>645</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2c.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>145</posX>
+      <posY>213</posY>
+      <width>378</width>
+      <height>33</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <posX>122</posX>
+      <posY>292</posY>
+      <control>
+        <description>Empty button</description>
+        <type>button</type>
+        <id>2</id>
+        <label>-</label>
+        <visible>false</visible>
+        <onup>215</onup>
+        <ondown>10</ondown>
+      </control>
+      <control>
+        <description>Search Button</description>
+        <type>button</type>
+        <id>10</id>
+        <onup>2</onup>
+        <ondown>11</ondown>
+        <onright>20</onright>
+				<onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',10))</onfocus>
+        <label>137</label>
+      </control>
+      <control>
+        <description>Select local Wikipedia Button</description>
+        <type>button</type>
+        <id>11</id>
+        <label>200025</label>
+        <onup>10</onup>
+        <ondown>14</ondown>
+        <onright>20</onright>
+				<onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',11))</onfocus>
+      </control>
+      <control>
+        <description>Back to the text (when viewing an image)</description>
+        <type>button</type>
+        <id>14</id>
+        <label>2514</label>
+        <visible>no</visible>
+        <onup>11</onup>
+        <ondown>12</ondown>
+        <onright>20</onright>
+				<onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',14))</onfocus>
+      </control>
+      <control>
+        <description>Links Button</description>
+        <type>button</type>
+        <id>12</id>
+        <label>2511</label>
+        <onup>14</onup>
+        <ondown>13</ondown>
+        <onright>20</onright>
+				<onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',12))</onfocus>
+      </control>
+      <control>
+        <description>Images Button</description>
+        <type>button</type>
+        <id>13</id>
+        <ondown>99</ondown>
+        <label>2515</label>
+        <onup>12</onup>
+        <ondown>10</ondown>
+        <onright>20</onright>
+				<onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',13))</onfocus>
+      </control>
+    </control>
+    <control>
+      <description>Article title/searchterm</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>750</posX>
+      <posY>165</posY>
+      <visible>no</visible>
+      <label>Article title/searchterm</label>
+      <font>font14tc</font>
+      <align>left</align>
+      <textcolor>ff4b2c1b</textcolor>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Image description</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>705</posX>
+      <posY>165</posY>
+      <visible>no</visible>
+      <label>Image description</label>
+      <font>font16</font>
+      <align>left</align>
+      <textcolor>FFB2D4F5</textcolor>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>580</posX>
+      <posY>210</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>control.isvisible(20)</visible>
+    </control>
+    <control style="NoShadow">
+      <description>Here is the article text displayed</description>
+      <type>textbox</type>
+      <id>20</id>
+      <posX>750</posX>
+      <posY>225</posY>
+      <width>1012</width>
+      <height>1023</height>
+      <onleft>10</onleft>
+      <visible>no</visible>
+      <textcolor>ff1F1F1F</textcolor>
+			<spinColor>ff1F1F1F</spinColor>
+      <font>font14</font>
+      <lineSpacing>0.7</lineSpacing>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>580</posX>
+      <posY>970</posY>
+      <width>1300</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>control.isvisible(20)</visible>
+    </control>
+    <control>
+      <description>Article Image</description>
+      <type>image</type>
+      <id>25</id>
+      <posX>703</posX>
+      <posY>225</posY>
+      <visible>no</visible>
+      <width>1173</width>
+      <height>783</height>
+      <texture/>
+      <colorkey>0</colorkey>
+      <colordiffuse>White</colordiffuse>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="300">WindowClose</animation>
+    </control>
+  </controls>
+</window>

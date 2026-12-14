@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>DUMMY CONTROL FOR FANART HANDLER IS SCRAPING VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919280</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Scraping Header</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>824</posX>
+      <posY>115</posY>
+      <width>300</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <label>Fanart Scraping</label>
+      <align>left</align>
+      <visible>control.isvisible(91919280)+!string.equals(#mpei.f6fe21a2_e3f3_4c06_a6be_469bfac9aa68.haveupdate,true)</visible>
+    </control>
+    <control>
+      <description>Scraping Percent Complete</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1150</posX>
+      <posY>115</posY>
+      <width>144</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <label>#fanarthandler.scraper.percent.completed%</label>
+      <align>right</align>
+      <visible>control.isvisible(91919280)+!string.equals(#mpei.f6fe21a2_e3f3_4c06_a6be_469bfac9aa68.haveupdate,true)</visible>
+    </control>
+  </controls>
+</window>

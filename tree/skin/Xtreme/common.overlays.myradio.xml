@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--                                    :: DUMMY / BACKGROUND ::                                    -->
+    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>3000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>!player.hasvideo+player.hasaudio</visible>
+    </control>
+    <control>
+      <description>dummy (visible when there is a next track)</description>
+      <type>label</type>
+      <id>3338</id>
+      <posX>2700</posX>
+      <label>#Play.Next.Title</label>
+      <visible>player.hasmedia+control.hastext(3338)</visible>
+    </control>
+    <!--                                    :: MUSIC OVERLAY IN REGULAR HOME ::                                    -->
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>375</posX>
+      <posY>691</posY>
+      <width>96</width>
+      <height>54</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+player.playing+!player.forwarding+!player.rewinding+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>691</posY>
+      <width>93</width>
+      <height>54</height>
+      <texture>logo_pause.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+player.paused+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>691</posY>
+      <width>93</width>
+      <height>54</height>
+      <texture>logo_fastforward.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+player.forwarding+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>691</posY>
+      <width>93</width>
+      <height>54</height>
+      <texture>logo_rewind.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+player.rewinding+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>825</posY>
+      <width>750</width>
+      <label>#Play.Current.Album - #Play.Current.Title</label>
+      <font>font12tc</font>
+      <textcolor>ivory</textcolor>
+      <align>center</align>
+      <animation effect="fade" time="800" delay="250">WindowOpen</animation>
+      <animation effect="fade" time="800" delay="250">WindowClose</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+!window.isvisible(705)+!window.isvisible(9)+!window.isvisible(700)+!window.isvisible(703)+!window.isvisible(704)+!window.isvisible(708)+!window.isvisible(2)+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>825</posY>
+      <width>750</width>
+      <label>#Play.Current.Album - #Play.Current.Title</label>
+      <font>font12tc</font>
+      <textcolor>ff2a2a2a</textcolor>
+      <animation effect="fade" time="800" delay="250">WindowOpen</animation>
+      <animation effect="fade" time="800" delay="250">WindowClose</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+window.isvisible(705)|window.isvisible(9)|window.isvisible(700)|window.isvisible(703)|window.isvisible(704)|window.isvisible(708)|window.isvisible(2)+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>870</posY>
+      <width>750</width>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ff969696</textcolor>
+      <align>center</align>
+      <animation effect="fade" time="800" delay="250">WindowOpen</animation>
+      <animation effect="fade" time="800" delay="250">WindowClose</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+!window.isvisible(705)+!window.isvisible(9)+!window.isvisible(700)+!window.isvisible(703)+!window.isvisible(704)+!window.isvisible(708)+!window.isvisible(2)+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>870</posY>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ff2a2a2a</textcolor>
+      <animation effect="fade" time="800" delay="250">WindowOpen</animation>
+      <animation effect="fade" time="800" delay="250">WindowClose</animation>
+      <visible>control.isvisible(3337)+!facadeview.filmstrip+window.isvisible(705)|window.isvisible(9)|window.isvisible(700)|window.isvisible(703)|window.isvisible(704)|window.isvisible(708)|window.isvisible(2)+[Control.HasFocus(50)|topbar.focused]</visible>
+    </control>
+
+    <!--                                    :: VIDEO OVERLAY ::                                    -->
+    <control>
+      <description>play time label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>892</posX>
+      <posY>1034</posY>
+      <label>#currentplaytime / #duration</label>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ffc0c0c0</textcolor>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>play time label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>892</posX>
+      <posY>1015</posY>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>font12</font>
+      <textcolor>FF2a2a2a</textcolor>
+      <visible>player.hasmedia+!control.isvisible(3337)+window.isvisible(2)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>play logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1000</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>play_enabled.png</texture>
+      <visible>player.hasmedia+!control.isvisible(3337)+!player.paused+!player.forwarding+!player.rewinding+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1000</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>pause_enabled.png</texture>
+      <visible>player.paused+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1000</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>fastforward_enabled.png</texture>
+      <visible>player.forwarding+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1000</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>fastrew_enabled.png</texture>
+      <visible>player.rewinding+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>scrolling info label Video</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>472</posX>
+      <posY>938</posY>
+      <width>540</width>
+      <height>20</height>
+      <font>font11tc</font>
+      <label>#Play.Current.Year</label>
+      <textcolor>EFFFFFFF</textcolor>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>scrolling info label Video</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>472</posX>
+      <posY>965</posY>
+      <width>540</width>
+      <height>20</height>
+      <font>font12</font>
+      <label>#Play.Current.Genre</label>
+      <textcolor>khaki</textcolor>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>scrolling info label Video</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>472</posX>
+      <posY>998</posY>
+      <width>700</width>
+      <height>20</height>
+      <font>font12tc</font>
+      <label>#Play.Current.Title</label>
+      <textcolor>EFFFFFFF</textcolor>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>video rectangle</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>855</posY>
+      <width>325</width>
+      <height>214</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">LCD_TV3.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+    </control>
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>141</posX>
+      <posY>861</posY>
+      <width>313</width>
+      <height>177</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <action>18</action>
+      <textureFocus>thumbborder5.png</textureFocus>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+    </control>
+     <control>
+      <description>progress background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>472</posX>
+      <posY>1040</posY>
+      <width>405</width>
+      <height>30</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+    </control>
+    <control>
+      <description>progress bar</description>
+      <type>progress</type>
+      <id>0</id>
+      <posX>466</posX>
+      <posY>1038</posY>
+      <width>424</width>
+      <label>#percentage</label>
+      <visible>yes</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <visible>player.hasmedia+!control.isvisible(3337)+!facadeview.filmstrip+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)</visible>
+    </control>
+  </controls>
+</window>

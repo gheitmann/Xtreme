@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>Audio codec (normal osd)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>937</posY>
+      <width>135</width>
+      <height>105</height>
+      <texture>logos\#Play.Current.AudioCodec.Texture.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.HasFocus(2999)</visible>
+    </control>
+    <control>
+      <description>Video codec (normal osd)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>255</posX>
+      <posY>937</posY>
+      <width>135</width>
+      <height>105</height>
+      <texture>logos\#Play.Current.VideoCodec.Texture.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.HasFocus(2999)</visible>
+    </control>
+    <control>
+      <description>Subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>937</posY>
+      <width>135</width>
+      <height>105</height>
+      <visible>string.equals(#Play.Current.HasSubtitles, True)</visible>
+      <texture>logos\subtitles.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!Control.HasFocus(2999)</visible>
+    </control>
+  </controls>
+</window>

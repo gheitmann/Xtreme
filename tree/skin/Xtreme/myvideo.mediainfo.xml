@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- Video Resolutions / Aspect Ratio-->
+    <control>
+      <description>720p, 1080i, 1080p</description>
+      <type>image</type>
+      <id>9799</id>
+      <posX>462</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoResolution.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoResolution #AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip+!Control.HasThumb(9799)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Aspect ratio</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>575</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">logos\#AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Video Codecs -->
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>687</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoCodec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Audio  Codecs / Channels -->
+    <control>
+      <description>Audio Codecs / Channels</description>
+      <type>image</type>
+      <id>9800</id>
+      <posX>800</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#AudioCodec #AudioChannels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio Codecs - Unknown number of channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#AudioCodec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip+!Control.HasThumb(9800)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>912</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">logos\#AudioChannels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Subtitles -->
+    <control>
+      <description>Subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1025</posX>
+      <posY>996</posY>
+      <width>112</width>
+      <height>75</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\Subtitles.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>!facadeview.coverflow+!facadeview.filmstrip+string.equals(#HasSubtitles, True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- FILMSTRIP VIEW -->
+    <!-- Video Resolutions / Aspect Ratio-->
+    <control>
+      <description>720p, 1080i, 1080p</description>
+      <type>image</type>
+      <id>9799</id>
+      <posX>30</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoResolution.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip|facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoResolution #AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]+!Control.HasThumb(9799)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Aspect ratio</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>112</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">logos\#AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip|facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Video Codecs -->
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>195</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#VideoCodec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip|facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Audio  Codecs / Channels -->
+    <control>
+      <description>Audio Codecs / Channels</description>
+      <type>image</type>
+      <id>9800</id>
+      <posX>277</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#AudioCodec #AudioChannels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip|facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio Codecs - Unknown number of channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>277</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\#AudioCodec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]+!Control.HasThumb(9800)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>360</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">logos\#AudioChannels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>facadeview.filmstrip|facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Subtitles -->
+    <control>
+      <description>Subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>442</posX>
+      <posY>1020</posY>
+      <width>75</width>
+      <height>51</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Logos\Subtitles.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]+string.equals(#HasSubtitles, True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

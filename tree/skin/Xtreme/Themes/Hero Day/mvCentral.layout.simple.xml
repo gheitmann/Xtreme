@@ -1,0 +1,1575 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Overlay for FanArt</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[control.isvisible(91919291)+control.isvisible(91919293)|control.isvisible(91919292)+control.isvisible(91919293)]</visible>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay coverflow view</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1926</width>
+      <height>1086</height>
+      <texture>filmstrip_overlay2.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>BG Overlay 2</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <visible>!facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>mvCentral Hierarchy</description>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>1015</posY>
+      <width>1530</width>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>yes</visible>
+      <label>#mvCentral.Hierachy</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>mvCentral Hierarchy</description>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>1040</posY>
+      <width>900</width>
+      <height>20</height>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>yes</visible>
+      <label>#mvCentral.Hierachy</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip+!string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>mvCentral Hierarchy</description>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>211</posY>
+      <width>900</width>
+      <height>36</height>
+      <font>font14</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <visible>yes</visible>
+      <label>#mvCentral.Hierachy</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+
+    <control>
+      <type>fadelabel</type>
+      <description>mvCentral Title Text</description>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>37</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font12</font>
+      <textcolor>ff626262</textcolor>
+      <align>center</align>
+      <visible>!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)+!Control.HasFocus(11)+!Control.HasFocus(12)</visible>
+      <label>mvCentral - #mvCentral.ViewAs</label>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Artist)</description>
+      <id>0</id>
+      <posX>1895</posX>
+      <posY>208</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(133))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.ArtistView,true)+facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Artist)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>205</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(133))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.ArtistView,true)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Artist)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>1030</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(133))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.ArtistView,true)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Genres)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>330</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(135))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.GenreView,true)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Album)</description>
+      <id>0</id>
+      <posX>1895</posX>
+      <posY>208</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(132))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.AlbumView,true)+facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Album)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>335</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(132))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.AlbumView,true)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Album)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>1030</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #(L(132))</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.AlbumView,true)+[facadeview.filmstrip|facadeview.coverflow]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Videos)</description>
+      <id>0</id>
+      <posX>1895</posX>
+      <posY>208</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #mvCentral.Translation.Videos.Label</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.TrackView,true)+facadeview.list</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Videos)</description>
+      <id>0</id>
+      <posX>1890</posX>
+      <posY>335</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #mvCentral.Translation.Videos.Label</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.TrackView,true)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Number of Files Label (Videos)</description>
+      <id>0</id>
+      <posX>1869</posX>
+      <posY>1030</posY>
+      <width>525</width>
+      <font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>right</align>
+      <label>#itemcount #mvCentral.Translation.Videos.Label</label>
+      <visible>control.isvisible(50)+string.equals(#mvCentral.TrackView,true)+[facadeview.filmstrip|facadeview.coverflow]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- ******************************************************************** -->
+    <!-- Section: List View and Icon Views - Artwork/Information -->
+    <!-- ******************************************************************** -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>247</posY>
+      <width>1020</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>245</posY>
+      <width>1020</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>45</posX>
+      <posY>410</posY>
+      <width>420</width>
+      <height>420</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <align>center</align>
+      <valign>middle</valign>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.AlbumView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>120</posX>
+      <posY>450</posY>
+      <width>480</width>
+      <height>480</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <align>center</align>
+      <valign>middle</valign>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.GenreView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>22</posX>
+      <posY>480</posY>
+      <width>450</width>
+      <height>333</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.TrackView,true)]</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Artist/Track Description</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1065</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Track Title and Runtime</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1065</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem    [#mvCentral.Duration]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Indication Text</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1065</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem    [#mvCentral.Translation.Album.Label]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Runtime and Tracks</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>232</posY>
+      <width>1065</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#mvCentral.Translation.Tracks.Label #mvCentral.TracksForAlbum - #mvCentral.Translation.TotalRuntime.Label #mvCentral.AlbumTracksRuntime</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <description>Album Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>206</posY>
+      <width>310</width>
+      <height>32</height>
+      <texture>star#mvCentral.Album.Rating.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <description>Track Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>206</posY>
+      <width>291</width>
+      <height>27</height>
+      <texture>star#mvCentral.Track.Rating.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <description>Composers</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>228</posY>
+      <width>940</width>
+      <height>27</height>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#mvCentral.Composers</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Born or Formed</description>
+      <type>textbox</type>
+      <posX>50</posX>
+      <posY>195</posY>
+      <width>1860</width>
+      <height>20</height>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <label>#mvCentral.BornOrFormed</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Tracks by Artist</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>232</posY>
+      <width>1065</width>
+      <font>font12</font>
+      <textcolor>ff3c7758</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#(L(30000)): #mvCentral.VideosByArtist    [#mvCentral.Translation.TotalRuntime.Label #mvCentral.ArtistTracksRuntime]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>270</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.ArtistView, true)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>270</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.AlbumView, true)</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>380</posX>
+      <posY>270</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.TrackView, true)</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Artist Bio</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>275</posY>
+      <width>645</width>
+      <height>707</height>
+      <label>#mvCentral.ArtistBio</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.66</lineSpacing>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.ArtistView, true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Track Description</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>275</posY>
+      <width>645</width>
+      <height>707</height>
+      <label>#mvCentral.TrackInfo</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.66</lineSpacing>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.TrackView, true)|string.equals(#mvCentral.AlbumView, true)]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-80</posX>
+      <posY>990</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Artist Genre (AllMusic sourced)</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>995</posY>
+      <width>1387</width>
+      <font>font11tc</font>
+      <textcolor>ff3c7758</textcolor>
+      <align>left</align>
+      <label>#mvCentral.Genre</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist Tags (Last.FM)</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>1030</posY>
+      <width>1387</width>
+      <font>font11tc</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <label>#mvCentral.ArtistTags</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+    <!-- Video Codecs -->
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>25</posX>
+      <posY>920</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\video\#mvCentral.LocalMedia.videoresolution #mvCentral.LocalMedia.videoaspectratio.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)+!Control.HasFocus(11)+!Control.HasFocus(12)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>175</posX>
+      <posY>920</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\video\#mvCentral.LocalMedia.videocodec.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)+!Control.HasFocus(11)+!Control.HasFocus(12)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <!-- Audio Channels / Codecs-->
+    <control>
+      <description>Audio Codecs / Channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>325</posX>
+      <posY>920</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\audio\#mvCentral.LocalMedia.audio.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!Control.HasFocus(2)+!Control.HasFocus(3)+!Control.HasFocus(5)+!Control.HasFocus(6)+!Control.HasFocus(7)+!Control.HasFocus(8)+!Control.HasFocus(9)+!Control.HasFocus(10)+!Control.HasFocus(11)+!Control.HasFocus(12)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>1030</posY>
+      <width>1020</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list</visible>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>1037</posY>
+      <width>1020</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+    </control>
+
+    <!-- ************************************************ -->
+    <!-- Section: Coverflow View - Artwork/Info -->
+    <!-- ************************************************ -->
+    <control>
+      <id>0</id>
+      <description>Artist/Track Description</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>875</posY>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>center</align>
+      <label>#selecteditem</label>
+      <animation effect="Slide" end="0,1200" time="450">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.coverflow]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)|string.equals(#mvCentral.TrackView, true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Tracks by Artist</description>
+      <type>label</type>
+      <posX>980</posX>
+      <posY>920</posY>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>center</align>
+      <label>#(L(30000)): #mvCentral.VideosByArtist     [#mvCentral.Translation.TotalRuntime.Label #mvCentral.ArtistTracksRuntime]</label>
+      <animation effect="Slide" end="0,1200" time="450">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.coverflow+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist/Track Description</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>875</posY>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>center</align>
+      <label>#selecteditem</label>
+      <animation effect="Slide" end="0,1200" time="450">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.coverflow]+[string.equals(#mvCentral.AlbumView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Runtime and Tracks</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>920</posY>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>center</align>
+      <label>[#mvCentral.Translation.Tracks.Label #mvCentral.TracksForAlbum | #mvCentral.Translation.TotalRuntime.Label #mvCentral.AlbumTracksRuntime]</label>
+      <animation effect="Slide" end="0,1200" time="450">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.coverflow]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>mvCentral Hierarchy</description>
+      <id>0</id>
+      <posX>720</posX>
+      <posY>920</posY>
+      <font>font14</font>
+      <align>center</align>
+      <visible>yes</visible>
+      <label>#mvCentral.Hierachy</label>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="Slide" end="0,1200" time="450">WindowClose</animation>
+      <visible>facadeview.coverflow+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <!-- ****************************************************** -->
+    <!-- Section: Filmstrip View - Artwork/Information -->
+    <!-- ****************************************************** -->
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>45</posX>
+      <posY>337</posY>
+      <width>420</width>
+      <height>420</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <visible>facadeview.filmstrip+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.AlbumView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>22</posX>
+      <posY>337</posY>
+      <width>450</width>
+      <height>333</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist/Track Description</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1387</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Track Title and Runtime</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>170</posY>
+      <width>1387</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem    [#mvCentral.Duration]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.filmstrip]+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Indication text</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>170</posY>
+      <width>1387</width>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#selecteditem    [#mvCentral.Translation.Album.Label]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.filmstrip]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <description>Album Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>220</posY>
+      <width>320</width>
+      <height>32</height>
+      <texture>star#mvCentral.Album.Rating.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.filmstrip]+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Born or Formed</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>214</posY>
+      <width>1350</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <label>#mvCentral.BornOrFormed</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.filmstrip]+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Runtime and Tracks</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>252</posY>
+      <width>1387</width>
+      <font>font13</font>
+      <textcolor>ff06729D</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#mvCentral.Translation.Tracks.Label #mvCentral.TracksForAlbum - #mvCentral.Translation.TotalRuntime.Label #mvCentral.AlbumTracksRuntime</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>[facadeview.filmstrip]+[string.equals(#mvCentral.AlbumView,true)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Tracks by Artist</description>
+      <type>fadelabel</type>
+      <posX>50</posX>
+      <posY>252</posY>
+      <width>1387</width>
+      <font>font13</font>
+      <textcolor>ff3c7758</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <align>left</align>
+      <label>#(L(30000)): #mvCentral.VideosByArtist     [#mvCentral.Translation.TotalRuntime.Label #mvCentral.ArtistTracksRuntime]</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip+[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>295</posY>
+      <width>1920</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Artist Bio</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>300</posY>
+      <width>1395</width>
+      <height>374</height>
+      <label>#mvCentral.ArtistBio</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.65</lineSpacing>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <scrollStartDelaySec>4</scrollStartDelaySec>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist Bio</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>295</posY>
+      <width>1395</width>
+      <height>410</height>
+      <label>#mvCentral.TrackInfo</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.65</lineSpacing>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <scrollStartDelaySec>4</scrollStartDelaySec>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.AlbumView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist Bio</description>
+      <type>textboxscrollup</type>
+      <posX>495</posX>
+      <posY>300</posY>
+      <width>1395</width>
+      <height>448</height>
+      <label>#mvCentral.TrackInfo</label>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <lineSpacing>0.65</lineSpacing>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <scrollStartDelaySec>4</scrollStartDelaySec>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>350</posX>
+      <posY>675</posY>
+      <width>1620</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <description>Artist Tags</description>
+      <type>fadelabel</type>
+      <posX>495</posX>
+      <posY>690</posY>
+      <width>1387</width>
+      <font>font11tc</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <label>#mvCentral.Genre</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Artist Tags</description>
+      <type>fadelabel</type>
+      <posX>495</posX>
+      <posY>720</posY>
+      <width>1387</width>
+      <font>font11tc</font>
+      <textcolor>ff06729D</textcolor>
+      <align>left</align>
+      <label>#mvCentral.ArtistTags</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip+string.equals(#mvCentral.ArtistView,true)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>770</posY>
+      <width>1920</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <!-- Video Resolution/Aspectration -->
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>25</posX>
+      <posY>705</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\video\#mvCentral.LocalMedia.videoresolution #mvCentral.LocalMedia.videoaspectratio.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>175</posX>
+      <posY>705</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\video\#mvCentral.LocalMedia.videocodec.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <!-- Audio Channels / Codecs-->
+    <control>
+      <description>Audio Codecs / Channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>325</posX>
+      <posY>705</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\audio\#mvCentral.LocalMedia.audio.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <!-- ************************************** -->
+    <!--            Facade Views                -->
+    <!-- ************************************** -->
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="Fade" time="250">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.coverflow|facadeview.filmstrip">WindowClose</animation>
+      <animation effect="Slide" end="1200,0" time="450" condition="facadeview.list">WindowClose</animation>
+      <control>
+        <id>50</id>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <control>
+          <id>50</id>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>1140</posX>
+          <posY>255</posY>
+          <width>765</width>
+          <height>830</height>
+          <scrollOffset>1</scrollOffset>
+          <IconYOff>18</IconYOff>
+          <IconXOff>585</IconXOff>
+          <itemHeight>48</itemHeight>
+          <itemWidth>108</itemWidth>
+          <textureHeight>59</textureHeight>
+          <textXOff>-60</textXOff>
+          <textYOff>-1</textYOff>
+          <textXOff2>750</textXOff2>
+          <textYOff2>0</textYOff2>
+          <textXOff3>31</textXOff3>
+          <textYOff3>33</textYOff3>
+          <font>font14</font>
+          <font2>font12</font2>
+          <font3>font12</font3>
+          <textcolor>ff06729D</textcolor>
+          <textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+          <textcolor2>ff04506E</textcolor2>
+          <textcolorNoFocus2>ff045270</textcolorNoFocus2>
+          <textcolor3>ff06729D</textcolor3>
+          <textcolorNoFocus3>ff272727</textcolorNoFocus3>
+          <selectedColor>ff6B4000</selectedColor>
+          <selectedColor2>ff7D4B00</selectedColor2>
+          <remoteColor>ff4D4D4D</remoteColor>
+          <remoteColor2>ffB26B00</remoteColor2>
+          <playedColor>ff0b5b44</playedColor>
+          <playedColor2>ff0b5b44</playedColor2>
+          <textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <keepaspectratio>no</keepaspectratio>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1035</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>fffffff0</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <textureUp>page_up_nofocus.png</textureUp>
+          <textureDown>page_down_nofocus.png</textureDown>
+          <textureUpFocus>page_up_focus.png</textureUpFocus>
+          <textureDownFocus>page_down_focus.png</textureDownFocus>
+					<spinWidth>48</spinWidth>
+					<spinHeight>39</spinHeight>
+          <folderPrefix/>
+          <folderSuffix/>
+          <suffix>» </suffix>
+					<spinColor>ff1F1F1F</spinColor>
+          <unfocusedAlpha>0xFF</unfocusedAlpha>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <id>50</id>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>1150</posX>
+          <posY>250</posY>
+          <width>780</width>
+          <height>830</height>
+          <textureUp>-</textureUp>
+          <textureDown>-</textureDown>
+          <itemWidth>194</itemWidth>
+          <itemHeight>196</itemHeight>
+          <textureWidth>157</textureWidth>
+          <textureHeight>157</textureHeight>
+          <thumbWidth>145</thumbWidth>
+          <thumbHeight>145</thumbHeight>
+          <thumbPosX>6</thumbPosX>
+          <thumbPosY>6</thumbPosY>
+          <imageFolder>mayacdborder.png</imageFolder>
+          <imageFolderFocus>mayacdborder_focus.png</imageFolderFocus>
+          <frameNoFocus>mayacdborder.png</frameNoFocus>
+          <frameFocus>mayacdborder_focus.png</frameFocus>
+          <font>font12</font>
+          <textcolor>ff1F1F1F</textcolor>
+          <textYOff>-4</textYOff>
+          <folderPrefix/>
+          <folderSuffix/>
+          <suffix>» </suffix>
+          <textureWidthBig>221</textureWidthBig>
+          <textureHeightBig>221</textureHeightBig>
+          <itemWidthBig>260</itemWidthBig>
+          <itemHeightBig>265</itemHeightBig>
+          <thumbWidthBig>205</thumbWidthBig>
+          <thumbHeightBig>205</thumbHeightBig>
+          <thumbPosXBig>10</thumbPosXBig>
+          <thumbPosYBig>10</thumbPosYBig>
+          <thumbZoom>no</thumbZoom>
+          <keepaspectratio>no</keepaspectratio>
+          <enableFocusZoom>no</enableFocusZoom>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1040</spinPosY>
+          <spinAlign>Right</spinAlign>
+					<spinColor>ff1F1F1F</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <textureUp>page_up_nofocus.png</textureUp>
+          <textureDown>page_down_nofocus.png</textureDown>
+          <textureUpFocus>page_up_focus.png</textureUpFocus>
+          <textureDownFocus>page_down_focus.png</textureDownFocus>
+					<spinWidth>46</spinWidth>
+					<spinHeight>38</spinHeight>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <dimColor>eeffffff</dimColor>
+          <id>50</id>
+          <posX>100</posX>
+          <posY>801</posY>
+          <scrollOffset>4</scrollOffset>
+          <width>1920</width>
+          <height>150</height>
+          <thumbWidth>210</thumbWidth>
+          <thumbHeight>210</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <itemWidth>245</itemWidth>
+          <itemHeight>210</itemHeight>
+          <textureWidth>210</textureWidth>
+          <textureHeight>210</textureHeight>
+          <thumbs flipY="true" diffuse="Thumb_Mask.png"/>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <spinPosX>862</spinPosX>
+          <spinPosY>1035</spinPosY>
+          <spinAlign>center</spinAlign>
+					<spinColor>ff1F1F1F</spinColor>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+          <folderPrefix/>
+          <folderSuffix/>
+          <thumbAnimation effect="zoom" start="100,100" end="120,120" time="700" tween="circle" ease="inout">focus</thumbAnimation>
+          <onup>2</onup>
+          <ondown>2</ondown>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+        </control>
+        <control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>eeffffff</dimColor>
+          <id>50</id>
+          <posX>0</posX>
+          <posY>300</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <onup>2</onup>
+          <ondown>2</ondown>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <selectedCard>0</selectedCard>
+          <cardWidth>540</cardWidth>
+          <cardHeight>540</cardHeight>
+          <angle>45</angle>
+          <sideShift>330</sideShift>
+          <sideGap>225</sideGap>
+          <sideDepth>375</sideDepth>
+          <offsetY>20</offsetY>
+          <selectedOffsetY>0</selectedOffsetY>
+          <speed>4</speed>
+          <backgroundHeight>375</backgroundHeight>
+          <backgroundWidth>1920</backgroundWidth>
+          <backgroundX>0</backgroundX>
+          <backgroundY>705</backgroundY>
+          <backgroundDiffuse>FF000000</backgroundDiffuse>
+          <background>filmstrip_overlay.png</background>
+          <showBackground>yes</showBackground>
+          <foregroundHeight>1080</foregroundHeight>
+          <foregroundWidth>1920</foregroundWidth>
+          <foregroundX>0</foregroundX>
+          <foregroundY>0</foregroundY>
+          <foregroundDiffuse>FF000000</foregroundDiffuse>
+          <foreground>-</foreground>
+          <showForeground>no</showForeground>
+          <showFrame>yes</showFrame>
+          <frame>coverflow.poster.square.glass.png</frame>
+          <frameFocus>coverflow.poster.square.glass.png</frameFocus>
+          <frameWidth>540</frameWidth>
+          <frameHeight>540</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix/>
+          <folderSuffix/>
+          <font1>font14tc</font1>
+          <label1/>
+          <textColor>FF1F1F1F</textColor>
+          <remoteColor>FFFF0000</remoteColor>
+          <playedColor>FF1F1F1F</playedColor>
+          <downloadColor>FF00FF00</downloadColor>
+          <selectedColor>FF1F1F1F</selectedColor>
+          <shadowAngle>0</shadowAngle>
+          <shadowDistance>0</shadowDistance>
+          <shadowColor>FF222222</shadowColor>
+          <label1YOff>532</label1YOff>
+          <pageSize>5</pageSize>
+          <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>645</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <thumbZoom>no</thumbZoom>
+          <cardAlign>Center</cardAlign>
+          <cardVAlign>Bottom</cardVAlign>
+          <font1>font14tc</font1>
+          <font2>font12tc</font2>
+          <cards flipY="yes" diffuse="Thumb_Mask2.png" mask="video_poster_square_mask.png"/>
+          <keepaspectratio>yes</keepaspectratio>
+          <subitems>
+            <subitem><![CDATA[                 <controls>
+              <control>
+                <description>background</description>
+                <type>image</type>
+                <posX>0</posX>
+                <posY>0</posY>
+                <width>540</width>
+                <height>540</height>
+                <texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_square_mask.png">black.png</texture>
+              </control>
+              <control>
+                <description>General Info</description>
+                <type>fadelabel</type>
+                <posX>30</posX>
+                <posY>15</posY>
+                <width>480</width>
+                <label>#(L(171)) #mvCentral.ArtistName</label>
+                <font>font10</font>
+                <align>left</align>
+                <textcolor>gainsboro</textcolor>
+              </control>
+          		<control>
+          			<description>Tracks by Artist</description>
+          			<type>fadelabel</type>
+          			<posX>30</posX>
+          			<posY>48</posY>
+          			<width>480</width>
+          			<font>font10</font>
+          			<textcolor>gainsboro</textcolor>
+          			<label>#mvCentral.Translation.Videos.Label: #mvCentral.VideosByArtist     [#mvCentral.Translation.TotalRuntime.Label #mvCentral.ArtistTracksRuntime]</label>
+          			<visible>string.equals(#mvCentral.ArtistView, true)</visible>
+          		</control>
+          		<control>
+          			<description>Album Name</description>
+          			<type>fadelabel</type>
+          			<posX>30</posX>
+          			<posY>48</posY>
+          			<width>480</width>
+          			<font>font10</font>
+          			<textcolor>gainsboro</textcolor>
+          			<label>#mvCentral.Translation.Album.Label: #selecteditem</label>
+          			<visible>string.equals(#mvCentral.AlbumView, true)</visible>
+          		</control>
+          		<control>
+          			<description>Video Title</description>
+          			<type>fadelabel</type>
+          			<posX>30</posX>
+          			<posY>48</posY>
+          			<width>480</width>
+          			<font>font10</font>
+          			<textcolor>gainsboro</textcolor>
+          			<label>#mvCentral.Translation.Video.Label: #selecteditem</label>
+          			<visible>string.equals(#mvCentral.TrackView, true)</visible>
+          		</control>
+          		<control>
+          			<description>Tracks on Album</description>
+          			<type>fadelabel</type>
+          			<posX>30</posX>
+          			<posY>81</posY>
+          			<width>480</width>
+          			<font>font10</font>
+          			<textcolor>gainsboro</textcolor>
+          			<label>[#mvCentral.Translation.Tracks.Label #mvCentral.TracksForAlbum | #mvCentral.Translation.TotalRuntime.Label #mvCentral.AlbumTracksRuntime]</label>
+          			<visible>string.equals(#mvCentral.AlbumView, true)</visible>
+          		</control>
+          	  <control>
+          			<description>Album Genre</description>
+          			<type>fadelabel</type>
+          			<posX>30</posX>
+          			<posY>96</posY>
+          			<width>480</width>
+          			<font>font10</font>
+                <textcolor>ffa9d0f7</textcolor>
+          			<align>left</align>
+          			<label>#mvCentral.ArtistTags</label>
+          			<visible>string.equals(#mvCentral.ArtistView, true)</visible>
+          		</control>
+          		<control>
+          			<description>Artist Bio</description>
+          			<type>textboxscrollup</type>
+          			<posX>30</posX>
+          			<posY>141</posY>
+          			<width>480</width>
+          			<height>180</height>
+                <align>left</align>
+                <font>font10</font>
+                <lineSpacing>2</lineSpacing>
+                <textcolor>gainsboro</textcolor>
+           			<label>#mvCentral.ArtistBio</label>
+          			<seperator>-----------------------------------------------------------------------------------</seperator>
+          			<scrollStartDelaySec>10</scrollStartDelaySec>
+          			<visible>string.equals(#mvCentral.ArtistView, true)</visible>
+          		</control>
+          		<control>
+          			<id>0</id>
+          			<description>Track Description</description>
+          			<type>textboxscrollup</type>
+          			<posX>30</posX>
+          			<posY>141</posY>
+          			<width>480</width>
+          			<height>180</height>
+          			<label>#mvCentral.TrackInfo</label>
+          			<seperator>-----------------------------------------------------------------------------------</seperator>
+          			<font>font10</font>
+                <lineSpacing>2</lineSpacing>
+          			<scrollStartDelaySec>10</scrollStartDelaySec>
+          			<visible>[string.equals(#mvCentral.TrackView, true)|string.equals(#mvCentral.AlbumView, true)]</visible>
+          		</control>
+               <control>
+                <description>SD/HD Fullscreen/Widescreen</description>
+                <type>image</type>
+                <posX>30</posX>
+                <posY>60</posY>
+                <width>97</width>
+                <height>66</height>
+                <texture>Logos\#mvCentral.LocalMedia.videoresolution.png</texture>
+           			<visible>string.equals(#mvCentral.TrackView, true)</visible>
+              </control>
+              <!-- Video Codecs -->
+              <control>
+                <description>Video Codecs</description>
+                <type>image</type>
+                <posX>210</posX>
+                <posY>60</posY>
+                <width>97</width>
+                <height>66</height>
+                <texture>Logos\#mvCentral.LocalMedia.videocodec.png</texture>
+           			<visible>string.equals(#mvCentral.TrackView, true)</visible>
+              </control>
+              <!-- Audio Channels / Codecs-->
+              <control>
+                <description>Audio Codecs / Channels</description>
+                <type>image</type>
+                <posX>375</posX>
+                <posY>60</posY>
+                <width>97</width>
+                <height>66</height>
+                <texture>Logos\#mvCentral.LocalMedia.audiochannels.png</texture>
+           			<visible>string.equals(#mvCentral.TrackView, true)</visible>
+              </control>
+            </controls>]]></subitem>
+          </subitems>
+        </control>
+      </control>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>1032</posY>
+      <width>800</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <!-- Video Resolution/Aspectration -->
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>735</posX>
+      <posY>1010</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\video\#mvCentral.LocalMedia.videoresolution #mvCentral.LocalMedia.videoaspectratio.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.coverflow</visible>
+    </control>
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>885</posX>
+      <posY>1010</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\video\#mvCentral.LocalMedia.videocodec.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.coverflow</visible>
+    </control>
+    <!-- Audio Channels / Codecs-->
+    <control>
+      <description>Audio Codecs / Channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1035</posX>
+      <posY>1010</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Logos\audio\#mvCentral.LocalMedia.audio.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>facadeview.coverflow</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>1080</posX>
+			<posY>1032</posY>
+      <width>1200</width>
+      <height>5</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

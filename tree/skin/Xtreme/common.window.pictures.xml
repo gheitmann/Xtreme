@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback.png</texture>
+      <colordiffuse>effffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noTopbar.png</texture>
+      <colordiffuse>effffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noTopbar.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+skin.hassetting(#skin.hyde.topbar)+skin.hassetting(#skin.toprightWclock.show)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noClocks.png</texture>
+      <colordiffuse>effffffff</colordiffuse>
+      <visible>!skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+[!skin.hassetting(#skin.toprightWclock.show)|!skin.hassetting(#skin.smallAnaclock.show)]</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posY>-12</posY>
+      <height>79</height>
+      <width>1920</width>
+      <texture>Barback_noClocks.png</texture>
+      <colordiffuse>80ffffff</colordiffuse>
+      <visible>skin.hassetting(#skin.barback.transparent)+!skin.hassetting(#skin.hyde.topbar)+[!skin.hassetting(#skin.toprightWclock.show)|!skin.hassetting(#skin.smallAnaclock.show)]</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>165</posX>
+      <posY>0</posY>
+      <width>360</width>
+      <height>63</height>
+      <texture>#header.image</texture>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>33</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#header.label</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>232</posX>
+      <posY>723</posY>
+      <width>325</width>
+      <height>244</height>
+      <texture>#header.hover</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+		<!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the modify search view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(103)</visible>". 
+		-->
+
+		<control>
+			<description>Movie Search Button</description>
+			<type>button</type>
+			<id>216</id>
+			<label>#SubCentral.Translation.Movie.Label</label>
+      <posX>48</posX>
+      <posY>381</posY>
+			<width>345</width>
+			<height>75</height>
+			<onleft>216</onleft>
+			<onright>222</onright>
+			<onup>217</onup>
+			<ondown>217</ondown>
+			<textXOff>22</textXOff>
+			<textYOff>16</textYOff>
+			<font>font12tc</font>
+			<textalign>left</textalign>
+      <textcolorNoFocus>ff272727</textcolorNoFocus>
+      <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV Show Search Button</description>
+			<type>button</type>
+			<id>217</id>
+			<label>#SubCentral.Translation.TVShow.Label</label>
+      <posX>48</posX>
+      <posY>458</posY>
+			<width>345</width>
+			<height>75</height>
+			<onleft>217</onleft>
+			<onright>222</onright>
+			<onup>216</onup>
+			<ondown>216</ondown>
+			<textXOff>22</textXOff>
+			<textYOff>16</textYOff>
+			<font>font12tc</font>
+			<textalign>left</textalign>
+      <textcolorNoFocus>ff272727</textcolorNoFocus>
+      <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>315</posX>
+			<posY>385</posY>
+			<width>67</width>
+			<height>67</height>
+			<texture>check-box1.png</texture>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>315</posX>
+			<posY>460</posY>
+			<width>67</width>
+			<height>67</height>
+			<texture>check-box1.png</texture>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>396</posY>
+			<label>#SubCentral.Translation.Title.Label:</label>
+			<font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>Control.IsVisible(103)+Control.IsVisible(222)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Title Button</description>
+			<type>button</type>
+			<id>222</id>
+			<label>#SubCentral.ManualSearch.Media.Title</label>
+			<posX>630</posX>
+			<posY>381</posY>
+			<onleft>216</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',222))</onfocus>
+			<onup>222</onup>
+			<ondown>223</ondown>
+			<textXOff>70</textXOff>
+			<textYOff>16</textYOff>
+			<font>font14tc</font>
+			<textalign>left</textalign>
+			<height>75</height>
+			<width>1155</width>
+			<textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <textcolor>ff06729D</textcolor>
+			<textcolorNoFocus>ff1F1F1F</textcolorNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>471</posY>
+			<label>#SubCentral.Translation.Year.Label:</label>
+			<font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>Control.IsVisible(103)+Control.IsVisible(223)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Year Button</description>
+			<type>button</type>
+			<id>223</id>
+			<label>#SubCentral.ManualSearch.Media.Year</label>
+			<posX>630</posX>
+			<posY>456</posY>
+			<onleft>216</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',223))</onfocus>
+			<onup>222</onup>
+			<ondown>221</ondown>
+			<textXOff>70</textXOff>
+			<textYOff>16</textYOff>
+			<font>font14tc</font>
+			<textalign>left</textalign>
+			<height>75</height>
+			<width>1155</width>
+			<textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <textcolor>ff06729D</textcolor>
+			<textcolorNoFocus>ff1f1f1f</textcolorNoFocus>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>546</posY>
+			<label>#SubCentral.Translation.IMDbID.Label:</label>
+			<font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>Control.IsVisible(103)+Control.IsVisible(221)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>IMDb Button</description>
+			<type>button</type>
+			<id>221</id>
+			<label>#SubCentral.ManualSearch.Media.IMDb.ID.Complete</label>
+			<posX>630</posX>
+			<posY>531</posY>
+			<onleft>216</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',221))</onfocus>
+			<onup>223</onup>
+			<ondown>224</ondown>
+			<textXOff>70</textXOff>
+			<textYOff>16</textYOff>
+			<font>font14b</font>
+			<textalign>left</textalign>
+			<height>75</height>
+			<width>1155</width>
+			<textureFocus>list_sub_focus_arrow_xl2.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <textcolor>ff06729D</textcolor>
+			<textcolorNoFocus>ff1f1f1f</textcolorNoFocus>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>471</posY>
+			<label>#SubCentral.Translation.Season.Label:</label>
+			<font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>Control.IsVisible(103)+Control.IsVisible(224)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Season Button</description>
+			<type>button</type>
+			<id>224</id>
+			<label>#SubCentral.ManualSearch.Media.Season</label>
+			<posX>630</posX>
+			<posY>456</posY>
+			<onleft>216</onleft>
+			<onright>226</onright>
+			<onup>221</onup>
+			<ondown>225</ondown>
+			<textXOff>70</textXOff>
+			<textYOff>16</textYOff>
+			<font>font14b</font>
+			<textalign>left</textalign>
+			<height>75</height>
+			<width>645</width>
+			<textureFocus>list_sub_focus_arrow2.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <textcolor>ff06729D</textcolor>
+			<textcolorNoFocus>ff1f1f1f</textcolorNoFocus>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>546</posY>
+			<label>#SubCentral.Translation.Episode.Label:</label>
+      <textcolor>ff06729D</textcolor>
+			<font>font13b</font>
+			<visible>Control.IsVisible(103)+Control.IsVisible(225)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Episode Button</description>
+			<type>button</type>
+			<id>225</id>
+			<label>#SubCentral.ManualSearch.Media.Episode</label>
+			<posX>630</posX>
+			<posY>531</posY>
+			<onleft>221</onleft>
+			<onright>226</onright>
+			<onup>224</onup>
+			<ondown>214</ondown>
+			<textXOff>70</textXOff>
+			<textYOff>16</textYOff>
+			<font>font14b</font>
+			<textalign>left</textalign>
+			<height>75</height>
+			<width>645</width>
+			<textureFocus>list_sub_focus_arrow2.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <textcolor>ff06729D</textcolor>
+			<textcolorNoFocus>ff1f1f1f</textcolorNoFocus>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>1305</posX>
+			<posY>531</posY>
+			<width>547</width>
+			<height>75</height>
+			<texture>settings_list_nofocus.png</texture>
+			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Absolute Numbering Button</description>
+			<type>checkmark</type>
+			<id>226</id>
+			<posX>1335</posX>
+			<posY>546</posY>
+			<label>#SubCentral.Translation.AbsoluteNumbering.Label</label>
+      <textureCheckmark>check-box.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF.png</textureCheckmarkNoFocus>
+			<font>font14b</font>
+			<textcolor>ffF0E68C</textcolor>
+			<shadow>no</shadow>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>4</shadowDistance>
+			<shadowColor>ff000000</shadowColor>
+			<disabledcolor>ff808080</disabledcolor>
+			<MarkWidth>45</MarkWidth>
+			<MarkHeight>45</MarkHeight>
+      <align>right</align>
+			<onup>224</onup>
+			<ondown>214</ondown>
+			<onleft>225</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',226))</onfocus>
+			<visible>Control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>633</posY>
+			<label>#SubCentral.Translation.MediaFiles.Label:</label>
+			<font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Clear Files Button</description>
+			<type>button</type>
+			<id>214</id>
+			<label>Clear files</label>
+			<posX>1417</posX>
+			<posY>613</posY>
+			<width>375</width>
+			<height>60</height>
+			<onleft>226</onleft>
+			<onright>214</onright>
+			<onup>225</onup>
+			<ondown>211</ondown>
+			<textXOff>0</textXOff>
+			<textYOff>0</textYOff>
+			<font>font14b</font>
+			<textalign>center</textalign>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Media Files</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>420</posX>
+			<posY>678</posY>
+			<width>1357</width>
+			<height>220</height>
+			<textcolor>ff1f1f1f</textcolor>
+			<font>font13</font>
+			<lineSpacing>0.8</lineSpacing>
+			<label>#SubCentral.ManualSearch.Files.AllNames</label>
+			<seperator>--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>OK/Search Button</description>
+			<type>button</type>
+			<id>211</id>
+			<label>OK/Search</label>
+			<posX>420</posX>
+			<posY>936</posY>
+			<width>375</width>
+			<height>75</height>
+			<onleft>213</onleft>
+			<onright>212</onright>
+			<onup>214</onup>
+			<ondown>211</ondown>
+			<textXOff>0</textXOff>
+			<textYOff>0</textYOff>
+			<font>font16</font>
+			<textalign>center</textalign>
+      <textcolorNoFocus>ff272727</textcolorNoFocus>
+      <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Cancel Button</description>
+			<type>button</type>
+			<id>212</id>
+			<label>Cancel</label>
+			<posX>919</posX>
+			<posY>936</posY>
+			<width>375</width>
+			<height>75</height>
+			<onleft>211</onleft>
+			<onright>213</onright>
+			<onup>214</onup>
+			<ondown>212</ondown>
+			<textXOff>0</textXOff>
+			<textYOff>0</textYOff>
+			<font>font16</font>
+			<textalign>center</textalign>
+      <textcolorNoFocus>ff272727</textcolorNoFocus>
+      <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Revert Button</description>
+			<type>button</type>
+			<id>213</id>
+			<label>Revert</label>
+			<posX>1417</posX>
+			<posY>936</posY>
+			<width>375</width>
+			<height>75</height>
+			<onleft>212</onleft>
+			<onright>99000</onright>
+      <onfocus>#(skin.setstring('#skin.NaviBack',213))</onfocus>
+			<onup>214</onup>
+			<ondown>213</ondown>
+			<textXOff>0</textXOff>
+			<textYOff>0</textYOff>
+			<font>font16</font>
+			<textalign>center</textalign>
+      <textcolorNoFocus>ff272727</textcolorNoFocus>
+      <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+			<visible>Control.IsVisible(103)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

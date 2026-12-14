@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentmodule:#currentmodule   #Radio.View.channel</define>
+  <define>#header.image:</define>
+  <define>#header.label:665</define>
+  <controls>
+    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>3000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>!player.hasvideo+player.hasaudio</visible>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background2.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background2.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Buttun Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>97</posY>
+      <width>640</width>
+      <height>772</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2a.png</texture>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>162</posX>
+      <posY>202</posY>
+      <width>394</width>
+      <height>40</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <layout>StackLayout(0,Vertical,true)</layout>
+      <description>group element</description>
+      <posX>127</posX>
+      <posY>285</posY>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="slide" start="-750,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-750,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <control>
+        <description>RadioGuide</description>
+        <type>button</type>
+        <id>2</id>
+        <width>470</width>
+        <height>63</height>
+        <label>100762</label>
+        <font>font14b</font>
+        <onup>210</onup>
+        <ondown>3</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',2))</onfocus>
+      </control>
+      <control>
+        <description>Search TVGuide</description>
+        <type>button</type>
+        <id>3</id>
+        <width>470</width>
+        <height>63</height>
+        <label>Search</label>
+        <font>font14b</font>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',3))</onfocus>
+      </control>
+      <control>
+        <description>Recordings</description>
+        <type>button</type>
+        <id>4</id>
+        <width>470</width>
+        <height>63</height>
+        <label>Recorded TV</label>
+        <font>font14b</font>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',4))</onfocus>
+      </control>
+      <control>
+        <description>Channel button</description>
+        <type>button</type>
+        <id>5</id>
+        <width>470</width>
+        <height>63</height>
+        <label>602</label>
+        <font>font14b</font>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',5))</onfocus>
+      </control>
+      <control>
+        <description>Radio On/Off button</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <width>470</width>
+        <height>63</height>
+        <font>font14b</font>
+        <textXOff>18</textXOff>
+        <textYOff>10</textYOff>
+        <textcolor>White</textcolor>
+        <colordiffuse>White</colordiffuse>
+        <disabledcolor>#60ffffff</disabledcolor>
+        <label>707</label>
+        <onup>5</onup>
+        <ondown>7</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',6))</onfocus>
+        <markWidth>60</markWidth>
+        <markHeight>60</markHeight>
+        <markXOff>30</markXOff>
+        <markYOff>10</markYOff>
+        <textureCheckmark>check-box1.png</textureCheckmark>
+        <textureCheckmarkNoFocus>check-boxNF1.png</textureCheckmarkNoFocus>
+      </control>
+      <control>
+        <description>UpcomingPrograms</description>
+        <type>button</type>
+        <id>7</id>
+        <width>470</width>
+        <height>63</height>
+        <label>Upcoming Programs</label>
+        <font>font14b</font>
+        <textcolor>White</textcolor>
+        <colordiffuse>White</colordiffuse>
+        <onup>6</onup>
+        <ondown>8</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',7))</onfocus>
+      </control>
+      <control>
+        <description>ActiveRecordings</description>
+        <type>button</type>
+        <id>8</id>
+        <width>470</width>
+        <height>63</height>
+        <label>Active Recordings</label>
+        <font>font14b</font>
+        <onup>7</onup>
+        <ondown>2</ondown>
+        <onright>99</onright>
+        <onleft>99000</onleft>
+        <onfocus>#(skin.setstring('#skin.NaviBack',8))</onfocus>
+      </control>
+    </control>
+
+    <control>
+      <description>LCD image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>825</posX>
+      <posY>132</posY>
+      <width>997</width>
+      <height>652</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">LCD_TV3.png</texture>
+      <visible>player.hasmedia+!control.isvisible(3337)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>834</posX>
+      <posY>141</posY>
+      <width>979</width>
+      <height>550</height>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+      <visible>player.hasmedia+!control.isvisible(3337)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>855</posX>
+      <posY>247</posY>
+      <width>930</width>
+      <height>472</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Radio_xt.png</texture>
+      <animation effect="zoom" time="150" tween="cubic" easing="inout" start="100,100" end="60,60" center="-1050,1600" reversible="true" condition="control.isvisible(99)">conditional</animation>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>1266</posX>
+      <posY>607</posY>
+      <width>115</width>
+      <height>66</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+player.playing+!player.forwarding+!player.rewinding</visible>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1267</posX>
+      <posY>607</posY>
+      <width>112</width>
+      <height>67</height>
+      <texture>logo_pause.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+player.paused</visible>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1267</posX>
+      <posY>607</posY>
+      <width>112</width>
+      <height>67</height>
+      <texture>logo_fastforward.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+player.forwarding</visible>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1267</posX>
+      <posY>607</posY>
+      <width>112</width>
+      <height>67</height>
+      <texture>logo_rewind.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+player.rewinding</visible>
+    </control>
+
+    <control>
+      <description>Info background</description>
+      <type>image</type>
+      <id>0</id>
+		  <posX>720</posX>
+		  <posY>802</posY>
+		  <width>1198</width>
+		  <height>280</height>
+      <texture>panel3.png</texture>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program title</description>
+      <type>fadelabel</type>
+      <id>131</id>
+      <posX>860</posX>
+      <posY>805</posY>
+      <width>1045</width>
+      <height>30</height>
+      <label>#Radio.View.start - #Radio.View.stop  #Radio.View.title</label>
+      <font>font14tc</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Seperator</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>795</posX>
+      <posY>847</posY>
+      <width>997</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>15</id>
+      <posX>860</posX>
+      <posY>849</posY>
+      <width>962</width>
+      <height>170</height>
+      <label>#Radio.View.description</label>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <textcolor>Ivory</textcolor>
+		  <seperator>__________________________________________________________________</seperator>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Seperator</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>682</posX>
+      <posY>1018</posY>
+      <width>1267</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program start time</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>895</posX>
+      <posY>1026</posY>
+      <width>180</width>
+      <height>30</height>
+      <label>#Radio.View.start</label>
+      <font>font12tc</font>
+      <align>right</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>902</posX>
+      <posY>1031</posY>
+      <width>842</width>
+      <height>30</height>
+      <label>#Radio.View.Percentage</label>
+      <texturebg>CoverflowScrollbar.png</texturebg>
+      <onlymidtexture>yes</onlymidtexture>
+      <midwidth>802</midwidth>
+      <midheight>28</midheight>
+      <midoffsetX>20</midoffsetX>
+      <midoffsetY>1</midoffsetY>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <visible>!string.equals(#Radio.View.start,)+!string.equals(#Radio.View.stop,)</visible>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current program end time</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1750</posX>
+      <posY>1026</posY>
+      <width>180</width>
+      <height>30</height>
+      <label>#Radio.View.stop</label>
+      <font>font12tc</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Playing Channel</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>743</posX>
+      <posY>804</posY>
+      <width>127</width>
+      <height>97</height>
+      <align>left</align>
+      <valign>top</valign>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#Radio.View.thumb</texture>
+      <animation effect="slide" time="500" delay="200" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="500" delay="200" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>record pin</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>743</posX>
+      <posY>920</posY>
+      <texture>tvguide_record_button.png</texture>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Dummy label to hold global settings for this skin!</description>
+      <type>label</type>
+      <id>420</id>
+      <label>#settings:logo-icon-size=84,84;guide_time=Center</label>
+      <visible>no</visible>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <import>ARGUS_common.window.xml</import>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.left.xml</include>
+
+  </controls>
+</window>

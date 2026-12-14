@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2015</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>2049</width>
+      <height>1152</height>
+      <texture>black.bmp</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posX>910</posX>
+        <posY>643</posY>
+        <width>699</width>
+        <height>467</height>
+        <texture>dialog_background2.png</texture>
+      </control>
+      <control>
+        <description>Heading text label</description>
+        <type>label</type>
+        <id>4</id>
+        <posX>970</posX>
+        <posY>810</posY>
+        <label>181</label>
+        <font>font11tc</font>
+        <textcolor>Black</textcolor>
+      </control>
+      <control>
+        <description>Label text </description>
+        <type>label</type>
+        <id>5</id>
+        <posX>613</posX>
+        <posY>666</posY>
+        <label>-</label>
+        <font>font12</font>
+        <textcolor>FFFFFFFF</textcolor>
+      </control>
+      <control>
+        <description>Label text </description>
+        <type>label</type>
+        <id>6</id>
+        <posX>613</posX>
+        <posY>697</posY>
+        <label>-</label>
+        <font>font12</font>
+        <textcolor>FFFFFFFF</textcolor>
+      </control>
+      <control>
+        <description>Exit button</description>
+        <type>button</type>
+        <id>2</id>
+        <posX>1522</posX>
+        <posY>815</posY>
+        <width>55</width>
+        <height>25</height>
+        <textureFocus>dialogue_exit_focus.png</textureFocus>
+        <textureNoFocus>dialogue_exit_nofocus.png</textureNoFocus>
+        <label>-</label>
+        <onleft>3</onleft>
+        <onright>3</onright>
+        <onup>3</onup>
+        <ondown>3</ondown>
+      </control>
+      <control>
+        <description>options listcontrol</description>
+        <type>listcontrol</type>
+        <id>3</id>
+        <posX>965</posX>
+        <posY>862</posY>
+        <width>590</width>
+        <height>187</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <spinPosX>1650</spinPosX>
+        <spinPosY>996</spinPosY>
+        <spinWidth>31</spinWidth>
+        <spinHeight>31</spinHeight>
+        <textureFocus>list_sub_focus_arrow.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textureHeight>43</textureHeight>
+        <font>font11</font>
+        <textYOff>3</textYOff>
+      </control>
+    </control>
+  </controls>
+</window>

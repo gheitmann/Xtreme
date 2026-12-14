@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- OverlayLabel = "Latest added Videos" -->
+  <controls>
+    <!--     ***********************************************************************************************************  -->
+    <!--     *************************   INFOS ON BASIC HOME (RECENTLY ADDED)   ************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     **********************************************************************************************************  -->
+    <!--     *****************************   RECENTLY ADDED - MY VIDEOS   *********************************  -->
+    <!--     **********************************************************************************************************  -->
+    <control>
+      <description>dummy for Latest Added Videos visibility on item1</description>
+      <type>label</type>
+      <id>100011</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestVideos)+[control.isvisible(1000)|control.isvisible(10000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item2</description>
+      <type>label</type>
+      <id>100012</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestVideos)+[control.isvisible(1001)|control.isvisible(20000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item3</description>
+      <type>label</type>
+      <id>100013</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestVideos)+[control.isvisible(1002)|control.isvisible(30000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item4</description>
+      <type>label</type>
+      <id>100014</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestVideos)+[control.isvisible(1003)|control.isvisible(40000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item5</description>
+      <type>label</type>
+      <id>100015</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestVideos)+[control.isvisible(1004)|control.isvisible(50000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item6</description>
+      <type>label</type>
+      <id>100016</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestVideos)+[control.isvisible(1005)|control.isvisible(60000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item7</description>
+      <type>label</type>
+      <id>100017</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item7.Overlay,LatestVideos)+[control.isvisible(1006)|control.isvisible(70000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item8</description>
+      <type>label</type>
+      <id>100018</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item8.Overlay,LatestVideos)+[control.isvisible(1007)|control.isvisible(80000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item9</description>
+      <type>label</type>
+      <id>100019</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item9.Overlay,LatestVideos)+[control.isvisible(1008)|control.isvisible(90000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos visibility on item10</description>
+      <type>label</type>
+      <id>100020</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item10.Overlay,LatestVideos)+[control.isvisible(1009)|control.isvisible(100000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Videos buttons focus</description>
+      <type>label</type>
+      <id>1000201</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)</visible>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>background for recently added files</description>
+      <type>image</type>
+      <id>98764</id>
+      <posX>570</posX>
+      <posY>803</posY>
+      <width>1335</width>
+      <height>200</height>
+      <texture>homeweatheroverlaybg_tr2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Updates label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>815</posY>
+      <width>1200</width>
+      <label>4558</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <textcolor>ff06729D</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>942</posX>
+      <posY>853</posY>
+      <width>900</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Videos updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>860</posY>
+      <width>900</width>
+      <label>#myvideos.latest1.title (#myvideos.latest1.year) - #myvideos.latest1.runtime</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)]+!string.equals(#myvideos.latest1.title,)</visible>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Videos updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>900</posY>
+      <width>900</width>
+      <label>#myvideos.latest2.title (#myvideos.latest2.year) - #myvideos.latest2.runtime</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)]+!string.equals(#myvideos.latest2.title,)</visible>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Videos updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>940</posY>
+      <width>900</width>
+      <label>#myvideos.latest3.title (#myvideos.latest3.year) - #myvideos.latest3.runtime</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)]+!string.equals(#myvideos.latest3.title,)</visible>
+      <textcolor>ff1F1F1F</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Cover1</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>585</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>NoCover.png</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover2</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>720</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>NoCover.png</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover3</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>855</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>NoCover.png</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]+[!string.equals(#myvideos.latest1.title,)|!string.equals(#myvideos.latest2.title,)|!string.equals(#myvideos.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Cover1</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>585</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#myvideos.latest1.thumb</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover2</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>720</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#myvideos.latest2.thumb</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover3</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>855</posX>
+      <posY>817</posY>
+      <width>127</width>
+      <height>172</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#myvideos.latest3.thumb</texture>
+      <visible>[control.isvisible(100011)|control.isvisible(100012)|control.isvisible(100013)|control.isvisible(100014)|control.isvisible(100015)|control.isvisible(100016)|control.isvisible(100017)|control.isvisible(100018)|control.isvisible(100019)|control.isvisible(100020)|control.isvisible(1000201)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>940</posX>
+      <posY>878</posY>
+      <width>900</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.hasfocus(91915991)|control.hasfocus(91915992)|control.hasfocus(91915993)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>807</posY>
+      <width>885</width>
+      <font>font12tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest1.title</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Genre</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>836</posY>
+      <font>font13</font>
+      <textcolor>ff99CCB2</textcolor>
+      <label>#myvideos.latest1.genre</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Year Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(201))</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Year Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest1.year</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(299))</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest1.runtime</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Date Added Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(1230))</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 1 Date Added Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest1.dateAdded</label>
+      <visible>control.hasfocus(91915991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>807</posY>
+      <width>885</width>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#myvideos.latest2.title</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Genre</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>836</posY>
+      <font>font13</font>
+      <textcolor>ff99CCB2</textcolor>
+      <label>#myvideos.latest2.genre</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Year Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(201))</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Year Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest2.year</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(299))</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest2.runtime</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Date Added Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(1230))</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 2 Date Added Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest2.dateAdded</label>
+      <visible>control.hasfocus(91915992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>807</posY>
+      <width>885</width>
+      <font>font12tc</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#myvideos.latest3.title</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Genre</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>836</posY>
+      <font>font13</font>
+      <textcolor>ff99CCB2</textcolor>
+      <label>#myvideos.latest3.genre</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Year Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(201))</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Year Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>885</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest3.year</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(299))</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>920</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest3.runtime</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Date Added Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>997</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff06729D</textcolor>
+      <label>#(L(1230))</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Videos 3 Date Added Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1270</posX>
+      <posY>955</posY>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <label>#myvideos.latest3.dateAdded</label>
+      <visible>control.hasfocus(91915993)</visible>
+    </control>
+
+    <control>
+      <description>Recent videos 1 Button</description>
+      <type>button</type>
+      <id>91915991</id>
+      <posX>583</posX>
+      <posY>840</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.currentbutton</onup>
+      <ondown>91915991</ondown>
+      <onright>91915992</onright>
+      <onleft>#skin.currentbutton</onleft>
+      <label>-</label>
+      <visible>string.equals(#myvideos.latest1.enabled,true)+!string.equals(#myvideos.latest1.title,)</visible>
+    </control>
+    <control>
+      <description>Recent videos 2 Button</description>
+      <type>button</type>
+      <id>91915992</id>
+      <posX>718</posX>
+      <posY>840</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.currentbutton</onup>
+      <ondown>91915992</ondown>
+      <onright>91915993</onright>
+      <onleft>91915991</onleft>
+      <label>-</label>
+      <visible>string.equals(#myvideos.latest2.enabled,true)+!string.equals(#myvideos.latest2.title,)</visible>
+    </control>
+    <control>
+      <description>Recent videos 3 Button</description>
+      <type>button</type>
+      <id>91915993</id>
+      <posX>853</posX>
+      <posY>840</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.currentbutton</onup>
+      <ondown>91915993</ondown>
+      <onright>91915991</onright>
+      <onleft>91915992</onleft>
+      <label>-</label>
+      <visible>string.equals(#myvideos.latest3.enabled,true)+!string.equals(#myvideos.latest3.title,)</visible>
+    </control>
+
+  </controls>
+</window>

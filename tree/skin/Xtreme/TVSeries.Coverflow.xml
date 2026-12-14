@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+		<!-- Title / Genre will be set using Facade Properties -->
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>787</posX>
+      <posY>1015</posY>
+      <width>345</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>facadeview.coverflow+string.equals(#skin.layout,Fanart Oriented)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>787</posX>
+      <posY>995</posY>
+      <width>345</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>facadeview.coverflow+string.equals(#skin.layout,Standard)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>787</posX>
+      <posY>945</posY>
+      <width>345</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>facadeview.coverflow+string.equals(#skin.layout,Simple and Clean)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

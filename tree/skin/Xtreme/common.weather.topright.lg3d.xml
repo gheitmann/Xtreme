@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>1455</posX>
+      <posY>0</posY>
+      <width>270</width>
+      <height>57</height>
+      <texture>#WorldWeather.ProviderImage</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>33ffffff</colordiffuse>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather location</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1530</posX>
+      <posY>36</posY>
+      <width>312</width>
+      <height>21</height>
+      <label>#WorldWeather.Location</label>
+      <font>font9</font>
+      <align>left</align>
+      <textcolor>eeb0b0b0</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1584</posX>
+      <posY>0</posY>
+      <width>315</width>
+      <height>192</height>
+      <texture>Weather\LG3DWeather\#WorldWeather.TodayIconNumber.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1614</posX>
+      <posY>82</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#(iif(and(eq(#skin.basichome.wclocktype,'Digital'),eq(#skin.clock.timeformat,'12-hour')),switch(eq(cint(#SkinInfo.Hour),0),12,and(gte(cint(#SkinInfo.Hour),1),lte(cint(#SkinInfo.Hour),12)),cint(#SkinInfo.Hour),and(gte(cint(#SkinInfo.Hour),13),lte(cint(#SkinInfo.Hour),23)),sub(cint(#SkinInfo.Hour),12)),cint(#SkinInfo.Hour)))</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="200" delay="200">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Minute</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1686</posX>
+      <posY>78</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font16</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="200" delay="200">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>AM/PM Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1618</posX>
+      <posY>80</posY>
+      <label>#(iif(and(eq(#skin.clock.timeformat,'12-hour'),gte(cint(#SkinInfo.Hour),12),lt(cint(#SkinInfo.Hour),24)),'PM','AM'))</label>
+      <font>font8</font>
+      <align>left</align>
+      <textcolor>black</textcolor>
+      <visible>string.equals(#skin.clock.timeformat,12-hour)</visible>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="rotate" end="1" time="0">WindowClose</animation>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="200" delay="200">visible</animation>
+      <animation effect="fade" time="20">hidden</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1605</posX>
+      <posY>67</posY>
+      <width>162</width>
+      <label>#date</label>
+      <font>font8</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>condition</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1563</posX>
+      <posY>145</posY>
+      <width>342</width>
+      <height>75</height>
+      <font>font9</font>
+      <lineSpacing>0.8</lineSpacing>
+      <textalign>center</textalign>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>1</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayCondition</label>
+      <spinPosX>4000</spinPosX>
+      <spinPosY>4000</spinPosY>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1867</posX>
+      <posY>100</posY>
+      <width>600</width>
+      <height>75</height>
+      <align>right</align>
+      <font>font14</font>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayTemperature</label>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

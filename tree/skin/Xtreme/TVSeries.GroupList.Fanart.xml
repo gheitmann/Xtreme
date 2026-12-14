@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+			
+		<control>
+			<description>Selected Category Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>60</posX>
+			<posY>600</posY>
+			<width>1350</width>
+			<label>#selecteditem #TVSeries.Translation.Series_Plural.Label</label>
+			<font>font16tc</font>
+			<textcolor>khaki</textcolor>
+			<shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>660</posY>
+      <width>940</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+    </control>
+
+		<control>
+			<description>Shows in this Group</description>
+			<type>textboxscrollup</type>
+			<id>631</id>
+			<posX>60</posX>
+			<posY>667</posY>
+			<width>810</width>
+			<height>365</height>
+			<textcolor>ffffffff</textcolor>
+			<font>font14</font>
+			<label>#TVSeries.Description</label>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

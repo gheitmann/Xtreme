@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <controls>
+    <control>
+      <description>BG Overlay for List View</description>
+      <type>image</type>
+      <id>1</id>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>black.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG Overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Fanart_overlay2.png</texture>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>33</height>
+      <label>#currentmodule - Info</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <visible>!Control.HasFocus(11)+!Control.HasFocus(12)+!Control.HasFocus(13)+!Control.HasFocus(14)+!Control.HasFocus(15)</visible>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>250</posY>
+      <width>1830</width>
+      <align>left</align>
+      <font>font16tc</font>
+      <label>#(L(179)): #GlobalSearch.Music.Details.Title  (#GlobalSearch.Music.Details.Track)</label>
+      <textcolor>ivory</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>80</posX>
+      <posY>430</posY>
+      <width>544</width>
+      <height>481</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="slide" start="-900,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-900,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>album art image</description>
+      <id>7</id>
+      <posX>149</posX>
+      <posY>454</posY>
+      <width>450</width>
+      <height>450</height>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#GlobalSearch.Music.Details.CoverArt</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <animation effect="slide" start="-900,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-900,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>music glass cover</description>
+      <type>image</type>
+      <overlay>yes</overlay>
+      <id>1</id>
+      <posX>80</posX>
+      <posY>430</posY>
+      <width>544</width>
+      <height>481</height>
+      <texture>CDcase2.png</texture>
+      <animation effect="slide" start="-900,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-900,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>20</posX>
+			<posY>310</posY>
+      <width>1950</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label Artist</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>384</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(171),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>965</posX>
+      <posY>382</posY>
+      <label>#GlobalSearch.Music.Details.Artist</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Artist Born</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>428</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(686),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>965</posX>
+      <posY>426</posY>
+        <label>#(iif(eq(#GlobalSearch.Music.Details.ArtistInfo.Born, ''), '-', '#GlobalSearch.Music.Details.ArtistInfo.Born'))</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Artist Years</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>472</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(687),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>965</posX>
+      <posY>470</posY>
+      <label>#(iif(eq(#GlobalSearch.Music.Details.ArtistInfo.YearsActive, ''), '-', '#GlobalSearch.Music.Details.ArtistInfo.YearsActive'))</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Album</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>516</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(170),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>2</id>
+      <posX>965</posX>
+      <posY>514</posY>
+      <label>#GlobalSearch.Music.Details.Album</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Songname</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>560</posY>
+      <width>300</width>
+      <label>#(L(179)):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>3</id>
+      <posX>965</posX>
+      <posY>558</posY>
+      <label>#GlobalSearch.Music.Details.Title</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>label</type>
+      <description>Label Duration</description>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>604</posY>
+      <width>300</width>
+      <label>#(L(180)):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>9</id>
+      <posX>965</posX>
+      <posY>602</posY>
+      <label>#GlobalSearch.Music.Details.Duration</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>label</type>
+      <description>Label Artist Genre</description>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>648</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(174),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>4</id>
+      <posX>965</posX>
+      <posY>646</posY>
+      <label>#GlobalSearch.Music.Details.Genre</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Year</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>692</posY>
+      <label>#(string.rtrim(L(172),':')):</label>
+      <width>300</width>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>5</id>
+      <posX>965</posX>
+      <posY>690</posY>
+      <label>#GlobalSearch.Music.Details.Year</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Filename</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>736</posY>
+      <width>300</width>
+      <label>#(L(863)):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>965</posX>
+      <posY>734</posY>
+      <label>#GlobalSearch.Music.Details.FileName</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <wrapString> | </wrapString>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>label</type>
+      <description>Label Rating</description>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>780</posY>
+      <width>300</width>
+      <label>#(string.rtrim(L(204),':')):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>imagelist</type>
+      <description>-</description>
+      <id>0</id>
+      <posX>965</posX>
+      <posY>786</posY>
+      <width>172</width>
+      <height>33</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <percentage>#GlobalSearch.Music.Details.Rating</percentage>
+      <textureHeight>30</textureHeight>
+      <orientation>horizontal</orientation>
+      <textureWidth>30</textureWidth>
+      <subitems>
+        <subitem>starbad.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>label</type>
+      <description>Label Last played</description>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>824</posY>
+      <label>#(string.rtrim(L(1231),':')):</label>
+      <width>300</width>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>965</posX>
+      <posY>822</posY>
+      <label>#GlobalSearch.Music.Details.DateTimePlayed</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Label Artist Playcount</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>868</posY>
+      <label>Playcount:</label>
+      <width>300</width>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>8</id>
+      <posX>965</posX>
+      <posY>866</posY>
+      <label>#GlobalSearch.Music.Details.TimesPlayed</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Audio Codec</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>912</posY>
+      <width>300</width>
+      <label>#(L(6001)):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>965</posX>
+      <posY>910</posY>
+      <label>#GlobalSearch.Music.Details.Codec</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <wrapString> | </wrapString>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Bit-Rate</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>956</posY>
+      <width>300</width>
+      <label>#(L(990)):</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>965</posX>
+      <posY>954</posY>
+      <label>#GlobalSearch.Music.Details.BitRatebps (#GlobalSearch.Music.Details.BitRateMode), #GlobalSearch.Music.Details.SampleRateFormatted</label>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ff808080</disabledcolor>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <wrapString> | </wrapString>
+      <width>940</width>
+      <font>font13</font>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Dummy</description>
+      <type>button</type>
+      <id>1223</id>
+      <posY>-150</posY>
+      <onup>11</onup>
+      <ondown>11</ondown>
+      <onleft>11</onleft>
+      <onright>11</onright>
+    </control>
+  </controls>
+</window>

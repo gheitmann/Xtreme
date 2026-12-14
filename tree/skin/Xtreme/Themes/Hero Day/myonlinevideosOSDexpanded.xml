@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <!--#################   THIS IS THE EXPANDING OSD BACKGROUND     ##################-->
+    <control>
+      <description>background top</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-11</posX>
+      <posY>435</posY>
+      <width>1927</width>
+      <height>652</height>
+      <texture>OSD_background2b.png</texture>
+      <visible>Control.HasFocus(1237)</visible>
+      <colordiffuse>eeffffff</colordiffuse>
+    </control>
+    <!--###################     HERE ARE THE DISPLAYED OSD DATA    ###################################-->
+    <control>
+      <description>Current Time Info</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>105</posX>
+      <posY>548</posY>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>217</posX>
+      <posY>555</posY>
+      <width>972</width>
+      <height>40</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>TV Progress Bar</description>
+      <type>tvprogress</type>
+      <id>1</id>
+      <posX>237</posX>
+      <posY>563</posY>
+      <width>933</width>
+      <height>30</height>
+      <toptexture>osd_progress_indicator.png</toptexture>
+      <TextureOffsetY>32</TextureOffsetY>
+      <bottomtexture>-</bottomtexture>
+      <texturetick>-</texturetick>
+      <lefttexture>-</lefttexture>
+      <midtexture>-</midtexture>
+      <righttexture>-</righttexture>
+      <logotexture>-</logotexture>
+      <fillbackgroundtexture>-</fillbackgroundtexture>
+      <fillbgxoff>0</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <filltexture1>osd_progress_mid_red.png</filltexture1>
+      <filltexture2>osd_progress_mid2.png</filltexture2>
+      <filltexture3>osd_progress_mid_orange.png</filltexture3>
+      <markertexture>osd_progress_mid_orange.png</markertexture>
+      <fillheight>25</fillheight>
+      <label>#percentage</label><!-- #TV.Record.percent1 -->
+      <label1>#percentage</label1><!-- #TV.Record.percent2 -->
+      <label2>#TV.Record.percent3</label2>
+      <font>font13</font>
+      <textcolor>FF000000</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Current Time Info</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1215</posX>
+      <posY>548</posY>
+      <label>#currentremaining</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>horizontal divider</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>630</posY>
+      <height>4</height>
+      <width>1855</width>
+      <texture>seperator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Plot</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>105</posX>
+      <posY>645</posY>
+      <width>1425</width>
+      <height>303</height>
+      <align>left</align>
+      <label>#Play.Current.Plot</label>
+		  <seperator>_________________________________________________________________________________________________________________________</seperator>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+    </control>
+    <control>
+      <description>Movie Name</description>
+      <id>1</id>
+      <type>fadelabel</type>
+      <width>1255</width>
+      <height>45</height>
+      <posX>105</posX>
+      <posY>465</posY>
+      <align>left</align>
+      <label>#Play.Current.Title</label>
+      <font>font16tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Movie thumb</description>
+      <type>image</type>
+      <id>102</id>
+      <posX>1620</posX>
+      <posY>652</posY>
+      <texture>#Play.Current.Thumb</texture>
+      <height>360</height>
+      <width>240</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>vertical divider</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1410</posX>
+      <posY>457</posY>
+      <height>180</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>110</id>
+      <posX>1852</posX>
+      <posY>465</posY>
+      <label>#time</label>
+      <align>right</align>
+      <font>font16tc</font>
+      <textcolor>ff04445E</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>site Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1432</posX>
+      <posY>487</posY>
+      <height>120</height>
+      <width>120</width>
+      <texture>#Play.Current.OnlineVideos.SiteIcon</texture>
+      <visible>control.hasfocus(1237)</visible>
+    </control>
+  </controls>
+</window>

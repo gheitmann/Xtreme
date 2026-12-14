@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4759</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <import>myonlinevideosOSDexpanded.xml</import>
+    <!--#################   THIS IS THE EXPANDING OSD BACKGROUND     ##################-->
+    <control>
+      <description>background top</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-8</posX>
+      <posY>751</posY>
+      <width>1912</width>
+      <height>325</height>
+      <texture>OSD_background3.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>!Control.HasFocus(1237)</visible>
+    </control>
+    <!--###################     HERE ARE THE DISPLAYED OSD DATA    ###################################-->
+    <control>
+      <description>vertical divider</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1350</posX>
+      <posY>754</posY>
+      <height>319</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>110</id>
+      <posX>1845</posX>
+      <posY>777</posY>
+      <label>#time</label>
+      <align>right</align>
+      <font>font16tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+
+    <control>
+      <description>Subtitles menu image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1477</posX>
+      <posY>792</posY>
+      <width>345</width>
+      <height>286</height>
+      <texture>OSD_subtitles_menu.png</texture>
+      <visible>Control.HasFocus(218)</visible>
+    </control>
+    <control>
+      <description>Video menu image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1477</posX>
+      <posY>792</posY>
+      <width>345</width>
+      <height>286</height>
+      <texture>OSD_video_menu.png</texture>
+      <visible>Control.HasFocus(220)</visible>
+    </control>
+    <control>
+      <description>Audio menu image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1477</posX>
+      <posY>792</posY>
+      <width>345</width>
+      <height>286</height>
+      <texture>OSD_audio_menu.png</texture>
+      <visible>Control.HasFocus(221)</visible>
+    </control>
+
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>104</id>
+      <posX>205</posX>
+      <posY>835</posY>
+      <width>975</width>
+      <height>40</height>
+      <texture>CoverflowScrollbar.png</texture>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>TV Progress Bar</description>
+      <type>tvprogress</type>
+      <id>105</id>
+      <posX>224</posX>
+      <posY>843</posY>
+      <width>937</width>
+      <height>30</height>
+      <toptexture>osd_progress_indicator.png</toptexture>
+      <TextureOffsetY>32</TextureOffsetY>
+      <bottomtexture>-</bottomtexture>
+      <texturetick>-</texturetick>
+      <lefttexture>-</lefttexture>
+      <midtexture>-</midtexture>
+      <righttexture>-</righttexture>
+      <logotexture>-</logotexture>
+      <fillbackgroundtexture>-</fillbackgroundtexture>
+      <fillbgxoff>0</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <filltexture1>osd_progress_mid_red.png</filltexture1>
+      <filltexture2>osd_progress_mid2.png</filltexture2>
+      <filltexture3>osd_progress_mid_orange.png</filltexture3>
+      <markertexture>osd_progress_mid_orange.png</markertexture>
+      <fillheight>25</fillheight>
+      <label>#percentage</label><!-- #TV.Record.percent1 -->
+      <label1>#percentage</label1><!-- #TV.Record.percent2 -->
+      <label2>#TV.Record.percent3</label2>
+      <font>font13</font>
+      <textcolor>FF000000</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>End Time Info</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>1197</posX>
+      <posY>828</posY>
+      <label>#currentremaining</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Start Time Info</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>190</posX>
+      <posY>828</posY>
+      <label>#currentplaytime</label>
+      <align>right</align>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+
+    <control>
+      <description>Pause image</description>
+      <type>image</type>
+      <id>16</id>
+      <posX>597</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.paused</visible>
+      <texture>video-pause.png</texture>
+    </control>
+    <control>
+      <description>2x image</description>
+      <type>image</type>
+      <id>17</id>
+      <posX>780</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.forwarding2x</visible>
+      <texture>video+2x.png</texture>
+    </control>
+    <control>
+      <description>4x image</description>
+      <type>image</type>
+      <id>18</id>
+      <posX>780</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.forwarding4x</visible>
+      <texture>video+4x.png</texture>
+    </control>
+    <control>
+      <description>8x image</description>
+      <type>image</type>
+      <id>19</id>
+      <posX>780</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.forwarding8x</visible>
+      <texture>video+8x.png</texture>
+    </control>
+    <control>
+      <description>16x image</description>
+      <type>image</type>
+      <id>20</id>
+      <posX>780</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.forwarding16x</visible>
+      <texture>video+16x.png</texture>
+    </control>
+    <control>
+      <description>32x image</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>780</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.forwarding32x</visible>
+      <texture>video+32x.png</texture>
+    </control>
+    <control>
+      <description>- 2x image</description>
+      <type>image</type>
+      <id>23</id>
+      <posX>409</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.rewinding2x</visible>
+      <texture>video-2x.png</texture>
+    </control>
+    <control>
+      <description>- 4x image</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>409</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.rewinding4x</visible>
+      <texture>video-4x.png</texture>
+    </control>
+    <control>
+      <description>- 8x image</description>
+      <type>image</type>
+      <id>25</id>
+      <posX>409</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.rewinding8x</visible>
+      <texture>video-8x.png</texture>
+    </control>
+    <control>
+      <description>- 16x image</description>
+      <type>image</type>
+      <id>26</id>
+      <posX>409</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.rewinding16x</visible>
+      <texture>video-16x.png</texture>
+    </control>
+    <control>
+      <description>- 32x image</description>
+      <type>image</type>
+      <id>27</id>
+      <posX>409</posX>
+      <posY>882</posY>
+      <width>184</width>
+      <height>51</height>
+      <visible>!control.hasfocus(1237)+player.rewinding32x</visible>
+      <texture>video-32x.png</texture>
+    </control>
+
+    <control>
+      <description>Movie Name</description>
+      <id>36</id>
+      <type>fadelabel</type>
+      <posX>105</posX>
+      <posY>775</posY>
+      <width>1235</width>
+      <height>60</height>
+      <label>-</label>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <font>font16tc</font>
+      <label>#Play.Current.Title</label>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>horizontal divider</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>15</posX>
+      <posY>937</posY>
+      <height>4</height>
+      <width>1380</width>
+      <texture>seperator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>site Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1537</posX>
+      <posY>829</posY>
+      <height>210</height>
+      <width>240</width>
+      <texture>#Play.Current.OnlineVideos.SiteIcon</texture>
+      <visible>!control.hasfocus(1237)+!Control.HasFocus(218)+!Control.HasFocus(220)+!Control.HasFocus(221)+!control.IsVisible(800)+!control.IsVisible(700)+!control.IsVisible(500)</visible>
+    </control>
+    <import>common.osd.buttons.video.xml</import>
+    <control>
+      <description>Online Videos Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>967</posY>
+      <width>375</width>
+      <height>60</height>
+      <texture>onlinevideos_logo.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+    </control>
+  </controls>
+</window>

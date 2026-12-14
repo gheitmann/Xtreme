@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+    <!-- BEGIN FANART HANDLER CONTROLS -->
+
+		<control>
+			<description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919297</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+			
+		<control>
+			<description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919298</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+
+	 <!--            :: VIDEO/MOVIES ::            -->
+    
+    <control>
+			<description>Movies Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movingpicture.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movingpicture)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+			<description>Movies Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movingpicture.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movingpicture)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Video Selected Fanart Scraper</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movie.scraper.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movie.scraper)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+			<description>Video Selected Fanart Scraper</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movie.scraper.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movie.scraper)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+			<description>Video Selected Fanart User Defined</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movie.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movie.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+    <control>
+			<description>Video Selected Fanart User Defined</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.movie.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.movie.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+	 <!--            :: TVSERIES / PLUGINS ::            -->
+		
+    <control>
+			<description>TVSeries Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.tvseries.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.tvseries)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control> 
+		
+    <control>
+			<description>TVSeries Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.tvseries.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.tvseries)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control> 
+    
+    <control>
+			<description>Plugins Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.plugins.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.plugins.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Plugins Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.plugins.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.plugins.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+	 <!--            :: TV ::            -->
+		
+    <control>
+			<description>TV Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.tv.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.tv.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control> 
+		
+    <control>
+			<description>TV Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.tv.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.tv.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+	 <!--            :: MUSIC ::            -->
+		
+    <control>
+			<description>Music Selected Fanart Scraper</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.music.scraper.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.music.scraper)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Music Selected Fanart Scraper</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.music.scraper.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.music.scraper)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Music Selected Fanart User Defined</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.music.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.music.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Music Selected Fanart User Defined</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.music.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.music.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+	 <!--            :: PICTURES ::            -->
+		
+    <control>
+			<description>Pictures Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.picture.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.picture.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Pictures Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.picture.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.picture.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+
+	 <!--            :: GAMES ::            -->
+		
+    <control>
+			<description>Games Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.games.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.games.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Games Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.games.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.games.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+	 <!--            :: SCORE CENTER ::            -->
+		
+    <control>
+			<description>Score Center Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.scorecenter.userdef.backdrop1.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.scorecenter.userdef)+control.isvisible(91919297)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+    <control>
+			<description>Score Center Selected Fanart</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>#skin.bg.posx</posX>
+      <posY>#skin.bg.posy</posY>
+      <width>#skin.bg.width</width>
+      <height>#skin.bg.height</height>
+      <texture>#fanarthandler.scorecenter.userdef.backdrop2.any</texture>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.FanartHandler,fh.scorecenter.userdef)+control.isvisible(91919298)+[control.isvisible(1001)|control.isvisible(20000)|control.isvisible(110200)]</visible>
+      <animation effect="fade" time="20">visible</animation>
+      <animation effect="fade" time="20" delay="20">hidden</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="102,102" end="107,107" time="14300" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+      <animation effect="slide" start="0,0" end="15,15" time="8400" tween="cubic" easing="inout" condition="string.equals(#skin.CustomMenu.General.BackgroundAnimated,1)" pulse="true">Conditional</animation>
+    </control>
+		
+  </controls>
+</window>

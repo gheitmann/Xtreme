@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>	
+	
+    <control>
+      <description>Background ovelay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <texture>filmstrip_overlay2.png</texture>
+      <visible>facadeview.filmstrip+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Series Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>470</posY>
+      <width>895</width>
+      <font>font16tc</font>
+      <label>#TVSeries.Series.Pretty_Name</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip+control.isvisible(1237)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Season Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>470</posY>
+      <width>895</width>
+      <font>font16tc</font>
+      <label>#TVSeries.Series.Pretty_Name #TVSeries.Season.SeasonLabel</label>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip+control.isvisible(1238)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine1Value</label>
+      <posX>45</posX>
+      <posY>510</posY>
+      <width>895</width>
+      <font>font14b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>550</posY>
+			<width>330</width>
+			<height>33</height>
+			<texture>#TVSeries.Series.FiveStarRatingPath</texture>
+      <visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Series Rating</description>
+			<type>label</type>
+			<label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine44Value</label>
+			<id>0</id>
+			<posX>380</posX>
+			<posY>542</posY>
+			<width>1000</width>
+			<font>font13</font>
+      <textcolor>ff1F1F1F</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>560</posX>
+      <posY>545</posY>
+      <width>1980</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Key:</label>
+      <type>label</type>
+      <posX>705</posX>
+      <posY>557</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine3Value</label>
+      <type>label</type>
+      <posX>940</posX>
+      <posY>555</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Key:</label>
+      <type>label</type>
+      <posX>705</posX>
+      <posY>597</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine5Value</label>
+      <type>label</type>
+      <posX>940</posX>
+      <posY>595</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Key:</label>
+      <type>label</type>
+      <posX>705</posX>
+      <posY>642</posY>
+      <width>400</width>
+      <font>font13b</font>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <label>#TVSeries.Series.DataPanelLine2Value</label>
+      <type>label</type>
+      <posX>705</posX>
+      <posY>672</posY>
+      <textcolor>ff1F1F1F</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-10</posX>
+      <posY>601</posY>
+      <width>680</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <description>TVSeries Episodes Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>600</posY>
+      <width>420</width>
+      <font>font12tc</font>
+      <label>#TVSeries.Translation.Episodes.Label</label>
+      <textcolor>ff06729D</textcolor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-10</posX>
+      <posY>638</posY>
+      <width>680</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine6Value</label>
+      <posX>45</posX>
+      <posY>637</posY>
+      <width>510</width>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine7Value</label>
+      <posX>45</posX>
+      <posY>673</posY>
+      <width>510</width>
+      <font>font12</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1200</posX>
+      <posY>550</posY>
+      <width>710</width>
+      <height>169</height>
+      <textcolor>ff1F1F1F</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.63</lineSpacing>
+      <label>#TVSeries.Series.Summary</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+		
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-40</posX>
+      <posY>720</posY>
+      <width>1980</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>facadeview.filmstrip</visible>
+    </control>
+
+	</controls>
+</window>

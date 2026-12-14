@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1082</height>
+      <texture>black.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Category Logo (Root Site Menu)</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>92</posX>
+      <posY>450</posY>
+      <width>450</width>
+      <height>150</height>
+      <texture>#OnlineVideos.HeaderImage</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+string.equals(#selectedthumb,)+string.equals(#OnlineVideos.state,videos)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Trailers Category Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>100</posX>
+      <posY>325</posY>
+      <width>681</width>
+      <height>682</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Categories\Trailers.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!Control.HasThumb(23)+!string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDB)]</visible>
+    </control>
+    <control>
+      <description>Trailers Category Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>225</posY>
+      <width>681</width>
+      <height>682</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Categories\Trailers.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.HasThumb(23)+!string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDB)]</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>Movie Poster</description>
+      <id>23</id>
+      <posX>140</posX>
+      <posY>287</posY>
+      <height>600</height>
+      <width>600</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <valign>middle</valign>
+      <texture flipY="true" diffuse="Thumb_Mask2.png" mask="video_poster_mask.png">#selectedthumb</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+!string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDB)]</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>80</posX>
+      <posY>272</posY>
+      <width>486</width>
+      <height>634</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+      <visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.HasThumb(23)+!string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDB)]+!string.equals(#selectedthumb,DefaultFolderBig.png)+!string.equals(#selectedthumb,DefaultFolderBackBig.png)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- iTunes Trailers -->
+    <control>
+      <type>image</type>
+      <description>Movie Poster (Details)</description>
+      <id>24</id>
+      <posX>36</posX>
+      <posY>265</posY>
+      <width>425</width>
+      <height>600</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#OnlineVideos.Details.Poster</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Movie Poster Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>36</posX>
+      <posY>265</posY>
+      <width>342</width>
+      <height>265</height>
+      <texture>glassoverlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+Control.HasThumb(24)</visible>
+    </control>
+    <control>
+      <description>Movie Title Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>51</posX>
+      <posY>162</posY>
+      <width>1350</width>
+      <font>font16tc</font>
+      <label>#header.Extension.label</label>
+      <textcolor>ff222222</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Movie Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1350</width>
+      <font>font16tc</font>
+      <label>#header.Extension.label</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>207</posY>
+      <width>1350</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#OnlineVideos.Details.Genres</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>246</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Summary/Actors</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>260</posY>
+      <width>712</width>
+      <height>609</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <label>#OnlineVideos.Details.Synopsis
+	  
+	  #OnlineVideos.Translation.Actors.Label: #OnlineVideos.Details.Actors</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+!string.equals(#OnlineVideos.Details.Synopsis,)+!string.equals(#OnlineVideos.Details.Actors,)</visible>
+    </control>
+    <control>
+      <description>Summary (Only)</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>260</posY>
+      <width>712</width>
+      <height>609</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <label>#OnlineVideos.Details.Synopsis</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+!string.equals(#OnlineVideos.Details.Synopsis,)+string.equals(#OnlineVideos.Details.Actors,)</visible>
+    </control>
+    <control>
+      <description>Actors (Only)</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>260</posY>
+      <width>712</width>
+      <height>609</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <label>#OnlineVideos.Details.Actors</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+string.equals(#OnlineVideos.Details.Synopsis,)+!string.equals(#OnlineVideos.Details.Actors,)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>878</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+      <animation effect="slide" time="100" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="100" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Release Date Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#(L(172))</label>
+      <posX>50</posX>
+      <posY>887</posY>
+      <width>285</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Release Date</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Details.ReleaseDate</label>
+      <posX>350</posX>
+      <posY>885</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Release Date N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>885</posY>
+      <width>300</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+string.equals(#OnlineVideos.Details.ReleaseDate,)</visible>
+    </control>
+
+    <control>
+      <description>Director Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.Directors.Label:</label>
+      <posX>50</posX>
+      <posY>920</posY>
+      <width>285</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Director</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Details.Directors</label>
+      <posX>350</posX>
+      <posY>918</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Director N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>918</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+string.equals(#OnlineVideos.Details.Directors,)</visible>
+    </control>
+
+    <control>
+      <description>Studio Label</description>
+      <type>label</type>
+      <label>#(L(1274))</label>
+      <posX>50</posX>
+      <posY>953</posY>
+      <width>285</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Studio</description>
+      <id>0</id>
+      <type>fadelabel</type>
+      <label>#OnlineVideos.Details.Studio</label>
+      <posX>350</posX>
+      <posY>951</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <description>Studio N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>951</posY>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+string.equals(#OnlineVideos.Details.Studio,)</visible>
+    </control>
+
+    <!-- IMDB Trailers -->
+    <control>
+      <type>image</type>
+      <description>Movie Poster (Details)</description>
+      <id>26</id>
+      <posX>46</posX>
+      <posY>265</posY>
+      <width>385</width>
+      <height>570</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#(iif(neq(#OnlineVideos.Details.Poster,''),#OnlineVideos.Details.Poster,#selectedthumb))</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Movie Poster Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>46</posX>
+      <posY>265</posY>
+      <width>342</width>
+      <height>265</height>
+      <texture>glassoverlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+Control.HasThumb(26)</visible>
+    </control>
+    <control>
+      <description>Movie Title Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>51</posX>
+      <posY>162</posY>
+      <width>1350</width>
+      <font>font16tc</font>
+      <label>#header.Extension.label</label>
+      <textcolor>ff222222</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Movie Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>160</posY>
+      <width>1350</width>
+      <font>font16tc</font>
+      <label>#header.Extension.label</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>207</posY>
+      <width>1350</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#OnlineVideos.Details.Genres</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>246</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>262</posY>
+      <width>712</width>
+      <height>396</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.6</lineSpacing>
+      <label>#OnlineVideos.DetailsItem.Description</label>
+      <scrollStartDelaySec>9</scrollStartDelaySec>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+!string.equals(#OnlineVideos.DetailsItem.Description,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>262</posY>
+      <width>712</width>
+      <height>396</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.6</lineSpacing>
+      <label>#OnlineVideos.Details.Plot</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#selecteditem,..)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>380</posX>
+			<posY>670</posY>
+      <width>820</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Actors</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>675</posY>
+      <width>712</width>
+      <height>162</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.6</lineSpacing>
+      <label>#OnlineVideos.Translation.Actors.Label: #OnlineVideos.Details.Actors</label>
+      <scrollStartDelaySec>4</scrollStartDelaySec>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+!string.equals(#OnlineVideos.Details.Actors,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>845</posY>
+      <width>1200</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Release Date Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#(L(172))</label>
+      <posX>50</posX>
+      <posY>852</posY>
+      <width>285</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Release Date</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Details.ReleaseDate</label>
+      <posX>350</posX>
+      <posY>850</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Release Date N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>850</posY>
+      <width>300</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#OnlineVideos.Details.ReleaseDate,)</visible>
+    </control>
+
+    <control>
+      <description>Director Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.Directors.Label:</label>
+      <posX>50</posX>
+      <posY>892</posY>
+      <width>285</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Director</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Details.Directors</label>
+      <posX>350</posX>
+      <posY>890</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>Director N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>890</posY>
+      <width>300</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#OnlineVideos.Details.Directors,)</visible>
+    </control>
+
+    <control>
+      <description>MPAA Label</description>
+      <type>label</type>
+      <label>MPAA:</label>
+      <posX>50</posX>
+      <posY>932</posY>
+      <width>285</width>
+      <textcolor>khaki</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>MPAA</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#OnlineVideos.Details.Certificate</label>
+      <posX>350</posX>
+      <posY>930</posY>
+      <width>360</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)</visible>
+    </control>
+    <control>
+      <description>MPAA N/A</description>
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>350</posX>
+      <posY>930</posY>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#OnlineVideos.Details.Certificate,)</visible>
+    </control>
+
+    <!-- YouTube Videos -->
+    <!-- List View -->
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>253</posY>
+      <width>210</width>
+      <label>#(L(173))</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>285</posY>
+      <width>340</width>
+      <label>#OnlineVideos.Details.Rating (#OnlineVideos.Details.NumRaters #(string.trim(L(205),':')))</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>335</posY>
+      <width>210</width>
+      <label>#(L(1010)):</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>367</posY>
+      <width>340</width>
+      <label>#OnlineVideos.Details.ViewCount #(L(677))</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)+!string.equals(#OnlineVideos.Details.ViewCount,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>367</posY>
+      <width>210</width>
+      <label>N/A</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.Details.ViewCount,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>417</posY>
+      <width>210</width>
+      <label>#OnlineVideos.Translation.Date.Label:</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>449</posY>
+      <width>340</width>
+      <label>#(iif(eq(#OnlineVideos.aired,''),'N/A','#OnlineVideos.aired'))</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>575</posY>
+      <width>1000</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>facadeview.list+!control.isvisible(51)+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#OnlineVideos.desc,)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>580</posY>
+      <width>880</width>
+      <height>451</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.64</lineSpacing>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)</visible>
+    </control>
+
+    <!-- Thumbnails View -->
+    <control>
+      <id>0</id>
+      <label>#(L(173))</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>235</posY>
+      <width>210</width>
+      <textcolor>khaki</textcolor>
+      <font>font13b</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#OnlineVideos.Details.Rating (#OnlineVideos.Details.NumRaters #(string.trim(L(205),':')))</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>262</posY>
+      <width>340</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control>
+      <label>#(L(1010)):</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>305</posY>
+      <width>210</width>
+      <textcolor>khaki</textcolor>
+      <font>font13b</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#OnlineVideos.Details.ViewCount #(L(677))</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>332</posY>
+      <width>340</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)+!string.equals(#OnlineVideos.Details.ViewCount,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>N/A</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>332</posY>
+      <width>210</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.Details.ViewCount,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#OnlineVideos.Translation.Date.Label:</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>375</posY>
+      <width>210</width>
+      <textcolor>khaki</textcolor>
+      <font>font13b</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.aired,''),'N/A','#OnlineVideos.aired'))</label>
+      <type>label</type>
+      <posX>45</posX>
+      <posY>402</posY>
+      <width>340</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>450</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>460</posY>
+      <width>750</width>
+      <height>559</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)</visible>
+    </control>
+
+    <!-- Generic Site -->
+    <!-- List View -->
+    <control>
+      <description>Category Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>300</posY>
+      <width>450</width>
+      <height>150</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#OnlineVideos.HeaderImage</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+      <visible>facadeview.list+!string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+!string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#OnlineVideos.state,categories)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>movie border</description>
+      <id>1</id>
+      <posX>57</posX>
+      <posY>215</posY>
+			<width>540</width>
+			<height>357</height>
+			<texture flipY="true" diffuse="Thumb_Mask2.png">Settings\LCD_TV.png</texture>
+      <visible>facadeview.list+!string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)+!string.equals(#OnlineVideos.selectedSiteUtil,IMDB)+string.equals(#OnlineVideos.state,videos)+control.hasthumb(88)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Thumbnail</description>
+      <type>image</type>
+      <id>88</id>
+      <posX>62</posX>
+      <posY>221</posY>
+      <height>300</height>
+      <width>528</width>
+      <keepaspectratio>no</keepaspectratio>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#OnlineVideos.state,categories)</visible>
+    </control>
+    <control>
+      <description>Thumbnail</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>202</posX>
+      <posY>200</posY>
+      <height>450</height>
+      <width>528</width>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]+!string.equals(#OnlineVideos.state,videos)+!string.equals(#OnlineVideos.state,categories)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>575</posY>
+      <width>1000</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#OnlineVideos.desc,)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>650</posY>
+      <width>885</width>
+      <height>412</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.65</lineSpacing>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+!string.equals(#OnlineVideos.state,videos)</visible>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>580</posY>
+      <width>885</width>
+      <height>451</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.65</lineSpacing>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)</visible>
+    </control>
+
+    <control>
+      <label>#OnlineVideos.Translation.Airdate.Label:</label>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>270</posY>
+      <width>210</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.aired,''),'N/A',#OnlineVideos.aired))</label>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>300</posY>
+      <width>210</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <label>#OnlineVideos.Translation.Runtime.Label:</label>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>350</posY>
+      <width>210</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.length,''),'N/A',#OnlineVideos.length))</label>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>380</posY>
+      <width>270</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>facadeview.list+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <!-- Thumbnails View -->
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>230</posY>
+      <width>1100</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <label>#OnlineVideos.Translation.Airdate.Label:</label>
+      <type>label</type>
+      <posX>50</posX>
+      <posY>247</posY>
+      <width>210</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.aired,''),'N/A',#OnlineVideos.aired))</label>
+      <type>fadelabel</type>
+      <posX>260</posX>
+      <posY>245</posY>
+      <width>310</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#OnlineVideos.Translation.Runtime.Label:</label>
+      <type>label</type>
+      <posX>50</posX>
+      <posY>292</posY>
+      <width>210</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.length,''),'N/A',#OnlineVideos.length))</label>
+      <type>fadelabel</type>
+      <posX>260</posX>
+      <posY>290</posY>
+      <width>370</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>340</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+string.equals(#OnlineVideos.state,videos)+[!string.equals(#OnlineVideos.aired,)+!string.equals(#OnlineVideos.length,)]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>347</posY>
+      <width>745</width>
+      <height>665</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.66</lineSpacing>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>1025</posY>
+      <width>1100</width>
+      <height>4</height>
+      <texture>seperator2.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Add to Trakt Movie/Show Watch List</description>
+      <type>button</type>
+      <id>97258</id>
+      <label>#Trakt.Translation.AddToWatchList.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>50</posX>
+      <posY>1000</posY>
+      <width>600</width>
+      <height>60</height>
+      <font>font14b</font>
+      <textXOff>0</textXOff>
+      <textYOff>0</textYOff>
+      <textalign>center</textalign>
+      <textvalign>middle</textvalign>
+      <visible>string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,IMDB)|string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)]+plugin.isenabled(Trakt)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>videolist</description>
+      <id>51</id>
+      <posX>1200</posX>
+      <posY>250</posY>
+      <width>682</width>
+      <height>830</height>
+      <font>font14</font>
+      <font2>font10</font2>
+      <textYOff>0</textYOff>
+      <textYOff2>0</textYOff2>
+      <textXOff2>700</textXOff2>
+      <IconYOff>6</IconYOff>
+      <scrollOffset>1</scrollOffset>
+      <onright>51</onright>
+      <onleft>97258</onleft>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <spinPosX>1800</spinPosX>
+      <spinPosY>1035</spinPosY>
+      <spinWidth>46</spinWidth>
+      <spinHeight>38</spinHeight>
+      <dimColor>ffffffff</dimColor>
+      <visible>string.equals(#OnlineVideos.state, details)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

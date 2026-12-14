@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1015</id>
+  <defaultcontrol>6</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define>#header.image:settings_logo.png</define>
+  <define>#header.label: </define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,6,215))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup2:#(iif(#skin.hyde.topbar,2,280))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onleft:#(iif(#skin.NaviDock.hyde,6,99000))</define>
+  <controls>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.settings.layout.normal.xml</include>
+    <include condition="#(neq(#skin.layout,'Standard'))">common.settings.layout.fanart.xml</include>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1081</height>
+      <animation effect="fade" time="850">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 1</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>backgroundthumbsview.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Overlay 2</description>
+      <id>0</id>
+      <type>image</type>
+      <posx>0</posx>
+      <posy>0</posy>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Fanart_overlay2.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="fade" time="70">visible</animation>
+      <animation effect="fade" time="70" delay="300">hidden</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Settings is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Settings is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <control>
+      <type>label</type>
+      <description>Topbar label normal layout</description>
+      <id>0</id>
+      <posX>172</posX>
+      <posY>33</posY>
+      <width>370</width>
+      <height>30</height>
+      <font>font12</font>
+      <align>center</align>
+      <label>#currentmodule</label>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Topbar label fanart layout</description>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>33</posY>
+      <width>370</width>
+      <height>30</height>
+      <font>font12</font>
+      <align>center</align>
+      <label>#currentmodule</label>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <!--Slideshow transition group-->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>120</posX>
+      <posY>150</posY>
+      <width>720</width>
+      <height>375</height>
+      <texture>OSD_background2.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Slideshow transition label</description>
+      <type>label</type>
+      <id>100</id>
+      <posX>150</posX>
+      <posY>177</posY>
+      <width>667</width>
+      <height>30</height>
+      <label>300183</label>
+      <font>font14tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Ken Buns transitions</description>
+      <type>checkbutton</type>
+      <id>6</id>
+      <posX>158</posX>
+      <posY>240</posY>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <label>13008</label>
+      <font>font14b</font>
+      <width>675</width>
+      <onup>#Skin.Navi.Onup</onup>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',6))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>X-fade transitions</description>
+      <type>checkbutton</type>
+      <id>5</id>
+      <posX>158</posX>
+      <posY>315</posY>
+      <onright>3</onright>
+      <label>13010</label>
+      <font>font14b</font>
+      <width>675</width>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',5))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Random transitions</description>
+      <type>checkbutton</type>
+      <id>7</id>
+      <posX>158</posX>
+      <posY>390</posY>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',7))</onfocus>
+      <onright>4</onright>
+      <label>13009</label>
+      <font>font14b</font>
+      <width>675</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--View settings group-->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>120</posX>
+      <posY>525</posY>
+      <width>720</width>
+      <height>375</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">OSD_background2.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>View settings</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>150</posX>
+      <posY>555</posY>
+      <width>667</width>
+      <height>30</height>
+      <label>300188</label>
+      <font>font14tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Group by day</description>
+      <type>checkbutton</type>
+      <id>43</id>
+      <posX>158</posX>
+      <posY>630</posY>
+      <label>300189</label>
+      <font>font13b</font>
+      <onup>7</onup>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',43))</onfocus>
+      <onright>41</onright>
+      <width>675</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Enable playing videos</description>
+      <type>checkbutton</type>
+      <id>44</id>
+      <posX>158</posX>
+      <posY>705</posY>
+      <label>300190</label>
+      <font>font13b</font>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',44))</onfocus>
+      <onright>41</onright>
+      <width>675</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Play videos in slideshow</description>
+      <type>checkbutton</type>
+      <id>45</id>
+      <posX>158</posX>
+      <posY>780</posY>
+      <label>300191</label>
+      <font>font13b</font>
+      <onleft>#Skin.Navi.Onleft</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',45))</onfocus>
+      <onright>42</onright>
+      <ondown>2</ondown>
+      <onup>44</onup>
+      <width>675</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>26</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--Slideshow Settings group-->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>840</posX>
+      <posY>150</posY>
+      <height>480</height>
+      <width>930</width>
+      <texture>OSD_background2.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Slideshow settings</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>870</posX>
+      <posY>177</posY>
+      <width>870</width>
+      <height>30</height>
+      <label>300187</label>
+      <font>font14tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Speed label</description>
+      <type>label</type>
+      <id>100</id>
+      <posX>915</posX>
+      <posY>240</posY>
+      <label>224</label>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Speed select</description>
+      <type>spincontrol</type>
+      <id>2</id>
+      <posX>1630</posX>
+      <posY>247</posY>
+      <width>50</width>
+      <height>40</height>
+      <font>font13</font>
+      <align>right</align>
+      <onleft>6</onleft>
+      <onright>6</onright>
+      <ondown>3</ondown>
+      <onup>#Skin.Navi.Onup2</onup>
+      <buddycontrolid>100</buddycontrolid>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Transition time label</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>915</posX>
+      <posY>300</posY>
+      <label>225</label>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Transition time select</description>
+      <type>spincontrol</type>
+      <id>3</id>
+      <posX>1630</posX>
+      <posY>307</posY>
+      <width>50</width>
+      <height>40</height>
+      <font>font13</font>
+      <align>right</align>
+      <onleft>5</onleft>
+      <onright>5</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <buddycontrolid>101</buddycontrolid>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>ken burns speed label</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>915</posX>
+      <posY>360</posY>
+      <label>13011</label>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>ken burns speed select</description>
+      <type>spincontrol</type>
+      <id>4</id>
+      <posX>1630</posX>
+      <posY>367</posY>
+      <width>50</width>
+      <height>40</height>
+      <font>font13</font>
+      <align>right</align>
+      <onleft>7</onleft>
+      <onright>7</onright>
+      <onup>3</onup>
+      <ondown>8</ondown>
+      <buddycontrolid>102</buddycontrolid>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Repeat/loop slideshows</description>
+      <type>checkbutton</type>
+      <id>8</id>
+      <posX>900</posX>
+      <posY>420</posY>
+      <width>870</width>
+      <onup>4</onup>
+      <ondown>9</ondown>
+      <label>6020</label>
+      <font>font13b</font>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>50</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Auto shuffle slideshow</description>
+      <type>checkbutton</type>
+      <id>9</id>
+      <posX>900</posX>
+      <posY>495</posY>
+      <width>870</width>
+      <onup>8</onup>
+      <label>6021</label>
+      <font>font13b</font>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>50</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--Rotation settings group-->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>840</posX>
+      <posY>615</posY>
+      <height>285</height>
+      <width>930</width>
+      <texture flipY="true" diffuse="Thumb_Mask.png">OSD_background3.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Rotation settings</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>870</posX>
+      <posY>645</posY>
+      <width>870</width>
+      <height>30</height>
+      <label>300184</label>
+      <font>font14tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>EXIF rotation</description>
+      <type>checkbutton</type>
+      <id>41</id>
+      <posX>900</posX>
+      <posY>705</posY>
+      <label>300185</label>
+      <font>font13b</font>
+      <onleft>44</onleft>
+      <onright>41</onright>
+      <width>870</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>50</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Picasa.ini rotation</description>
+      <type>checkbutton</type>
+      <id>42</id>
+      <posX>900</posX>
+      <posY>780</posY>
+      <label>300186</label>
+      <font>font13b</font>
+      <onleft>45</onleft>
+      <onright>42</onright>
+      <ondown>6</ondown>
+      <onup>41</onup>
+      <width>870</width>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>50</markXOff>
+      <markYOff>0</markYOff>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.settings.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.left.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.left.xml</include>
+
+  </controls>
+</window>

@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+			<visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image 2</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Current User</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>172</posX>
+      <posY>4</posY>
+      <width>360</width>
+      <height>36</height>
+      <font>font13</font>
+      <label>#Trakt.WatchList.CurrentUser</label>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <visible>!Control.HasFocus(2)+!Control.HasFocus(8)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		<control>
+      <description>Current View</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>172</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <font>font12</font>
+      <label>#Trakt.Translation.WatchListEpisodes.Label</label>
+      <align>center</align>
+      <visible>!Control.HasFocus(2)+!Control.HasFocus(8)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+		
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#Trakt.Items</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1890</posX>
+      <posY>325</posY>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+			<visible>facadeview.list|facadeview.smallicons|facadeview.largeicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label filmstrip view</description>
+      <type>label</type>
+      <label>#Trakt.Items</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1890</posX>
+      <posY>1020</posY>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+			<visible>facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="Slide" end="1200,0" time="450" condition="facadeview.list">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.smallicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.largeicons">WindowClose</animation>
+      <animation effect="Slide" end="0,1200" time="450" condition="facadeview.filmstrip">WindowClose</animation>
+      <control>
+				<type>facadeview</type>
+				<id>50</id>
+				<animation effect="fade" time="250" delay="0">WindowClose</animation>
+				<control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>990</posX>
+          <posY>450</posY>
+          <height>640</height>
+          <width>930</width>
+          <onup>#Skin.Navi.Onup</onup>
+          <onleft>2</onleft>
+					<onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <scrollOffset>1</scrollOffset>
+          <itemWidth>85</itemWidth>
+          <itemHeight>48</itemHeight>
+          <IconXOff>18</IconXOff>
+          <IconYOff>6</IconYOff>
+          <textXOff>37</textXOff>
+          <textYOff>0</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>0</textYOff2>
+          <textXOff3>112</textXOff3>
+          <textYOff3>15</textYOff3>
+          <font>font14</font>
+          <font2>font10</font2>
+          <font3>font12</font3>
+          <textcolor2>fff0e68c</textcolor2>
+          <keepaspectratio>yes</keepaspectratio>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1021</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+          <spinCanFocus>no</spinCanFocus>
+          <dimColor>ffffffff</dimColor>
+        </control>
+				<control>
+					<visible>control.isvisible(50)</visible>
+					<description>Filmstrip</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<onup>#Skin.Navi.Onup</onup>
+					<onleft>2</onleft>
+					<onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>45</posX>
+          <posY>705</posY>
+          <width>1920</width>
+          <height>330</height>
+          <scrollOffset>4</scrollOffset>
+          <thumbWidth>345</thumbWidth>
+          <thumbHeight>193</thumbHeight>
+          <thumbPosX>6</thumbPosX>
+          <thumbPosY>6</thumbPosY>
+          <itemWidth>367</itemWidth>
+          <itemHeight>277</itemHeight>
+          <textureWidth>363</textureWidth>
+          <textureHeight>213</textureHeight>
+          <thumbPosX>10</thumbPosX>
+          <thumbPosY>10</thumbPosY>
+          <thumbs flipY="true" diffuse="Thumb_Mask2.png"/>
+					<InfoImage>
+					</InfoImage>
+					<imageFolder>mayacdborder2.png</imageFolder>
+					<imageFolderFocus>mayacdborder2_focus.png</imageFolderFocus>
+					<frame>-</frame>
+					<frameFocus>-</frameFocus>
+					<showFrame>no</showFrame>
+					<showFolder>yes</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>
+					<thumbAnimation effect="zoom" start="100,100" end="125,125" tween="quadratic" time="0">focus</thumbAnimation>
+					<!-- Spin Controls -->
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinPosX>877</spinPosX>
+          <spinPosY>1027</spinPosY>
+					<spinAlign>center</spinAlign>
+					<spinColor>ffFFFFFF</spinColor>
+				</control>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<onup>#Skin.Navi.Onup</onup>
+					<onleft>2</onleft>
+					<onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <posX>790</posX>
+          <posY>390</posY>
+          <width>1245</width>
+          <height>660</height>
+					<scrollOffset>0</scrollOffset>
+          <itemWidth>222</itemWidth>
+          <itemHeight>148</itemHeight>
+          <textureWidth>216</textureWidth>
+          <textureHeight>132</textureHeight>
+          <thumbWidth>210</thumbWidth>
+          <thumbHeight>130</thumbHeight>
+          <thumbPosX>5</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <!-- Large Icons -->
+          <itemWidthBig>375</itemWidthBig>
+          <itemHeightBig>210</itemHeightBig>
+          <textureWidthBig>340</textureWidthBig>
+          <textureHeightBig>190</textureHeightBig>
+          <thumbWidthBig>331</thumbWidthBig>
+          <thumbHeightBig>185</thumbHeightBig>
+          <thumbPosXBig>10</thumbPosXBig>
+          <thumbPosYBig>5</thumbPosYBig>
+          <zoomXPixels>15</zoomXPixels>
+          <zoomYPixels>12</zoomYPixels>
+					<hideUnfocusTexture>yes</hideUnfocusTexture>
+					<renderFocusText>no</renderFocusText>
+					<renderUnfocusText>no</renderUnfocusText>
+					<showFrame>true</showFrame>
+					<thumbZoom>yes</thumbZoom>
+					<enableFocusZoom>no</enableFocusZoom>
+					<keepaspectratio>no</keepaspectratio>
+					<unfocusedAlpha>255</unfocusedAlpha>
+					<textureMask>Videothumbmask.png</textureMask>
+          <frameNoFocus>mayacdborder2.png</frameNoFocus>
+          <frameFocus>mayacdborder2_focus.png</frameFocus>
+          <font>font13</font>
+					<imageFolder>-</imageFolder>
+					<imageFolderFocus>-</imageFolderFocus>
+					<dimColor>ffffffff</dimColor>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1021</spinPosY>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinCanFocus>no</spinCanFocus>
+					<keepaspectratio>yes</keepaspectratio>
+				</control>
+			</control>
+		</control>
+    
+		<!-- Episode List Layout -->
+		<control>
+			<description>Episode Thumb TV Backgroung</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>37</posX>
+			<posY>360</posY>
+			<width>540</width>
+			<height>357</height>
+			<keepaspectratio>no</keepaspectratio>
+			<zoom>yes</zoom>
+			<visible>facadeview.list</visible>
+			<texture flipY="true" diffuse="diffusemirrorwide.png">LCD_TV3.png</texture>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+      <description>Big Episode Thumb</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>42</posX>
+      <posY>366</posY>
+      <height>300</height>
+      <width>531</width>
+      <keepaspectratio>no</keepaspectratio>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list</visible>
+    </control>
+    
+    <control>
+      <description>Episode Plot</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>45</posX>
+      <posY>735</posY>
+      <width>930</width>
+      <height>341</height>
+      <label>#Trakt.Episode.Overview</label>
+      <font>font14</font>
+      <lineSpacing>0.66</lineSpacing>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Episode.Overview,)</visible>
+    </control>
+
+    <control>
+      <description>Series Name</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>600</posX>
+      <posY>322</posY>
+      <width>1185</width>
+      <font>font14tc</font>
+      <label>#Trakt.Show.Title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>!string.equals(#Trakt.Show.Title,)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#Trakt.Translation.Season.Label #Trakt.Episode.Season</label>
+      <id>0</id>
+      <posX>600</posX>
+      <posY>360</posY>
+      <width>442</width>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Episode.Season,)</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <label>#Trakt.Episode.Title</label>
+      <id>0</id>
+      <posX>600</posX>
+      <posY>395</posY>
+      <width>1305</width>
+      <height>20</height>
+      <font>font16tc</font>
+      <lineSpacing>0.9</lineSpacing>
+      <textcolor>ffffffff</textcolor>
+			<spinPosX>4000</spinPosX>
+      <spinPosY>4000</spinPosY>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Episode.Title,)</visible>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>530</posX>
+			<posY>445</posY>
+      <width>480</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>0</id>
+      <label>#Trakt.Translation.Network.Label</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>450</posY>
+      <width>225</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.Network,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#Trakt.Show.Network</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>477</posY>
+      <width>250</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.Network,)</visible>
+    </control>
+
+    <control>
+      <label>#Trakt.Translation.AirDay.Label</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>519</posY>
+      <width>225</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.AirDay,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#Trakt.Show.AirDay</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>546</posY>
+      <width>250</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.AirDay,)</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <label>#Trakt.Translation.AirTime.Label</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>587</posY>
+      <width>225</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.AirTime,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#Trakt.Show.AirTime</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>614</posY>
+      <width>270</width>
+      <width>250</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.AirTime,)</visible>
+    </control>
+    
+    <control>
+      <label>#Trakt.Translation.Certification.Label</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>654</posY>
+      <width>225</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.Certification,)</visible>
+    </control>
+    <control>
+      <id>10005</id>
+      <label>#Trakt.Show.Certification</label>
+      <type>label</type>
+      <posX>600</posX>
+      <posY>681</posY>
+      <width>270</width>
+      <width>250</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+			<visible>facadeview.list+!string.equals(#Trakt.Show.Certification,)</visible>
+    </control>
+		
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-80</posX>
+			<posY>725</posY>
+      <width>1000</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>facadeview.list</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <!-- Thumbnails -->
+    <control>
+      <description>Episode Title</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>30</posX>
+      <posY>323</posY>
+      <width>1680</width>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <label>#selecteditem</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Show.Title,)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>375</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Overview</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>380</posY>
+      <width>740</width>
+      <height>470</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>font14</font>
+      <lineSpacing>0.68</lineSpacing>
+      <label>#Trakt.Episode.Overview</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.Overview,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+			<posX>-40</posX>
+			<posY>857</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Network Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Translation.Network.Label</label>
+      <posX>30</posX>
+      <posY>862</posY>
+      <width>420</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.Season,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Network</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Show.Network</label>
+      <posX>480</posX>
+      <posY>860</posY>
+      <width>300</width>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.Season,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Certification Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Translation.Certification.Label</label>
+      <posX>30</posX>
+      <posY>902</posY>
+      <width>420</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.Certification,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Certification</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Show.Certification</label>
+      <posX>480</posX>
+      <posY>900</posY>
+      <width>300</width>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.Season,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+      <label>#Trakt.Translation.AirDay.Label</label>
+      <type>label</type>
+      <posX>30</posX>
+      <posY>942</posY>
+      <width>420</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Show.AirDay,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#Trakt.Show.AirDay</label>
+      <type>label</type>
+      <posX>480</posX>
+      <posY>940</posY>
+      <width>300</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Show.AirDay,)</visible>
+    </control>
+
+    <control>
+      <id>0</id>
+      <label>#Trakt.Translation.AirTime.Label</label>
+      <type>label</type>
+      <posX>30</posX>
+      <posY>982</posY>
+      <width>420</width>
+			<font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Show.AirTime,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <label>#Trakt.Show.AirTime</label>
+      <type>label</type>
+      <posX>480</posX>
+      <posY>980</posY>
+      <width>300</width>
+			<font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Show.AirTime,)</visible>
+    </control>
+    
+    <control>
+      <description>First Aired Label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.FirstAired.Label</label>
+      <posX>30</posX>
+      <posY>1022</posY>
+      <width>420</width>
+      <font>font13b</font>
+      <textcolor>khaki</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.FirstAired,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>First Aired</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#Trakt.Episode.FirstAired</label>
+      <posX>480</posX>
+      <posY>1020</posY>
+      <font>font13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)+!string.equals(#Trakt.Episode.FirstAired,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+
+    <!-- Filmstrip -->
+    <control>
+      <description>Episode Title</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>970</posY>
+      <width>1920</width>
+      <align>center</align>
+      <font>font16tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <label>#selecteditem</label>
+      <visible>facadeview.filmstrip+control.isvisible(50)+!string.equals(#Trakt.Show.Title,)</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>FirstAired</description>
+      <type>label</type>
+      <label>#Trakt.Episode.FirstAired</label>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1005</posY>
+      <width>1920</width>
+      <align>center</align>
+      <font>font14b</font>
+      <textcolor>khaki</textcolor>
+      <visible>facadeview.filmstrip+control.isvisible(50)+!string.equals(#Trakt.Episode.FirstAired,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

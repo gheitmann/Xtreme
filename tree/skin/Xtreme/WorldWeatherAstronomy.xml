@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <defaultcontrol>0</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <!-- *** Starry Sky *** -->
+    <control>
+      <description>TV Frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>90</posX>
+      <posY>3</posY>
+      <width>1725</width>
+      <height>1057</height>
+      <texture>WWImages_background.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+    <control>
+      <description>View static label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>90</posX>
+      <posY>918</posY>
+      <width>1725</width>
+      <label>#WorldWeather.TranslationZodiac  -  #WorldWeather.TranslationStarrySky</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+    <control>
+      <description>Black frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>180</posY>
+      <width>1360</width>
+      <height>723</height>
+      <texture>video_poster_square_mask.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+    <control>
+      <description>Starry sky image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>892</posX>
+      <posY>180</posY>
+      <height>705</height>
+      <width>742</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <valign>middle</valign>
+      <texture>#WorldWeather.ImageStarrySky</texture>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Zodiac image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>199</posY>
+      <width>615</width>
+      <height>615</height>
+      <texture>#WorldWeather.ImageZodiac</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+    </control>
+    <control>
+      <description>Zodiac Today sky image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>445</posX>
+      <posY>370</posY>
+      <width>277</width>
+      <height>277</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <align>center</align>
+      <texture>#WorldWeather.TodayZodiacImage</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+    </control>
+    <control>
+      <description>Zodiac Today label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>840</posY>
+      <width>615</width>
+      <height>22</height>
+      <align>center</align>
+      <label>#WorldWeather.TodayZodiac</label>
+      <font>font12tc</font>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+    </control>
+    <control>
+      <description>current weather icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>558</posX>
+      <posY>120</posY>
+      <width>70</width>
+      <height>67</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Condition Label</description>
+      <type>label</type>
+      <id>22</id>
+      <posX>633</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.TodayCondition, #WorldWeather.TodayTemperature</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1066</posX>
+      <posY>127</posY>
+      <width>45</width>
+      <height>45</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase Label</description>
+      <type>label</type>
+      <id>22</id>
+      <posX>1126</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Glass frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>643</posX>
+      <posY>180</posY>
+      <width>990</width>
+      <height>714</height>
+      <texture>WW_Square_Glass.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+  </controls>
+</window>

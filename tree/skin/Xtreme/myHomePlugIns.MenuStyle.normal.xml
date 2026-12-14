@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>Backdrop</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <posX>555</posX>
+      <posY>120</posY>
+      <width>1350</width>
+      <height>840</height>
+      <imagepath>plugins_menu</imagepath>
+      <timeperimage>10000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>false</randomize>
+      <visible>yes</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" start="1,1" end="100,100" center="1,432" time="300" delay="100">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="1,1" center="1,432" time="300" delay="100">WindowClose</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Menu</description>
+      <type>menu</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="1,1" end="100,100" center="1,432" time="300" delay="100">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="1,1" center="1,432" time="300" delay="100">WindowClose</animation>
+      <id>50</id>
+      <posX>-15</posX>
+      <posY>150</posY>
+      <width>570</width>
+      <textcolor>ffffffff</textcolor>
+      <textColorNoFocus>ff696969</textColorNoFocus>
+      <textAlign>left</textAlign>
+      <dimColor>80ffffff</dimColor>
+      <scrollOffset>2</scrollOffset>
+      <buttonTextXOff>30</buttonTextXOff>
+      <buttonTextYOff>52</buttonTextYOff>
+      <buttonOffset>37</buttonOffset>
+      <buttonFont>font16tc</buttonFont>
+      <buttonHeight>150</buttonHeight>
+      <spaceBetweenButtons>0</spaceBetweenButtons>
+      <numberOfButtons>5</numberOfButtons>
+      <textureButtonFocus>button_empty.png</textureButtonFocus>
+      <textureButtonNoFocus>buttonNF_empty.png</textureButtonNoFocus>
+      <colordiffuse>ffffffff</colordiffuse>
+      <hoverX>525</hoverX>
+      <hoverY>120</hoverY>
+      <hoverWidth>1380</hoverWidth>
+      <hoverHeight>840</hoverHeight>
+      <hoverKeepAspectratio>no</hoverKeepAspectratio>
+      <scrollTime>120</scrollTime>
+      <scrollTimeMin>60</scrollTimeMin>
+      <textureBackground>-</textureBackground>
+      <onright>#Skin.Navi.Onright</onright>
+      <onleft>50</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+    </control>
+  </controls>
+</window>

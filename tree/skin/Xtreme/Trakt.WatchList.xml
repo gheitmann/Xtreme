@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87267</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define>#header.image:trakt_logo.png</define>
+  <define>#header.label: </define>
+  <define>#currentmodule:#Trakt.Translation.WatchList.Label</define>
+  <define>#selecteditem:#highlightedbutton</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onleft:9995</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,50,215))</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1081</height>
+    </control>
+    <control>
+      <description>Background Loading</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#selecteditem</label>
+      <font>font12</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>22</posX>
+      <posY>36</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>#selecteditem</label>
+      <font>font12</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <visible>!string.equals(#skin.layout,Standard)</visible>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Gold frame</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>547</posX>
+      <posY>157</posY>
+      <width>1365</width>
+      <height>855</height>
+      <texture>frame-gold.png</texture>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>General Background</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>577</posX>
+      <posY>187</posY>
+      <width>1305</width>
+      <height>795</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">hover_trakt.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Background overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1083</height>
+      <texture>Basichome_overlay.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+			<description>Overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>70</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>Fanart_overlay2.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>string.equals(#skin.currenttheme,Hero Day)</visible>
+			<animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <control>
+      <description>Button Panel BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>150</posY>
+      <width>1200</width>
+      <height>840</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">panel2b.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>267</posY>
+      <width>585</width>
+      <height>37</height>
+      <texture>Xtreme_Logo3.png</texture>
+      <align>center</align>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <import>Trakt.Common.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <posX>660</posX>
+      <posY>342</posY>
+      <width>480</width>
+      <height>568</height>
+      <layout>StackLayout(Vertical)</layout>
+      <control>
+        <type>button</type>
+        <description>Watch List Movies</description>
+        <id>2</id>
+        <label>#Trakt.Translation.WatchListMovies.Label</label>
+				<hyperlink>87270</hyperlink>
+        <onup>#Skin.Navi.Onup</onup>
+        <ondown>3</ondown>
+        <width>480</width>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Watch List Shows</description>
+        <type>button</type>
+        <id>3</id>
+        <label>#Trakt.Translation.WatchListShows.Label</label>
+				<hyperlink>87268</hyperlink>
+        <width>480</width>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>Watch List Episodes</description>
+        <type>button</type>
+        <id>4</id>
+        <label>#Trakt.Translation.WatchListEpisodes.Label</label>
+				<hyperlink>87269</hyperlink>
+        <width>480</width>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>3</onup>
+        <ondown>2</ondown>
+        <animation effect="zoom" start="100,100" end="102,102" time="50">focus</animation>
+        <animation effect="zoom" start="102,102" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <import>common.overlays.main.xml</import>
+  </controls>
+</window>

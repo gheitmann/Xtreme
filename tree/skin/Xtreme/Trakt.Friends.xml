@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87260</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define>#Fanart.1:#Trakt.Friends.Fanart.1</define>
+  <define>#Fanart.2:#Trakt.Friends.Fanart.2</define>
+  <define>#header.image:trakt_logo.png</define>
+  <define>#header.label: </define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,50,215))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onright:#(iif(#skin.NaviDock.hyde,50,99000))</define>
+  <controls>
+		
+		<control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5.jpg</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+			<animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+		<control>
+      <id>1</id>
+      <description>Default Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>hover_trakt.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Trakt is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Trakt is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(87258,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+		<import>Trakt.Common.Fanart.xml</import>
+    <include condition="#(eq(#skin.fanart.layout,'True'))">Trakt.Friends.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">Trakt.Friends.layout.normal.xml</include>
+		
+    <include condition="#(eq(#skin.fanart.layout,'True'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">common.window.xml</include>
+    <include condition="#(and(eq(#skin.fanart.layout,'False'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.fanart.layout,'False')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
+
+		<control>
+      <description>Avatar</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>457</posY>
+      <height>225</height>
+      <width>225</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+		
+		<control>
+      <description>Join Date</description>
+      <id>0</id>
+      <label>#Trakt.Translation.JoinDate.Label</label>
+      <type>label</type>
+      <posX>60</posX>
+      <posY>687</posY>
+      <width>255</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.JoinDate,)+!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+    <control>
+      <description>Join Date Value</description>
+      <id>12001</id>
+      <label>#Trakt.User.JoinDate</label>
+      <type>label</type>
+      <posX>337</posX>
+      <posY>688</posY>
+      <width>600</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control> 
+		
+		<control>
+      <description>Gender</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Gender.Label</label>
+      <type>label</type>
+      <posX>60</posX>
+      <posY>724</posY>
+      <width>255</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Gender,)+!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+    <control>
+      <description>Gender Value</description>
+      <id>12001</id>
+      <label>#Trakt.User.Gender</label>
+      <type>label</type>
+      <posX>337</posX>
+      <posY>726</posY>
+      <width>600</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control> 
+		
+		<control>
+      <description>Location</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Location.Label</label>
+      <type>label</type>
+      <posX>60</posX>
+      <posY>762</posY>
+      <width>255</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Location,)+!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+    <control>
+      <description>Location Value</description>
+      <id>12001</id>
+      <label>#Trakt.User.Location</label>
+      <type>label</type>
+      <posX>337</posX>
+      <posY>763</posY>
+      <width>600</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+		
+		<control>
+      <description>Protected</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Protected.Label</label>
+      <type>label</type>
+      <posX>60</posX>
+      <posY>799</posY>
+      <width>255</width>
+      <textcolor>khaki</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Protected,)+!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+    <control>
+      <description>Protected Value</description>
+      <id>12001</id>
+      <label>#Trakt.User.Protected</label>
+      <type>label</type>
+      <posX>337</posX>
+      <posY>801</posY>
+      <width>600</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>font12</font>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+		
+    <control>
+      <description>User About</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>855</posY>
+      <width>900</width>
+      <height>210</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <font>font13</font>
+      <label>#Trakt.User.About</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+			<visible>!string.equals(#Trakt.User.About,)+!string.equals(#Trakt.User.About,N/A)+!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+    </control>
+    
+    <!--include condition="#(eq(#skin.fanart.layout,'True'))">TVSeries.overlay.fanart.xml</include>
+    <include condition="#(eq(#skin.fanart.layout,'False'))">TVSeries.overlay.xml</include-->
+    <include condition="#(eq(#skin.layout,'Standard'))">TVSeries.overlay.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">TVSeries.overlay.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">Trakt.common.overlays.simple.xml</include>
+		
+  </controls>
+</window>

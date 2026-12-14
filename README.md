@@ -1,0 +1,60 @@
+# Xtreme for MediaPortal 1.39
+
+Unofficial port of the **Xtreme** skin (upstream 1.9.0.0 by *Gianni aka Marduk65*,
+1920x1080) to MediaPortal 1.39, x86 and x64. Xtreme is a dark blue/gold skin with
+fanart home layouts, themes and its own menu editor.
+
+## Status
+
+| Item | Value |
+|---|---|
+| Version | 1.9.1 (port) |
+| Package | `Xtreme-1.9.1-MP139.mpe1`, 100.7 MB, 4,734 files |
+| Resolution | 1920x1080 layout, all 3,219 images <= 1920x1080 |
+| Architecture | AnyCPU (one package for x86 and x64; one helper plugin is x86 only) |
+| Verified in | MediaPortal 1.39 x86 and x64 (`Skin is Xtreme using theme Skin default`) |
+
+## What the port changes
+
+- **Fonts:** the skin referenced three sizes it never defined - `font28tc` (6 uses),
+  `font48` and `font52` (1 each). They are now defined in `fonts.xml`, modelled on
+  `font24tc`/`font72` with the right height. `#labelFont`/`#selectedFont` are skin
+  properties, `-` is the "no font" convention - no action needed.
+- **Includes:**
+  - `common.settings.xml` was missing: taken from the MediaPortal 1.39 skins
+    together with the two textures it needs (`panel_settings_main.png`,
+    `icon_settings.png`).
+  - `xxp.nstd.xml` was imported by three windows but never shipped upstream:
+    added as an empty placeholder so the import resolves.
+  - `common.time.eXtPack.xml` was included by 302 windows (only when the small
+    analogue clock is switched on) and never existed: the dead includes are removed
+    (302 lines in 302 files) - this was the `SKIN: Missing ...` error in the log.
+- **Translations:** `SkinTranslations.dll` looks for `Translations\en.xml`; the
+  package only shipped `en-US.xml`. `en.xml` is now provided.
+- **Packaging:** the eight bundled legacy installers (`MPInfoService`,
+  `FanartHandler`, `LatestMediaHandler`, `Moving Pictures`, `MP-TVSeries`,
+  `WorldWeather`, `WorldWeatherLite`) are **not shipped** any more - they would
+  install outdated versions over a 1.39 installation.
+- **Plugins and tools:** `SkinInfo.dll` (AnyCPU) and `SkinTranslations.dll`
+  (AnyCPU) stay. `XtremeMenuEditor.dll` is x86-only (32BITREQUIRED) - the editor
+  menu entry works in the x86 client, the standalone `XtremeMenuEditor.exe` works
+  on both. Fonts `XtremeBody.ttf`/`XtremeTitleCaps.ttf`, config files, splash
+  screens and `Xtreme_Menu_Editor.reg` are shipped as upstream.
+
+## Install
+
+MediaPortal Configuration -> Extensions -> **File -> Install package** ->
+`Xtreme-1.9.1-MP139.mpe1`, then select *Xtreme* in the skin section.
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Static audit against 1.39 | 0 parse errors, 0 missing includes, 0 images > 1920 px, no undefined fonts |
+| x64 client | `Main: Skin is Xtreme using theme Skin default`, Basic Home complete, 0 `SKIN: Missing` lines |
+| x86 client | same result |
+| Known warnings | `musicOverlay.xml` missing control ids (plugin overlay), `waitcursor` font (other plugin) |
+
+Credits: Xtreme skin by **Gianni aka Marduk65**; 1.39 port, fixes and packaging by
+gheitmann. MediaPortal is a trademark of its respective owners; not affiliated
+with the MediaPortal team.

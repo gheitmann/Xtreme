@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+	<controls>
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>2</defaultcontrol>
+			<onexit>50</onexit>
+			<buttonX>0</buttonX>
+			<buttonY>0</buttonY>
+			<buttonwidth>144</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+			<width>852</width>
+			<height>1350</height>
+			<dimColor>00ffffff</dimColor>
+			<control>
+				<type>image</type>
+				<posX>0</posX>
+				<posY>0</posY>
+				<width>540</width>
+				<height>1080</height>
+				<texture>Backslide3.png</texture>
+				<colorDiffuse>fffffffff</colorDiffuse>
+				<visible>!Control.HasFocus(50)</visible>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+				<visible>!Control.HasFocus(50)</visible>
+				<control>
+					<description>button group</description>
+					<type>group</type>
+					<posX>30</posX>
+					<posY>181</posY>
+					<width>540</width>
+          <layout>StackLayout(1, Vertical, true)</layout>
+					<visible>!Control.HasFocus(50)</visible>
+			    <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+			    <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+					<control>
+						<description>Switch View</description>
+						<type>button</type>
+						<id>2</id>
+						<label>Switch View</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>210</onup>
+						<ondown>3</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control> 
+					<control>
+						<description>Change Layout</description>
+						<type>button</type>
+						<id>3</id>
+						<label>Change Layout</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>2</onup>
+						<ondown>10</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+				  <control>
+            <description>Filters</description>
+            <type>button</type>
+            <id>10</id>
+            <label>#TVSeries.Translation.Filters.Label...</label>
+						<onup>3</onup>
+						<ondown>20</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+        </control>
+					<control>
+						<description>Current Playlist</description>
+						<type>button</type>
+						<id>20</id>
+						<label>4555</label>
+						<action>33</action>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<ondown>9</ondown>
+						<onup>10</onup>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>My Playlists</description>
+						<type>button</type>
+						<id>9</id>
+						<label>983</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<ondown>4</ondown>
+						<onup>20</onup>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Options</description>
+						<type>button</type>
+						<id>4</id>
+						<label>496</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>9</onup>
+						<ondown>5</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Run Import</description>
+						<type>button</type>
+						<id>5</id>
+						<label>Run Import</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>4</onup>
+						<ondown>66610</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>MovingPictures</description>
+						<id>66610</id>
+						<type>button</type>
+						<label>Moving Pictures</label>
+						<hyperlink>96742</hyperlink>
+						<onleft>50</onleft>
+						<onup>5</onup>
+						<ondown>66612</ondown>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+						<visible>plugin.isenabled(Moving Pictures)</visible>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>SubCentral</description>
+						<type>button</type>
+						<id>66612</id>
+						<label>287</label>
+						<hyperlink>84623</hyperlink>
+						<onup>66610</onup>
+						<ondown>99991</ondown>
+						<onleft>50</onleft>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+						<visible>plugin.isenabled(SubCentral)+control.isvisible(1239)</visible>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+					<control>
+						<description>Trakt</description>
+						<type>button</type>
+						<id>99991</id>
+						<label>Trakt</label>
+						<hyperlink>87258</hyperlink>
+						<onup>66612</onup>
+						<ondown>66608</ondown>
+						<onleft>50</onleft>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+						<visible>plugin.isenabled(Trakt)</visible>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+          <control>
+            <description>Video Settings</description>
+            <type>button</type>
+            <id>66608</id>
+            <label>6022</label>
+            <hyperlink>703</hyperlink>
+						<onup>99991</onup>
+						<ondown>99999</ondown>
+						<onleft>50</onleft>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+          </control>
+          <control>
+						<description>MPEIUPDATE:5e2777c3_966c_407f_b5a9_e51205b70b3e</description>
+						<type>button</type>
+						<id>99999</id>
+						<label>#MPEI.Translation.UpdateAvailable.Label</label>
+						<onup>66608</onup>
+						<ondown>2</ondown>
+						<onleft>50</onleft>
+						<width>460</width>
+            <textcolorNoFocus>ff272727</textcolorNoFocus>
+            <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
+						<visible>string.equals(#mpei.5e2777c3_966c_407f_b5a9_e51205b70b3e.haveupdate,true)+control.isvisible(1237)</visible>
+            <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
+            <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
+					</control>
+				</control>
+				<control>
+					<id>0</id>
+					<description>Last Online Update Label</description>
+					<label>#TVSeries.Translation.LastOnlineUpdate.Label</label>
+					<type>label</type>
+					<font>font12</font>
+					<posX>40</posX>
+					<posY>922</posY>
+					<width>450</width>
+					<height>16</height>
+					<textalign>center</textalign>
+					<textcolor>ff1f1f1f</textcolor>
+					<visible>!Control.HasFocus(50)</visible>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+				</control>
+				<control>
+					<id>0</id>
+					<description>Last Online Update Value</description>
+					<label>#TVSeries.LastOnlineUpdate</label>
+					<type>label</type>
+					<font>font12</font>
+          <textcolor>ff04445E</textcolor>
+					<posX>40</posX>
+					<posY>960</posY>
+					<width>450</width>
+					<height>16</height>
+					<textalign>center</textalign>
+					<visible>!Control.HasFocus(50)</visible>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+				</control>
+        <control>
+         <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>30</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+					<visible>!Control.HasFocus(50)</visible>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        </control>
+			</control>
+		</control>
+	</controls>
+</window>

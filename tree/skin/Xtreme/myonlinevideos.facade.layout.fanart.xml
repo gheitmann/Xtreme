@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>630</posX>
+      <posY>550</posY>
+      <width>1280</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,videos)+facadeview.list+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)|string.equals(#OnlineVideos.selectedSiteUtil,YouTube)]</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>600</posX>
+      <posY>550</posY>
+      <width>1310</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,videos)+facadeview.list+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>630</posX>
+      <posY>550</posY>
+      <width>1280</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,videos)+facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>627</posX>
+      <posY>560</posY>
+      <width>1285</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,videos)+[facadeview.smallicons|facadeview.largeicons]+[string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>550</posY>
+      <width>1865</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,videos)+[facadeview.smallicons|facadeview.largeicons]+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>720</posX>
+      <posY>550</posY>
+      <width>1155</width>
+      <font>font16tc</font>
+      <label>#selecteditem</label>
+      <visible>!string.equals(#selectedindex,)+string.equals(#OnlineVideos.state,categories)</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Buffer Progress Bar</description>
+      <type>tvprogress</type>
+      <id>1</id>
+      <posX>10</posX>
+      <posY>1030</posY>
+      <width>1425</width>
+      <height>43</height>
+      <toptexture>-</toptexture>
+      <TextureOffsetY>21</TextureOffsetY>
+      <bottomtexture>-</bottomtexture>
+      <texturetick>-</texturetick>
+      <lefttexture>-</lefttexture>
+      <midtexture>-</midtexture>
+      <righttexture>-</righttexture>
+      <logotexture>-</logotexture>
+      <fillbackgroundtexture>-</fillbackgroundtexture>
+      <fillbgxoff>-3</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <filltexture1>osd_progress_mid_red.png</filltexture1>
+      <filltexture2>-</filltexture2>
+      <filltexture3>-</filltexture3>
+      <fillheight>54</fillheight>
+      <label>#OnlineVideos.buffered</label>
+      <label1>-</label1>
+      <label2>-</label2>
+      <font>font11</font>
+      <textcolor>ff888888</textcolor>
+      <visible>string.equals(#OnlineVideos.IsBuffering, true) + !player.hasmedia</visible>
+    </control>
+    <control>
+      <description>Buffering Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>47</posX>
+      <posY>1026</posY>
+      <width>1425</width>
+      <font>font14</font>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>4</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <label>#OnlineVideos.buffered % #OnlineVideos.Translation.Buffered.Label</label>
+      <visible>string.equals(#OnlineVideos.IsBuffering, true) + !player.hasmedia</visible>
+      <animation effect="fade" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#itemcount #(L(507))</label>
+      <id>0</id>
+      <posX>1895</posX>
+      <posY>590</posY>
+      <font>font13</font>
+      <textcolor>ivory</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!string.equals(#OnlineVideos.state, details)</visible>
+    </control>
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <!-- *** CLIPS LIST *** -->
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>List</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>1035</posX>
+          <posY>645</posY>
+          <height>430</height>
+          <width>880</width>
+          <onleft>2</onleft>
+					<onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <scrollOffset>4</scrollOffset>
+          <itemWidth>63</itemWidth>
+          <itemHeight>48</itemHeight>
+          <IconXOff>15</IconXOff>
+          <IconYOff>4</IconYOff>
+          <font>font14</font>
+          <font2>font10</font2>
+          <textYOff>0</textYOff>
+          <textYOff2>0</textYOff2>
+          <keepaspectratio>yes</keepaspectratio>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1031</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+          <spinCanFocus>no</spinCanFocus>
+          <suffix>«»</suffix>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>870</posX>
+          <posY>635</posY>
+          <width>1110</width>
+          <height>430</height>
+          <scrollOffset>0</scrollOffset>
+          <onleft>2</onleft>
+					<onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <font>font13</font>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <textureMask>Videothumbmask.png</textureMask>
+          <frameNoFocus>mayacdborder2.png</frameNoFocus>
+          <frameFocus>mayacdborder2_focus.png</frameFocus>
+          <zoomXPixels>13</zoomXPixels>
+          <zoomYPixels>10</zoomYPixels>
+          <!-- Small Icons -->
+          <itemWidth>208</itemWidth>
+          <itemHeight>135</itemHeight>
+          <textureWidth>190</textureWidth>
+          <textureHeight>122</textureHeight>
+          <thumbWidth>185</thumbWidth>
+          <thumbHeight>120</thumbHeight>
+          <thumbPosX>4</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <!-- Large Icons -->
+          <itemWidthBig>259</itemWidthBig>
+          <itemHeightBig>190</itemHeightBig>
+          <textureWidthBig>242</textureWidthBig>
+          <textureHeightBig>174</textureHeightBig>
+          <thumbWidthBig>235</thumbWidthBig>
+          <thumbHeightBig>170</thumbHeightBig>
+          <thumbPosXBig>6</thumbPosXBig>
+          <thumbPosYBig>5</thumbPosYBig>
+          <!-- Page Spin Buttons -->
+          <spinPosX>1795</spinPosX>
+          <spinPosY>1035</spinPosY>
+          <spinWidth>48</spinWidth>
+          <spinHeight>40</spinHeight>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+        </control>
+        <control>
+          <description>playlist listcontrol</description>
+          <type>playlistcontrol</type>
+          <id>50</id>
+          <scrollOffset>2</scrollOffset>
+          <spinPosX>1758</spinPosX>
+          <spinPosY>1021</spinPosY>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

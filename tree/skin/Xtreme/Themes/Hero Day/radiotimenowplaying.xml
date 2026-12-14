@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>25652</id>
+  <defaultcontrol>5101</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.image:radiotime_logo.png</define>
+  <define>#usePlayFanart:Yes</define>
+  <define>#useRandomMusicFanart:Yes</define>
+  <define>#header.label:#(L(4540))</define>
+  <define>#test.prop:1</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5.jpg</texture>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>Background5.jpg</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.music.play.fanart2.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.music.play.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.music.play.fanart.xml</include>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>Background5b.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay.png</texture>
+      <visible>!string.equals(#skin.layout,Fanart Oriented)</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>!string.equals(#skin.layout,Simple and Clean)+string.equals(#skin.topright.wclockType,Minimal Style)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <id>1</id>
+      <description>Fanart Overlay</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Fanart_overlay2.png</texture>
+      <visible>string.equals(#skin.layout,Fanart Oriented)</visible>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>757</posY>
+      <width>1912</width>
+      <height>322</height>
+      <texture>OSD_background3.png</texture>
+      <colordiffuse>EFFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>1500</posX>
+      <posY>780</posY>
+      <width>1</width>
+      <height>285</height>
+      <texture>bar_vert.png</texture>
+      <colordiffuse>EFFFFFFF</colordiffuse>
+      <animation effect="Fade" time="400">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <!-- ************************************************************************** -->
+    <!-- *********************************  Menu ******************************** -->
+    <!-- ************************************************************************** -->
+    <control>
+      <id>0</id>
+      <description>Shadow - Menu label</description>
+      <type>label</type>
+      <posX>1645</posX>
+      <posY>790</posY>
+      <font>font12tc</font>
+      <textcolor>ff000000</textcolor>
+      <label>924</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Menu label</description>
+      <type>label</type>
+      <posX>1642</posX>
+      <posY>789</posY>
+      <font>font12tc</font>
+      <textcolor>khaki</textcolor>
+      <label>924</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <posX>1515</posX>
+      <posY>837</posY>
+      <layout>StackLayout(0,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <control>
+        <description>Empty button</description>
+        <type>button</type>
+        <id>2</id>
+        <width>460</width>
+        <label>-</label>
+        <visible>false</visible>
+        <onup>215</onup>
+        <ondown>5101</ondown>
+      </control>
+      <control>
+        <id>5101</id>
+        <description>Now Playing button</description>
+        <type>button</type>
+        <width>345</width>
+        <height>54</height>
+        <label>4540</label>
+        <font>font13b</font>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <textYOff>0</textYOff>
+        <onleft>5101</onleft>
+        <onright>5101</onright>
+        <onup>2</onup>
+        <textureFocus>small_button_focus.png</textureFocus>
+        <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+      </control>
+      <control>
+        <id>5102</id>
+        <description>Genres</description>
+        <type>button</type>
+        <width>345</width>
+        <height>54</height>
+        <label>#RadioTime.Translation.Genres.Label</label>
+        <font>font13b</font>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <textYOff>0</textYOff>
+        <onleft>166</onleft>
+        <onright>5102</onright>
+        <onup>5101</onup>
+        <textureFocus>small_button_focus.png</textureFocus>
+        <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+        <visible>string.equals(#RadioTime.Genre.Items)</visible>
+      </control>
+      <control>
+        <id>5103</id>
+        <description>Similar Stations</description>
+        <type>button</type>
+        <posX>975</posX>
+        <posY>352</posY>
+        <width>345</width>
+        <height>54</height>
+        <onleft>155</onleft>
+        <onright>5103</onright>
+        <onup>5102</onup>
+        <label>#RadioTime.Translation.SimilarStations.Label</label>
+        <font>font13b</font>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <textYOff>0</textYOff>
+        <textureFocus>small_button_focus.png</textureFocus>
+        <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+        <visible>string.equals(#RadioTime.Similar.Items)</visible>
+      </control>
+    </control>
+    <!-- ***************************************************************************** -->
+    <!-- **************************  Information Controls ************************* -->
+    <!-- ***************************************************************************** -->
+    <control>
+      <id>0</id>
+      <description>menu background image</description>
+      <type>image</type>
+      <posX>82</posX>
+      <posY>796</posY>
+      <width>1786</width>
+      <height>265</height>
+      <texture>-</texture>
+      <animation effect="Fade" time="150">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>background hover image</description>
+      <type>image</type>
+      <posX>106</posX>
+      <posY>829</posY>
+      <width>240</width>
+      <height>235</height>
+      <texture>-</texture>
+      <animation effect="Fade" time="150">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Default Image</description>
+      <type>image</type>
+      <posX>97</posX>
+      <posY>796</posY>
+      <width>225</width>
+      <height>225</height>
+      <texture>DefaultMyradioBig.png</texture>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>player.hasmedia+!string.equals(#RadioTime.Play.Image)</visible>
+    </control>
+    <control>
+      <id>112</id>
+      <description>Radio Logo</description>
+      <type>image</type>
+      <posX>97</posX>
+      <posY>795</posY>
+      <width>225</width>
+      <height>225</height>
+      <texture>#RadioTime.Play.Image</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>player.hasmedia</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Boarder</description>
+      <type>image</type>
+      <posX>82</posX>
+      <posY>789</posY>
+      <width>253</width>
+      <height>253</height>
+      <texture>mayacdborder.png</texture>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Station Name</description>
+      <type>fadelabel</type>
+      <posX>345</posX>
+      <posY>784</posY>
+      <width>745</width>
+      <font>font14tc</font>
+      <label>#RadioTime.Play.Station</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Genre\Description</description>
+      <type>fadelabel</type>
+      <posX>345</posX>
+      <posY>828</posY>
+      <width>745</width>
+      <font>font12tc</font>
+      <label>#RadioTime.Play.Description</label>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Currenty Playing Artist</description>
+      <type>fadelabel</type>
+      <posX>345</posX>
+      <posY>865</posY>
+      <width>450</width>
+      <height>42</height>
+      <font>font12</font>
+      <label>#Play.Current.Artist</label>
+      <textcolor>khaki</textcolor>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Song Title</description>
+      <type>fadelabel</type>
+      <posX>345</posX>
+      <posY>903</posY>
+      <width>750</width>
+      <height>42</height>
+      <font>font11tc</font>
+      <label>#Play.Current.Title</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>345</posX>
+      <posY>937</posY>
+      <width>240</width>
+      <height>112</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Radio Station Slogan</description>
+      <type>fadelabel</type>
+      <posX>1470</posX>
+      <posY>825</posY>
+      <width>750</width>
+      <height>42</height>
+      <font>font12</font>
+      <align>right</align>
+      <label>#RadioTime.Play.Slogan</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Radio Location</description>
+      <type>fadelabel</type>
+      <posX>1470</posX>
+      <posY>862</posY>
+      <width>750</width>
+      <font>font11</font>
+      <label>#RadioTime.Play.Location</label>
+      <textcolor>khaki</textcolor>
+      <align>right</align>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!string.equals(#RadioTime.Play.Slogan,#RadioTime.Play.Location)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Language</description>
+      <type>fadelabel</type>
+      <posX>1470</posX>
+      <posY>886</posY>
+      <width>750</width>
+      <height>45</height>
+      <font>font10</font>
+      <align>right</align>
+      <label>#RadioTime.Play.Language</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>!Control.HasFocus(5102)+!Control.HasFocus(5103)+!string.equals(#RadioTime.Play.Slogan,#RadioTime.Play.Language)+!Control.HasFocus(155)+!Control.HasFocus(166)</visible>
+    </control>
+    <!-- ***************************************************************************** -->
+    <!-- **************************  Progress Bar ********************************* -->
+    <!-- ***************************************************************************** -->
+    <control>
+      <type>progress</type>
+      <description>track progress</description>
+      <id>118</id>
+      <posX>1935</posX>
+      <posY>1012</posY>
+      <width>861</width>
+      <height>34</height>
+      <label>#percentage</label>
+      <texturebg>-</texturebg>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>player.hasmedia+!Control.HasFocus(5102)+!Control.HasFocus(5103)</visible>
+    </control>
+    <!-- *************************************************************************** -->
+    <!-- **************************  List Controls ******************************** -->
+    <!-- *************************************************************************** -->
+    <control>
+      <id>0</id>
+      <description>Shodow - Genres</description>
+      <type>fadelabel</type>
+      <visible>Control.HasFocus(5102) | Control.HasFocus(166)</visible>
+      <posX>400</posX>
+      <posY>786</posY>
+      <width>940</width>
+      <font>font14tc</font>
+      <textcolor>ff000000</textcolor>
+      <label>#RadioTime.Translation.Genres.Label</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <id>29</id>
+      <description>Genres</description>
+      <type>fadelabel</type>
+      <posX>397</posX>
+      <posY>784</posY>
+      <width>940</width>
+      <font>font14tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#RadioTime.Translation.Genres.Label</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>Control.HasFocus(5102) | Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>166</id>
+      <description>Genres</description>
+      <type>listcontrol</type>
+      <onleft>166</onleft>
+      <onright>5102</onright>
+      <onup>166</onup>
+      <ondown>166</ondown>
+      <posX>337</posX>
+      <posY>832</posY>
+      <width>750</width>
+      <height>240</height>
+      <textureHeight>60</textureHeight>
+      <textureFocus>list_sub_focus_arrow.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <textXOff>10</textXOff>
+      <textYOff>0</textYOff>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <spinPosX>1387</spinPosX>
+      <spinPosY>1005</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>fff0e68c</spinColor>
+      <spinCanFocus>no</spinCanFocus>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>Control.HasFocus(5102) | Control.HasFocus(166)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Shodow - Similar Stations</description>
+      <type>fadelabel</type>
+      <posX>400</posX>
+      <posY>786</posY>
+      <width>940</width>
+      <font>font14tc</font>
+      <textcolor>ff000000</textcolor>
+      <label>#RadioTime.Translation.SimilarStations.Label</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>Control.HasFocus(5103) | Control.HasFocus(155)</visible>
+    </control>
+    <control>
+      <id>28</id>
+      <description>Similar Stations</description>
+      <type>fadelabel</type>
+      <posX>397</posX>
+      <posY>784</posY>
+      <width>940</width>
+      <font>font14tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#RadioTime.Translation.SimilarStations.Label</label>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>Control.HasFocus(5103) | Control.HasFocus(155)</visible>
+    </control>
+    <control>
+      <id>155</id>
+      <description>Similar Stations</description>
+      <type>listcontrol</type>
+      <onleft>155</onleft>
+      <onright>5103</onright>
+      <onup>155</onup>
+      <ondown>155</ondown>
+      <posX>337</posX>
+      <posY>832</posY>
+      <width>750</width>
+      <height>240</height>
+      <textureHeight>48</textureHeight>
+      <textureFocus>list_sub_focus_arrow_large.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <font>font13</font>
+      <textYOff>-2</textYOff>
+      <spinWidth>51</spinWidth>
+      <spinHeight>42</spinHeight>
+      <spinPosX>1387</spinPosX>
+      <spinPosY>1005</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>fff0e68c</spinColor>
+      <spinCanFocus>no</spinCanFocus>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>Control.HasFocus(5103) | Control.HasFocus(155)</visible>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+  </controls>
+</window>

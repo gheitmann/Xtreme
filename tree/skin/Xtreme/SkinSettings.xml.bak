@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="theme">
+    <entry name="name">Skin default</entry>
+  </section>
+  <section name="booleansettings">
+    <entry name="#skin.tvguide.usecolorsforbuttons">True</entry>
+    <entry name="#skin.tvguide.usecolorsforgenre">True</entry>
+    <entry name="#skin.tvguide.useborderhighlight">False</entry>
+    <entry name="#skin.tvguide.showgenrekey">True</entry>
+    <entry name="#skin.tvminiguide.short">False</entry>
+    <entry name="#skin.barback.transparent">True</entry>
+    <entry name="#skin.topbar.transparent">True</entry>
+    <entry name="#skin.fanart.layout">False</entry>
+    <entry name="#skin.menufont.small">False</entry>
+    <entry name="#skin.weatherbg.inbasichome">False</entry>
+    <entry name="#skin.weatherforecast.backdrop">True</entry>
+    <entry name="#ArtistInfo.ShowAlbums">False</entry>
+    <entry name="#AlbumInfo.ShowTracks">False</entry>
+    <entry name="#skin.hyde.topbar">False</entry>
+    <entry name="#skin.topbar.hyde">False</entry>
+    <entry name="#skin.NaviDock.hyde">False</entry>
+    <entry name="#skin.basichome.roundedmenu">True</entry>
+    <entry name="#skin.bhsmallclock.show">True</entry>
+    <entry name="#skin.bhtopright.show">True</entry>
+    <entry name="#skin.smallAnaclock.show">True</entry>
+    <entry name="#skin.toprightWclock.show">True</entry>
+    <entry name="#skin.BasicHomeNowPlayingOverlay.show">True</entry>
+    <entry name="#skin.UseCDArt.myVideos">True</entry>
+    <entry name="#skin.CDRotation.myVideos">False</entry>
+    <entry name="#skin.UseCDArt.myMusic">True</entry>
+    <entry name="#skin.CDRotation.myMusic">False</entry>
+    <entry name="#skin.CDRotation.MovingPicture">False</entry>
+    <entry name="#skin.CDRotation.TVSeries">False</entry>
+    <entry name="#skin.CDRotation.myFilms">False</entry>
+  </section>
+  <section name="tvguidecolors">
+    <entry name="guidecolorchannelbutton">FF292929</entry>
+    <entry name="guidecolorchannelbuttonselected">FF67B9ED</entry>
+    <entry name="guidecolorgroupbutton">FF000000</entry>
+    <entry name="guidecolorgroupbuttonselected">FF6495ED</entry>
+    <entry name="guidecolorprogramselected">FF79D4C6</entry>
+    <entry name="guidecolorprogramended">FF202020</entry>
+    <entry name="guidecolorborderhighlight">FF6DF0FF</entry>
+    <entry name="defaultgenre">FF03804F,FF000000</entry>
+    <entry name="genre0">FF18D22E,FF18D22E</entry>
+    <entry name="genre1">FFFF69B4,FFFF69B4</entry>
+    <entry name="genre2">FFFA1919,FFFA1919</entry>
+    <entry name="genre3">FF800000,FF800000</entry>
+    <entry name="genre4">FF2169EE,FF2169EE</entry>
+    <entry name="genre5">FFFFD700,FFFFD700</entry>
+    <entry name="genre6">FF006400,FF006400</entry>
+  </section>
+  <section name="stringsettings">
+    <entry name="#skin.layout">Standard</entry>
+    <entry name="#skin.topright.wclockType">Samurize Style</entry>
+    <entry name="#skin.tvguide.rows"> 9</entry>
+    <entry name="#skin.tvminiguide.rows"> 7</entry>
+    <entry name="#skin.radioguide.rows"> 9</entry>
+    <entry name="#skin.basichome.overlay.position">Bottom</entry>
+    <entry name="#skin.currentbutton">1907</entry>
+    <entry name="#skin.NaviBack">50</entry>
+    <entry name="#skin.topleft.clock">Default</entry>
+    <entry name="#skin.biganalog.clock">Default</entry>
+    <entry name="#skin.basichome.wclocktype">Digital</entry>
+    <entry name="#skin.TVSeries.WBlayout">Default</entry>
+    <entry name="#skin.TVSeries.SeriesImage">Cover</entry>
+    <entry name="#skin.TVSeries.SeasonImage">CDArt</entry>
+    <entry name="#skin.clock.timeformat">24-hour</entry>
+    <entry name="#skin.CustomMenu.General.ShowRSS">1</entry>
+    <entry name="#skin.CustomMenu.General.ShowContextLabel">1</entry>
+    <entry name="#skin.CustomMenu.General.BackgroundAnimated">0</entry>
+    <entry name="#skin.CustomMenu.General.ShowSubItemBackground">0</entry>
+    <entry name="#skin.CustomMenu.General.DefaultItemIndex">1</entry>
+    <entry name="#skin.CustomMenu.General.MultiImageTime">30000</entry>
+    <entry name="#skin.CustomMenu.Items.Count">10</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.Context">Check The</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.Caption">Weather</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.XmlFile">WorldWeather</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.Hyperlink">7977</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item1.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item1.BackgroundFolder">weatherbg</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item1.Icon">Icons\weather.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.Overlay">WeatherPanelBig</entry>
+    <entry name="#skin.CustomMenu.Items.Item1.SubItems.Count">0</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.Context">Watch</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.Caption">TV</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.XmlFile">mytvhomeServer</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.Hyperlink">1</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.BackgroundFolder">TV</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.Icon">Icons\TV.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.Overlay">RecordedTV</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.Count">4</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.Caption">Recorded TV</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.XmlFile">mytvrecordedtv</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.Hyperlink">603</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.BackgroundImage">hover_my tv.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.Caption">TV Guide</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.XmlFile">mytvguide</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.Hyperlink">600</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.BackgroundImage">hover_my tv.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.Caption">Teletext</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.XmlFile">myteletext</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.Hyperlink">7700</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.BackgroundImage">hover_my tv.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.Caption">Settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.XmlFile">settings_tv</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.Hyperlink">700</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.BackgroundImage">hover_my tv.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item2.SubItems.SubItem4.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item3.Context">Watch Your</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.Caption">Series</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.XmlFile">TVSeries</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.Hyperlink">9811</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item3.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item3.BackgroundFolder">TVSeries</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item3.Icon">Icons\TVSeries.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.Overlay">LatestSeries</entry>
+    <entry name="#skin.CustomMenu.Items.Item3.SubItems.Count">0</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.Context">Watch Your</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.Caption">Videos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.XmlFile">myvideo</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.Hyperlink">6</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.BackgroundFolder">Videos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.Icon">Icons\Videos.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.Overlay">LatestVideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.Count">3</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.Caption">Online Videos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.XmlFile">myonlinevideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.Hyperlink">4755</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.BackgroundImage">hover_OnlineVideos.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.Caption">YouTube</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.XmlFile">myonlinevideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.Hyperlink">4755</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.HyperlinkParameter">site:YouTube|return:Locked</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.BackgroundImage">hover_OnlineVideos.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.Caption">Settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.XmlFile">settings_MyVideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.Hyperlink">703</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.BackgroundImage">hover_OnlineVideos.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item4.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.Context">Browse Your</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.Caption">Plugins</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.XmlFile">myHomePlugIns</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.Hyperlink">34</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.BackgroundFolder">plugins</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.Icon">Icons\plugins.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.Overlay">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.Count">5</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.Caption">News</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.XmlFile">infoservice.feeds</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.Hyperlink">16001</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.BackgroundImage">hover_InfoService.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.Caption">File Manager</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.XmlFile">File Explorer_main</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.Hyperlink">557311</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.BackgroundImage">hover_File Explorer.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.Caption">Extensions</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.XmlFile">myextensions2</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.Hyperlink">801</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.BackgroundImage">hover_extensions.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.Caption">Wikipedia</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.XmlFile">wikipedia</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.Hyperlink">4711</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.BackgroundImage">hover_wikipedia.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem4.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.Caption">HTPC Info</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.XmlFile">HTPCInfo</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.Hyperlink">7972</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.BackgroundImage">hover_htpcinfo.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item5.SubItems.SubItem5.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.Context">Configure</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.Caption">Settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.XmlFile">settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.Hyperlink">4</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.BackgroundFolder">settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.Icon">Icons\settings.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.Overlay">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.Count">5</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.Caption">General</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.XmlFile">settings_general</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.Hyperlink">1016</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.BackgroundImage">Settings\General.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.Caption">GUI</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.XmlFile">settings_GUI</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.Hyperlink">1021</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.BackgroundImage">Settings\GUIsettings.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.Caption">Skin</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.XmlFile">settings_GUI_Skin</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.Hyperlink">705</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.BackgroundImage">hover_SkinInfo.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.Caption">Blu Ray</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.XmlFile">settings_BluRay</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.Hyperlink">1024</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.BackgroundImage">Settings\Bluray.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem4.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.Caption">DVD</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.XmlFile">settings_dvd</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.Hyperlink">704</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.BackgroundImage">Settings\DVD.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item6.SubItems.SubItem5.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item7.Context">View Your</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.Caption">Pictures</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.XmlFile">mypics</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.Hyperlink">2</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item7.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item7.BackgroundFolder">pictures</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item7.Icon">Icons\Pictures.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.Overlay">LatestPictures</entry>
+    <entry name="#skin.CustomMenu.Items.Item7.SubItems.Count">0</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.Context">Listen To</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.Caption">Music</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.XmlFile">mymusicsongs</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.Hyperlink">501</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.BackgroundFolder">music</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.Icon">Icons\Music.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.Overlay">LatestMusic</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.Count">5</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.Caption">Playlist</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.XmlFile">mymusicplaylist</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.Hyperlink">500</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.BackgroundImage">hover_my music.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.Caption">Now Playing</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.XmlFile">MyMusicPlayingNow</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.Hyperlink">510</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.BackgroundImage">hover_play disc.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.Caption">Lyrics</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.XmlFile">myLyrics</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.Hyperlink">90478</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.BackgroundImage">hover_my lyrics.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.Caption">Radio</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.XmlFile">myradio</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.Hyperlink">30</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.BackgroundImage">hover_my radio.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem4.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.Caption">Settings</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.XmlFile">settings_MyMusic</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.Hyperlink">14</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.BackgroundImage">hover_settings.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item8.SubItems.SubItem5.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.Context">Watch Your</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.Caption">Movies</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.XmlFile">movingpictures</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.Hyperlink">96742</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.BackgroundImage">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.BackgroundFolder">Movies</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.Icon">Icons\movies.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.Overlay">LatestMovingPictures</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.Count">4</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.Caption">iTunes Trailers</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.XmlFile">myonlinevideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.Hyperlink">4755</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.HyperlinkParameter">site:iTunes Movie Trailers|return:Locked</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.BackgroundImage">animations\Trailers\Trailers1.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem1.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.Caption">IMDb Trailers</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.XmlFile">myonlinevideos</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.Hyperlink">4755</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.HyperlinkParameter">site:IMDb Movie Trailers|return:Locked</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.BackgroundImage">animations\Trailers\Trailers2.jpg</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem2.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.Caption">Showtimes</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.XmlFile">ShowTimesGUI</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.Hyperlink">7111992</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.BackgroundImage">hover_ShowTimes.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem3.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.Caption">Trakt</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.XmlFile">Trakt</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.Hyperlink">87258</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.BackgroundImage">hover_trakt.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item9.SubItems.SubItem4.Icon">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item10.Context">Search On</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.Caption">Wikipedia</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.XmlFile">wikipedia</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.Hyperlink">4711</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.HyperlinkParameter">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item10.BackgroundImage">hover_wikipedia.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.BackgroundFolder">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item10.FanartHandler">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item10.Icon">Icons\Wikipedia.png</entry>
+    <entry name="#skin.CustomMenu.Items.Item10.Overlay">
+    </entry>
+    <entry name="#skin.CustomMenu.Items.Item10.SubItems.Count">0</entry>
+  </section>
+</profile>

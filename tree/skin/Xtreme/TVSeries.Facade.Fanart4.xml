@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+		<!-- OVERLAYS -->
+		<control>
+			<type>group</type>
+			<id>28</id>
+			<layout>StackLayout</layout>
+			<animation effect="fade" time="300">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<type>facadeview</type>
+				<id>50</id>
+				<control>
+					<type>listcontrol</type>
+					<subtype>album</subtype>
+					<id>50</id>
+				</control>
+				<control>
+					<description>Graphical Series Wide Banners View</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<posX>45</posX>
+					<posY>575</posY>
+					<width>1850</width>
+					<height>570</height>
+					<textureFocus>-</textureFocus>
+					<imageFolder>-</imageFolder>
+					<imageFolderFocus/>
+					<frameNoFocus>-</frameNoFocus>
+					<frameFocus>TVSeriesFrame.png</frameFocus>
+					<enableFocusZoom>no</enableFocusZoom>
+					<scrollOffset>1</scrollOffset>
+          <textcolor>ffFFFFFF</textcolor>
+					<font>font12</font>
+					<unfocusedAlpha>150</unfocusedAlpha>
+					<!-- margin -->
+          <itemWidthBig>456</itemWidthBig>
+          <itemHeightBig>95</itemHeightBig>
+          <!-- frame texture -->
+          <textureWidthBig>445</textureWidthBig>
+          <textureHeightBig>85</textureHeightBig>
+          <!-- wide banners -->
+          <thumbWidthBig>441</thumbWidthBig>
+          <thumbHeightBig>81</thumbHeightBig>
+          <thumbPosXBig>2</thumbPosXBig>
+          <thumbPosYBig>2</thumbPosYBig>
+          <thumbZoom>no</thumbZoom>
+					<!-- text (when there is no banner) -->
+					<textXOff>0</textXOff>
+					<textYOff>0</textYOff>
+					<!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+					<spinWidth>46</spinWidth>
+					<spinHeight>38</spinHeight>
+					<spinPosX>1755</spinPosX>
+					<spinPosY>1040</spinPosY>
+          <zoomXPixels>2</zoomXPixels>
+          <zoomYPixels>2</zoomYPixels>
+          <textureMask>TVSeriesMask.png</textureMask>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+					<dimColor>ffffffff</dimColor>
+				</control>
+				<control>
+					<description>Filmstrip view (Series/Season Views)</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<posX>125</posX>
+					<posY>755</posY>
+					<width>1800</width>
+					<height>330</height>
+          <onup>#Skin.Navi.Onup</onup>
+					<onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<textureWidth>210</textureWidth>
+					<textureHeight>285</textureHeight>
+					<itemWidth>243</itemWidth>
+					<itemHeight>234</itemHeight>
+          <thumbWidth>184</thumbWidth>
+          <thumbHeight>282</thumbHeight>
+          <thumbPosX>25</thumbPosX>
+          <thumbPosY>4</thumbPosY>
+					<scrollOffset>3</scrollOffset>
+					<imageFolder>DVDcase.png</imageFolder>
+          <imageFolderFocus>DVDCase.png</imageFolderFocus>
+					<showFolder>yes</showFolder>
+					<frame>DVDcase.png</frame>
+					<frameFocus>DVDcase.png</frameFocus>
+					<showFrame>yes</showFrame>
+					<showBackGround>no</showBackGround>
+          <keepaspectratio>no</keepaspectratio>
+					<spinWidth>36</spinWidth>
+					<spinHeight>36</spinHeight>
+					<spinPosX>3755</spinPosX>
+					<spinPosY>3039</spinPosY>
+					<spinAlign>center</spinAlign>
+					<thumbs flipY="true" diffuse="Thumb_Mask2.png" mask="videothumbmask.png"/>
+					<thumbAnimation effect="zoom" start="100,100" end="120,120" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="120,120" end="100,100" time="200">unfocus</thumbAnimation>
+				</control>
+				<control>
+					<description>Text List (Groups/Series/Season/Episode Views)</description>
+					<type>listcontrol</type>
+					<id>50</id>
+					<onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+					<posX>1110</posX>
+					<posY>670</posY>
+					<width>795</width>
+					<height>390</height>
+					<IconXOff>701</IconXOff>
+					<IconYOff>27</IconYOff>
+					<textXOff>-23</textXOff>
+					<textYOff>0</textYOff>
+					<dimColor>ffffffff</dimColor>
+					<scrollOffset>3</scrollOffset>
+          <explicitlyEnableScrollLabel>yes</explicitlyEnableScrollLabel>
+					<!-- Watched/Unwatched icons -->
+					<itemWidth>81</itemWidth>
+					<itemHeight>27</itemHeight>
+					<textXOff2>780</textXOff2>
+					<textYOff2>0</textYOff2>
+					<textXOff3>750</textXOff3>
+					<textYOff3>7</textYOff3>
+					<font>font14</font>
+					<font2>font10</font2>
+					<font3>font10</font3>
+          <textcolor2>fff0e68c</textcolor2>
+					<!-- Spin Controls -->
+					<spinCanFocus>no</spinCanFocus>
+					<spinWidth>51</spinWidth>
+					<spinHeight>42</spinHeight>
+					<spinPosX>1777</spinPosX>
+					<spinPosY>987</spinPosY>
+				</control>
+				<control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>0</posX>
+          <posY>375</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <onup>#Skin.Navi.Onup</onup>
+          <onleft>2</onleft>
+          <onright>#Skin.Navi.Onright</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <selectedCard>0</selectedCard>
+          <cardWidth>375</cardWidth>
+          <cardHeight>540</cardHeight>
+          <angle>65</angle>
+          <sideShift>375</sideShift>
+          <sideGap>120</sideGap>
+          <sideDepth>375</sideDepth>
+          <offsetY>50</offsetY>
+          <selectedOffsetY>0</selectedOffsetY>
+          <speed>8</speed>
+          <backgroundHeight>375</backgroundHeight>
+          <backgroundWidth>1920</backgroundWidth>
+          <backgroundX>0</backgroundX>
+          <backgroundY>705</backgroundY>
+          <backgroundDiffuse>FF000000</backgroundDiffuse>
+          <background>-</background>
+          <showBackground>yes</showBackground>
+          <foregroundHeight>1080</foregroundHeight>
+          <foregroundWidth>1920</foregroundWidth>
+          <foregroundX>0</foregroundX>
+          <foregroundY>0</foregroundY>
+          <foregroundDiffuse>FF000000</foregroundDiffuse>
+          <foreground>coverflow_foreground.png</foreground>
+          <showForeground>no</showForeground>
+          <showFrame>no</showFrame>
+          <frame>Picture_cover2.png</frame>
+          <frameFocus>Picture_cover2.png</frameFocus>
+          <frameWidth>300</frameWidth>
+          <frameHeight>432</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix/>
+          <folderSuffix/>
+          <font1>font12tc</font1>
+          <font2>font11</font2>
+          <label1>#TVSeries.Title</label1>
+          <label2>#TVSeries.Series.Genre</label2>
+          <shadowAngle>45</shadowAngle>
+          <shadowDistance>0</shadowDistance>
+          <shadowColor>FF000000</shadowColor>
+          <label1YOff>570</label1YOff>
+          <label2YOff>600</label2YOff>
+          <pageSize>5</pageSize>
+          <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>660</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <cards flipY="yes" diffuse="Thumb_Mask2.png" mask="video_poster_square_mask.png"/>
+          <subitems>
+            <subitem>
+              <![CDATA[
+                <controls>
+                  <control>
+                    <description>background</description>
+                    <type>image</type>
+                    <posX>0</posX>
+                    <posY>0</posY>
+                    <width>375</width>
+                    <height>540</height>
+                    <texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_mask.png">beige.png</texture>
+                  </control>
+                  <control>
+                    <description>Series Details</description>
+                    <type>label</type>
+                    <posX>30</posX>
+                    <posY>15</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Translation.SeriesDetails.Label</label>
+                    <font>font11tc</font>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                  <control>
+                    <description>Genre</description>
+                    <type>fadelabel</type>
+                    <posX>30</posX>
+                    <posY>60</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Series.Genre</label>
+                    <font>font9</font>
+                    <textcolor>black</textcolor>
+                  </control>
+                  <control>
+                    <description>First Aired</description>
+                    <type>label</type>
+                    <posX>30</posX>
+                    <posY>90</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Series.FirstAired</label>
+                    <font>font9</font>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                  <control>
+                    <description>Runtime</description>
+                    <type>label</type>
+                    <posX>30</posX>
+                    <posY>120</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Translation.Runtime.Label #TVSeries.Series.Runtime</label>
+                    <font>font9</font>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                  <control>
+                    <description>Rating</description>
+                    <type>label</type>
+                    <posX>30</posX>
+                    <posY>150</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Series.DataPanelLine41Value (#TVSeries.Series.RatingCount #TVSeries.Translation.Votes.Label)</label>
+                    <font>font9</font>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                  <control>
+                    <description>Network</description>
+                    <type>label</type>
+                    <posX>30</posX>
+                    <posY>180</posY>
+                    <width>315</width>
+                    <label>#TVSeries.Series.Network</label>
+                    <font>font9</font>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                  <control>
+                    <description>Summary</description>
+                    <type>textboxscrollup</type>
+                    <posX>30</posX>
+                    <posY>217</posY>
+                    <width>315</width>
+                    <height>288</height>
+                    <label>#TVSeries.Series.Summary</label>
+                    <font>font9</font>
+                    <lineSpacing>2</lineSpacing>
+                    <textcolor>dimgray</textcolor>
+                  </control>
+                </controls>
+              ]]>
+            </subitem>
+          </subitems>
+        </control>
+			</control>
+		</control>
+
+<!-- ClearLogo MePoTools-->
+	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>5210</id>
+    <posX>1560</posX>
+    <posY>320</posY>
+    <width>350</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>right</align>
+    <valign>bottom</valign>
+ 		<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.largeicons+[control.isvisible(1237)|[control.isvisible(1238)+string.equals(#skin.TVSeries.SeasonImage,Cover)]]</visible>
+   	<animation effect="fade" time="250">visible</animation>
+   	<animation effect="fade" time="50">hidden</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>5211</id>
+    <posX>1560</posX>
+    <posY>440</posY>
+    <width>350</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>right</align>
+    <valign>bottom</valign>
+ 		<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.list+[[control.isvisible(1237)+control.isvisible(1242)]|[control.isvisible(1238)+string.equals(#skin.TVSeries.SeasonImage,Cover)]]</visible>
+   	<animation effect="fade" time="250">visible</animation>
+   	<animation effect="fade" time="50">hidden</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>5212</id>
+    <posX>80</posX>
+    <posY>930</posY>
+    <width>320</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>right</align>
+    <valign>bottom</valign>
+ 		<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.coverflow+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+   	<animation effect="fade" time="250">visible</animation>
+   	<animation effect="fade" time="50">hidden</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+<!-- ClearLogo DVDArt-->
+<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+    <posX>1560</posX>
+    <posY>320</posY>
+    <width>350</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>right</align>
+    <valign>bottom</valign>
+ 		<texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.largeicons+[control.isvisible(1237)|[control.isvisible(1238)+string.equals(#skin.TVSeries.SeasonImage,Cover)]]+!control.hasthumb(5210)</visible>
+   	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+ <control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+    <posX>1560</posX>
+    <posY>440</posY>
+    <width>350</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+    <align>right</align>
+    <valign>bottom</valign>
+ 		<texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.list+[[control.isvisible(1237)+control.isvisible(1242)]|[control.isvisible(1238)+string.equals(#skin.TVSeries.SeasonImage,Cover)]]+!control.hasthumb(5211)</visible>
+   	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+    <posX>80</posX>
+    <posY>930</posY>
+    <width>320</width>
+    <height>150</height>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+ 		<visible>facadeview.coverflow+[control.isvisible(1237)|control.isvisible(1238)]+!control.hasthumb(5212)</visible>
+   	<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+ 	</control>
+
+	</controls>
+</window>

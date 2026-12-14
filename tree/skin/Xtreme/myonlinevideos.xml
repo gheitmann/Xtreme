@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4755</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.Extension.label:#OnlineVideos.HeaderLabel</define>
+  <define>#header.label</define>
+  <define>#header.image</define>
+  <define>#header.logo:Trailers_logo.png</define>
+  <define>#header.logo2:onlinevideos_logo.png</define>
+  <define>#header.lbl:#OnlineVideos.selectedSite</define>
+  <define>#useSelectedFanart:Yes</define>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onup:#(iif(#skin.hyde.topbar,50,215))</define>
+  <define property="true" evaluateNow="true">#Skin.Navi.Onright:#(iif(#skin.NaviDock.hyde,50,99000))</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background5.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>OnlineVideos\Background.jpg</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+
+		<!--            :: Dummy Controls For Navigation Dock::             -->
+		<control>
+		  <description>Visibile when Online Videos is on Item1</description>
+		  <type>label</type>
+		  <id>101001</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item2</description>
+		  <type>label</type>
+		  <id>101002</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item3</description>
+		  <type>label</type>
+		  <id>101003</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item4</description>
+		  <type>label</type>
+		  <id>101004</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item5</description>
+		  <type>label</type>
+		  <id>101005</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item6</description>
+		  <type>label</type>
+		  <id>101006</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item7</description>
+		  <type>label</type>
+		  <id>101007</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item8</description>
+		  <type>label</type>
+		  <id>101008</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item9</description>
+		  <type>label</type>
+		  <id>101009</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
+		</control>
+		<control>
+		  <description>Visibile when Online Videos is on Item10</description>
+		  <type>label</type>
+		  <id>101010</id>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
+		  <width>0</width>
+      <label>#(iif(eq(4755,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
+		</control>
+
+    <include condition="#(eq(#skin.layout,'Standard'))">myonlinevideos.details.layout.normal.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">myonlinevideos.details.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">myonlinevideos.details.layout.simple.xml</include>
+
+    <!-- *** HIDDEN MENU *** -->
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>37</width>
+      <height>1080</height>
+      <texture>#Skin.ActionNoFocus.texture</texture>
+      <visible>[control.isvisible(50)|control.isvisible(51)]+![string.equals(#OnlineVideos.state,details)]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>-195</buttonY>
+      <buttonwidth>159</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>540</width>
+        <height>1080</height>
+        <texture>Backslide2.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(50)+!Control.HasFocus(51)</visible>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				<animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+      </control>
+      <control>
+        <description>button group</description>
+        <type>group</type>
+        <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				<animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        <posX>30</posX>
+        <posY>153</posY>
+        <layout>StackLayout</layout>
+        <visible>!Control.HasFocus(50)+!Control.HasFocus(51)</visible>
+        <control>
+          <description>Layout</description>
+          <type>button</type>
+          <id>2</id>
+          <width>460</width>
+          <height>63</height>
+          <label>#OnlineVideos.Translation.LayoutList.Label</label>
+          <onup>#Skin.Navi.Onup</onup>
+          <ondown>8</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+        </control>
+        <control>
+          <description>Refresh Search</description>
+          <type>button</type>
+          <id>8</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>2</onup>
+          <ondown>9</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.Refresh.Label</label>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Select Category</description>
+          <type>selectbutton</type>
+          <id>9</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>8</onup>
+          <ondown>5</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.Category.Label</label>
+          <font>font14b</font>
+          <textYOff>8</textYOff>
+          <textYOff2>8</textYOff2>
+          <textureRight>arrow_round_right_white.png</textureRight>
+          <textureRightFocus>arrow_round_right_focus.png</textureRightFocus>
+          <textureLeft>arrow_round_left_white.png</textureLeft>
+          <textureLeftFocus>arrow_round_left_focus.png</textureLeftFocus>
+          <textureLeftHeight>21</textureLeftHeight>
+          <textureLeftWidth>21</textureLeftWidth>
+          <textureLeftFocusHeight>21</textureLeftFocusHeight>
+          <textureLeftFocusWidth>21</textureLeftFocusWidth>
+          <textureRightHeight>21</textureRightHeight>
+          <textureRightWidth>21</textureRightWidth>
+          <textureRightFocusHeight>21</textureRightFocusHeight>
+          <textureRightFocusWidth>21</textureRightFocusWidth>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Max Results</description>
+          <type>selectbutton</type>
+          <id>5</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>9</onup>
+          <ondown>6</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.MaxResults.Label</label>
+          <font>font13b</font>
+          <textureRight>arrow_round_right_white.png</textureRight>
+          <textureRightFocus>arrow_round_right_focus.png</textureRightFocus>
+          <textureLeft>arrow_round_left_white.png</textureLeft>
+          <textureLeftFocus>arrow_round_left_focus.png</textureLeftFocus>
+          <textureLeftHeight>21</textureLeftHeight>
+          <textureLeftWidth>21</textureLeftWidth>
+          <textureLeftFocusHeight>21</textureLeftFocusHeight>
+          <textureLeftFocusWidth>21</textureLeftFocusWidth>
+          <textureRightHeight>21</textureRightHeight>
+          <textureRightWidth>21</textureRightWidth>
+          <textureRightFocusHeight>21</textureRightFocusHeight>
+          <textureRightFocusWidth>21</textureRightFocusWidth>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Order By</description>
+          <type>selectbutton</type>
+          <id>6</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>5</onup>
+          <ondown>7</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.SortOptions.Label</label>
+          <font>font13b</font>
+          <textureRight>arrow_round_right_white.png</textureRight>
+          <textureRightFocus>arrow_round_right_focus.png</textureRightFocus>
+          <textureLeft>arrow_round_left_white.png</textureLeft>
+          <textureLeftFocus>arrow_round_left_focus.png</textureLeftFocus>
+          <textureLeftHeight>21</textureLeftHeight>
+          <textureLeftWidth>21</textureLeftWidth>
+          <textureLeftFocusHeight>21</textureLeftFocusHeight>
+          <textureLeftFocusWidth>21</textureLeftFocusWidth>
+          <textureRightHeight>21</textureRightHeight>
+          <textureRightWidth>21</textureRightWidth>
+          <textureRightFocusHeight>21</textureRightFocusHeight>
+          <textureRightFocusWidth>21</textureRightFocusWidth>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>TimeFrame</description>
+          <type>selectbutton</type>
+          <id>7</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>6</onup>
+          <ondown>10</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.Timeframe.Label</label>
+          <font>font13b</font>
+          <textureRight>arrow_round_right_white.png</textureRight>
+          <textureRightFocus>arrow_round_right_focus.png</textureRightFocus>
+          <textureLeft>arrow_round_left_white.png</textureLeft>
+          <textureLeftFocus>arrow_round_left_focus.png</textureLeftFocus>
+          <textureLeftHeight>21</textureLeftHeight>
+          <textureLeftWidth>21</textureLeftWidth>
+          <textureLeftFocusHeight>21</textureLeftFocusHeight>
+          <textureLeftFocusWidth>21</textureLeftFocusWidth>
+          <textureRightHeight>21</textureRightHeight>
+          <textureRightWidth>21</textureRightWidth>
+          <textureRightFocusHeight>21</textureRightFocusHeight>
+          <textureRightFocusWidth>21</textureRightFocusWidth>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Search</description>
+          <type>button</type>
+          <id>10</id>
+          <width>460</width>
+          <height>63</height>
+          <label>#OnlineVideos.Translation.Search.Label</label>
+          <onup>7</onup>
+          <ondown>12</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Do Age Check</description>
+          <type>button</type>
+          <id>12</id>
+          <width>460</width>
+          <height>63</height>
+          <label>#OnlineVideos.Translation.EnterPin.Label</label>
+          <onup>10</onup>
+          <ondown>13</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>Update Sites</description>
+          <type>button</type>
+          <id>13</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>12</onup>
+          <ondown>98</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#OnlineVideos.Translation.ManageSites.Label</label>
+          <hyperlink>4757</hyperlink>
+          <visible>no</visible>
+        </control>
+        <control>
+          <description>MPEICONFIGURE:269bd257_7ce5_450a_b786_1c2834c81849</description>
+          <type>button</type>
+          <id>98</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>13</onup>
+          <ondown>99</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#MPEI.Translation.Settings.Label</label>
+          <visible>string.equals(#mpei.269bd257_7ce5_450a_b786_1c2834c81849.isinstalled, true)</visible>
+        </control>
+        <control>
+          <description>MPEIUPDATE:269bd257_7ce5_450a_b786_1c2834c81849</description>
+          <type>button</type>
+          <id>99</id>
+          <width>460</width>
+          <height>63</height>
+          <onup>98</onup>
+          <ondown>2</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>#MPEI.Translation.UpdateAvailable.Label</label>
+          <visible>string.equals(#mpei.269bd257_7ce5_450a_b786_1c2834c81849.haveupdate, true)</visible>
+        </control>
+      </control>
+        <control>
+         <description>MP Logo</description>
+          <id>0</id>
+          <type>image</type>
+          <posX>135</posX>
+          <posY>30</posY>
+          <width>225</width>
+          <height>225</height>
+          <texture>mplogo_xtreme.png</texture>
+          <keepaspectratio>yes</keepaspectratio>
+          <visible>!Control.HasFocus(50)+!Control.HasFocus(51)</visible>
+          <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
+				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
+          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
+        </control>
+    </control>
+    <include condition="#(eq(#skin.layout,'Standard'))">common.window.trailers.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.trailers.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.trailers.simple.xml</include>
+    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
+    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
+<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d2.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style')))">common.weather.topright.minimal.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+    <include condition="#(eq(#skin.layout,'Standard'))">myonlinevideos.facade.layout.normal.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">myonlinevideos.facade.layout.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">myonlinevideos.facade.layout.simple.xml</include>
+    <include condition="#(eq(#skin.layout,'Standard'))">TVSeries.Overlay.xml</include>
+    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">TVSeries.Overlay.fanart.xml</include>
+    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.overlays.simple.xml</include>
+
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
+    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
+
+  </controls>
+</window>

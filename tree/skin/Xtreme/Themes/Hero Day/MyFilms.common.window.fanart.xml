@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1895</posX>
+      <posY>540</posY>
+      <label>#selectedindex/#myfilms.nbobjects.value #itemtype</label>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font13</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)+!Control.HasFocus(10099)+[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1886</posX>
+      <posY>510</posY>
+      <label>#selectedindex/#myfilms.nbobjects.value #itemtype</label>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font13</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)+!Control.HasFocus(10099)+[facadeview.smallicons|facadeview.largeicons]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>470</posY>
+      <label>#selectedindex/#myfilms.nbobjects.value #itemtype</label>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font12</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)+!Control.HasFocus(10099)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1890</posX>
+      <posY>970</posY>
+      <label>#selectedindex/#myfilms.nbobjects.value #itemtype</label>
+      <align>right</align>
+      <textcolor>ff1F1F1F</textcolor>
+      <font>font12</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)+!Control.HasFocus(10099)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

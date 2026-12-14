@@ -1,0 +1,1857 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <control>
+      <description>Current Weather Provider BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>232</posX>
+      <posY>927</posY>
+      <width>472</width>
+      <height>60</height>
+      <texture>WeaProBackPanel.png</texture>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>TWC Logo</description>
+      <type>image</type>
+      <id>101</id>
+      <posX>375</posX>
+      <posY>937</posY>
+      <width>180</width>
+      <height>42</height>
+      <texture>#WorldWeather.HourForecastProviderImage</texture>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Last Update BG hourly view</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>727</posX>
+      <posY>933</posY>
+      <width>945</width>
+      <height>60</height>
+      <texture>WeaProBackPanel.png</texture>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" start="30" end="150" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather Panel hourly view</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-150</posX>
+      <posY>-15</posY>
+      <width>2370</width>
+      <height>1035</height>
+      <texture>panel2e.png</texture>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>location label hourly view</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>270</posX>
+      <posY>138</posY>
+      <width>1377</width>
+      <height>27</height>
+      <font>font14tc</font>
+      <label>#WorldWeather.Location</label>
+      <textcolor>White</textcolor>
+      <align>center</align>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Last update label hourly view</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>510</posX>
+      <posY>948</posY>
+      <width>1377</width>
+      <height>27</height>
+      <font>font13</font>
+      <label>#(string.rtrim(L(397),':')) - #WorldWeather.RefreshDate  #WorldWeather.RefreshTime</label>
+      <textcolor>khaki</textcolor>
+      <align>center</align>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Start Date Row 1  ***********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 0 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>61</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour0StartDate #WorldWeather.ForecastHour0StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 1 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>292</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour1StartDate #WorldWeather.ForecastHour1StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 2 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>523</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour2StartDate #WorldWeather.ForecastHour2StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 3 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>753</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour3StartDate #WorldWeather.ForecastHour3StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 4 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>982</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour4StartDate #WorldWeather.ForecastHour4StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 5 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1212</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour5StartDate #WorldWeather.ForecastHour5StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 6 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1438</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour6StartDate #WorldWeather.ForecastHour6StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 7 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1665</posX>
+        <posY>213</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour7StartDate #WorldWeather.ForecastHour7StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Start Date Row 2  ***********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 8 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>61</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour8StartDate #WorldWeather.ForecastHour8StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 9 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>292</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour9StartDate #WorldWeather.ForecastHour9StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 10 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>523</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour10StartDate #WorldWeather.ForecastHour10StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 11 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>753</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour11StartDate #WorldWeather.ForecastHour11StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 12 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>982</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour12StartDate #WorldWeather.ForecastHour12StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 13 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1212</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour13StartDate #WorldWeather.ForecastHour13StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 14 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1438</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour14StartDate #WorldWeather.ForecastHour14StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 15 start date</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1665</posX>
+        <posY>562</posY>
+        <width>172</width>
+        <height>105</height>
+        <textalign>center</textalign>
+        <lineSpacing>0.6</lineSpacing>
+        <label>#WorldWeather.ForecastHour15StartDate #WorldWeather.ForecastHour15StartTime</label>
+        <font>font12</font>
+        <textcolor>ffADD6C1</textcolor>
+        <spinPosX>4000</spinPosX>
+        <spinPosY>4000</spinPosY>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************     Icons Row 1    *************************************  -->
+    <!--     *******************************************************************************************  -->
+      <control>
+        <description>hour 0 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>147</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour0IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 1 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>375</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour1IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 2 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>603</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour2IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 3 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>831</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour3IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 4 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1059</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour4IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 5 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1287</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour5IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 6 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1515</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour6IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 7 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1743</posX>
+        <posY>270</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour7IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************     Icons Row 2    *************************************  -->
+    <!--     *******************************************************************************************  -->
+      <control>
+        <description>hour 8 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>147</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour8IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 9 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>375</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour9IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 10 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>603</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour10IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 11 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>831</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour11IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 12 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1059</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour12IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 13 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1287</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour13IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 14 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1515</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour14IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 15 icon</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1743</posX>
+        <posY>615</posY>
+        <width>127</width>
+        <height>127</height>
+        <texture>#WorldWeather.ForecastHour15IconImage</texture>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************   Conditions Row 1  **********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control>
+        <description>hour 0 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>30</posX>
+        <posY>390</posY>
+        <width>243</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour0Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 1 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>261</posX>
+        <posY>390</posY>
+        <width>243</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour1Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 2 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>490</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour2Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 3 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>720</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour3Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 4 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>948</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour4Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 5 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1176</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour5Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 6 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1402</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour6Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 7 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1630</posX>
+        <posY>390</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour7Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************   Conditions Row 2  **********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 8 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>30</posX>
+        <posY>742</posY>
+        <width>243</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour8Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 9 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>261</posX>
+        <posY>742</posY>
+        <width>243</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour9Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 10 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>490</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour10Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 11 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>720</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour11Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 12 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>948</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour12Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 13 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1176</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour13Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 14 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1402</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour14Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 15 condition</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>1630</posX>
+        <posY>742</posY>
+        <width>247</width>
+        <height>75</height>
+        <textalign>center</textalign>
+        <label>#WorldWeather.ForecastHour15Condition</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Temperature Row 1  ********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control>
+        <description>hour 0 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>69</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour0Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 1 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>294</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour1Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 2 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>525</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour2Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 3 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>756</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour3Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 4 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>983</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour4Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 5 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1212</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour5Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 6 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1440</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour6Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 7 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1668</posX>
+        <posY>345</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour7Temperature</label>
+        <font>font14tc</font>
+        <textcolor>ivory</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Temperature Row 2  ********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control>
+        <description>hour 8 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>69</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour8Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 9 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>294</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour9Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 10 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>525</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour10Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 11 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>756</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour11Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 12 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>983</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour12Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 13 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1212</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour13Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 14 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1440</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour14Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control>
+        <description>hour 15 Temperature</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1668</posX>
+        <posY>693</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>left</align>
+        <label>#WorldWeather.ForecastHour15Temperature</label>
+        <font>font14tc</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************     Wind Row 1      ************************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 0 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>36</posX>
+        <posY>465</posY>
+        <width>243</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour0WindSpeed (#WorldWeather.ForecastHour0WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 1 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>267</posX>
+        <posY>465</posY>
+        <width>243</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour1WindSpeed (#WorldWeather.ForecastHour1WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 2 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>495</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour2WindSpeed (#WorldWeather.ForecastHour2WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 3 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>723</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour3WindSpeed (#WorldWeather.ForecastHour3WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 4 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>954</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour4WindSpeed (#WorldWeather.ForecastHour4WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 5 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1180</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour5WindSpeed (#WorldWeather.ForecastHour5WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 6 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1407</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour6WindSpeed (#WorldWeather.ForecastHour6WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 7 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1635</posX>
+        <posY>465</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour7WindSpeed (#WorldWeather.ForecastHour7WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************     Wind Row 2      ************************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 8 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>36</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour8WindSpeed (#WorldWeather.ForecastHour8WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 9 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>267</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour9WindSpeed (#WorldWeather.ForecastHour9WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 10 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>495</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour10WindSpeed (#WorldWeather.ForecastHour10WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 11 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>723</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour11WindSpeed (#WorldWeather.ForecastHour11WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 12 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>954</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour12WindSpeed (#WorldWeather.ForecastHour12WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 13 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1180</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour13WindSpeed (#WorldWeather.ForecastHour13WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 14 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1407</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour14WindSpeed (#WorldWeather.ForecastHour14WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 15 wind</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1635</posX>
+        <posY>817</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <textcolor>khaki</textcolor>
+        <label>#WorldWeather.ForecastHour15WindSpeed (#WorldWeather.ForecastHour15WindDirection)</label>
+        <font>font11</font>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Atmosphere Row 1   ********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 0 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>37</posX>
+        <posY>502</posY>
+        <width>243</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour0Humidity - #WorldWeather.ForecastHour0Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 1 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>267</posX>
+        <posY>502</posY>
+        <width>243</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour1Humidity - #WorldWeather.ForecastHour1Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 2 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>496</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour2Humidity - #WorldWeather.ForecastHour2Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 3 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>726</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour3Humidity - #WorldWeather.ForecastHour3Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 4 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>954</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour4Humidity - #WorldWeather.ForecastHour4Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 5 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1182</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour5Humidity - #WorldWeather.ForecastHour5Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 6 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1410</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour6Humidity - #WorldWeather.ForecastHour6Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 7 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1636</posX>
+        <posY>502</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour7Humidity - #WorldWeather.ForecastHour7Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+      </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ********************************  Atmosphere Row 2   ********************************  -->
+    <!--     *******************************************************************************************  -->
+      <control Style="NoShadow">
+        <description>hour 8 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>37</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour8Humidity - #WorldWeather.ForecastHour8Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 9 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>267</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour9Humidity - #WorldWeather.ForecastHour9Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 10 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>496</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour10Humidity - #WorldWeather.ForecastHour10Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 11 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>726</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour11Humidity - #WorldWeather.ForecastHour11Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 12 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>954</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour12Humidity - #WorldWeather.ForecastHour12Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 13 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1182</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour13Humidity - #WorldWeather.ForecastHour13Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 14 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1410</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour14Humidity - #WorldWeather.ForecastHour14Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+      <control Style="NoShadow">
+        <description>hour 15 athmosphere</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1636</posX>
+        <posY>855</posY>
+        <width>247</width>
+        <height>30</height>
+        <align>center</align>
+        <label>#WorldWeather.ForecastHour15Humidity - #WorldWeather.ForecastHour15Pressure</label>
+        <font>font11</font>
+        <textcolor>khaki</textcolor>
+        <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+      </control>
+    <!-- **************************  Separator lines   ***************************-->
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>276</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>505</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>735</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>964</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1194</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1420</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1648</posX>
+      <posY>100</posY>
+      <height>900</height>
+      <width>4</width>
+      <texture>VSeparator.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-207</posX>
+      <posY>547</posY>
+      <width>2370</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+    </control>
+  </controls>
+</window>

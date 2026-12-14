@@ -1,0 +1,763 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <allowoverlay>no</allowoverlay>
+  <autohidetopbar>yes</autohidetopbar>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <controls>
+    <control>
+      <description>Images background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-150</posX>
+      <posY>-23</posY>
+      <width>2370</width>
+      <height>1080</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>panel2e.png</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>current weather icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>490</posX>
+      <posY>112</posY>
+      <width>82</width>
+      <height>82</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Condition Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>585</posX>
+      <posY>135</posY>
+      <width>780</width>
+      <label>#WorldWeather.TodayCondition, #WorldWeather.TodayTemperature</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1057</posX>
+      <posY>120</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1132</posX>
+      <posY>135</posY>
+      <width>780</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- *** Satellite Image *** -->
+    <control>
+      <description>Satellite image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>225</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather1</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Satellite Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>517</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather1Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Temperature Image *** -->
+    <control>
+      <description>Temperature image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>225</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather2</texture>
+      <align>center</align>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>517</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather2Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** UV Index Image *** -->
+    <control>
+      <description>UV Index image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>225</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather3</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>UV Index label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>517</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather3Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Wind Image *** -->
+    <control>
+      <description>Wind image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1140</posX>
+      <posY>225</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather4</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Wind label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1140</posX>
+      <posY>517</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather4Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Precipitation Image *** -->
+    <control>
+      <description>Precipitation image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>225</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather5</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Precipitation label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>517</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather5Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Humidity Image *** -->
+    <control>
+      <description>Humidity image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather6</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Humidity label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>892</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather6Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+        <!-- *** Sun Times Image *** -->
+    <control>
+      <description>Sun Times Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather7</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Sun Times Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>892</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather7Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Self Defined Image *** -->
+    <control>
+      <description>Self Defined Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather10</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>SelfDefined Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>892</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather10Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** World Image *** -->
+    <control>
+      <description>World Image background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1140</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <texture>black.png</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>World Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1140</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather0</texture>
+      <align>center</align>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>World Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1140</posX>
+      <posY>892</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather0Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+    <!-- *** Webcam Image *** -->
+    <control>
+      <description>Webcam Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>600</posY>
+      <width>352</width>
+      <height>270</height>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>#WorldWeather.ImageWeather9</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Webcam Image label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>892</posY>
+      <width>352</width>
+      <label>#WorldWeather.ImageWeather9Description</label>
+      <font>font11</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+    </control>
+
+    <!-- *** THUMBNAIL VIEW *** -->
+    <control>
+      <description>TV Frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>232</posX>
+      <posY>7</posY>
+      <width>1425</width>
+      <height>1027</height>
+      <texture>WWImages_background.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+    </control>
+    <control>
+      <description>Selected Item Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <width>1920</width>
+      <label>#WorldWeather.ImageSelectedLabel</label>
+      <align>center</align>
+      <font>font14</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <ondown>5</ondown>
+	    <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Black frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>577</posX>
+      <posY>180</posY>
+      <width>922</width>
+      <height>694</height>
+      <texture>video_poster_square_mask.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>577</posX>
+      <posY>180</posY>
+      <width>922</width>
+      <height>694</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#WorldWeather.ImageSelectedThumb</texture>
+      <align>center</align>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>current weather icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>120</posY>
+      <width>70</width>
+      <height>67</height>
+      <texture>#WorldWeather.TodayIconImage</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Condition Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>625</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.TodayCondition, #WorldWeather.TodayTemperature</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1027</posX>
+      <posY>127</posY>
+      <width>45</width>
+      <height>45</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Moonphase Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1087</posX>
+      <posY>136</posY>
+      <width>780</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>ffFFFFFF</textcolor>
+	    <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Glass frame</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>697</posX>
+      <posY>180</posY>
+      <width>805</width>
+      <height>694</height>
+      <texture>WW_Square_Glass.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+    </control>
+    
+    <!-- *** FILMSTRIP/COVERFLOW VIEWS *** -->
+    <control>
+      <description>Filmstrip/Coverflow Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>filmstrip_overlay2.png</texture>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#WorldWeather.View,Image)+[string.equals(#WorldWeather.ImageView,Filmstrip)|string.equals(#WorldWeather.ImageView,Coverflow)]</visible>
+    </control>
+    <control>
+      <description>Selected Item Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <width>1920</width>
+      <label>#WorldWeather.ImageSelectedLabel</label>
+      <align>center</align>
+      <font>font12tc</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <ondown>5</ondown>
+	    <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="Fade" time="300">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+				<!-- *** Thumbnail *** -->
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>390</posX>
+          <posY>180</posY>
+          <width>180</width>
+          <height>757</height>
+          <itemWidth>172</itemWidth>
+          <itemHeight>165</itemHeight>
+          <itemWidthBig>180</itemWidthBig>
+          <itemHeightBig>135</itemHeightBig>
+          <thumbWidthBig>177</thumbWidthBig>
+          <thumbHeightBig>130</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <textureWidthBig>178</textureWidthBig>
+          <textureHeightBig>132</textureHeightBig>
+          <textureMask>video_poster_square_mask.png</textureMask>
+          <frameNoFocus>-</frameNoFocus>
+          <frameFocus>thumbborder5.png</frameFocus>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>-</imageFolderFocus>
+          <keepaspectratio>no</keepaspectratio>
+          <spinPosX>465</spinPosX>
+          <spinPosY>855</spinPosY>
+          <spinWidth>30</spinWidth>
+          <spinHeight>24</spinHeight>
+          <font>font9</font>
+          <onup>215</onup>
+          <ondown>5</ondown>
+          <onleft>5</onleft>
+          <onright>5</onright>
+          <unfocusedAlpha>200</unfocusedAlpha>
+          <thumbZoom>no</thumbZoom>
+          <enableFocusZoom>yes</enableFocusZoom>
+          <zoomXPixels>3</zoomXPixels>
+          <zoomYPixels>3</zoomYPixels>
+          <hideUnfocusTexture>no</hideUnfocusTexture>
+          <textYOff>2250</textYOff>
+          <scrollbarHeight>400</scrollbarHeight>
+          <scrollbarbg>bar_vert.png</scrollbarbg>
+          <scrollbartop>mouse_left_horizontal.png</scrollbartop>
+          <scrollbarbottom>mouse_right_horizontal.png</scrollbarbottom>
+          <scrollbarXOff>-45</scrollbarXOff>
+          <scrollbarYOff>0</scrollbarYOff>
+          <showScrollbar>no</showScrollbar>
+          <scrollbarwidth>20</scrollbarwidth>
+          <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+        </control>
+    <!-- *** Image filmstrip *** -->
+      <control>
+        <description>Filmstrip view</description>
+        <type>filmstrip</type>
+        <id>50</id>
+        <scrollOffset>2</scrollOffset>
+        <posX>225</posX>
+        <posY>525</posY>
+        <width>1650</width>
+        <height>1080</height>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <itemWidth>300</itemWidth>
+        <itemHeight>252</itemHeight>
+        <textureWidth>280</textureWidth>
+        <textureHeight>195</textureHeight>
+        <thumbWidth>262</thumbWidth>
+        <thumbHeight>177</thumbHeight>
+        <thumbPosX>7</thumbPosX>
+        <thumbPosY>7</thumbPosY>
+        <keepaspectratio>no</keepaspectratio>
+        <imageFolder>music_filmstrip_frame.png</imageFolder>
+        <imageFolderFocus>music_filmstrip_frame.png</imageFolderFocus>
+        <frame>mayacdborder2.png</frame>
+        <frameFocus>mayacdborder2.png</frameFocus>
+        <textureMask>Picturethumbmask.png</textureMask>
+        <thumbs  flipY="true" diffuse="diffusemirrorwide.png"></thumbs>
+        <background>emtpy.png</background>
+        <InfoImage></InfoImage>
+        <showFrame>yes</showFrame>
+        <showFolder>no</showFolder>
+        <showBackGround>no</showBackGround>
+        <showInfoImage>no</showInfoImage>
+        <keepaspectratio>no</keepaspectratio>
+        <dimColor>eeffffff</dimColor>
+        <spinPosX>3960</spinPosX>
+        <scrollbarBackground>bar_hor.png</scrollbarBackground>
+        <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+        <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+        <scrollbarYOff>375</scrollbarYOff>
+        <showScrollbar>no</showScrollbar>
+        <thumbAnimation effect="zoom" start="100,100" end="230,230" time="70">focus</thumbAnimation>
+        <thumbAnimation effect="zoom" start="230,230" end="100,100" time="70">unfocus</thumbAnimation>
+        <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)</visible>
+      </control>
+    <!-- *** Image coverflow *** -->
+      <control>
+        <description>Coverflow view</description>
+        <type>coverflow</type>
+        <id>50</id>
+        <posX>0</posX>
+        <posY>150</posY>
+        <width>1920</width>
+        <height>1080</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>215</onup>
+        <ondown>2</ondown>
+        <selectedCard>0</selectedCard>
+        <cardWidth>900</cardWidth>
+        <cardHeight>675</cardHeight>
+        <angle>65</angle>
+        <sideShift>750</sideShift>
+        <sideGap>150</sideGap>
+        <sideDepth>1050</sideDepth>
+        <offsetY>0</offsetY>
+        <selectedOffsetY>0</selectedOffsetY>
+        <speed>8</speed>
+        <backgroundColor>000000FF</backgroundColor>
+        <backgroundHeight>150</backgroundHeight>
+        <backgroundWidth>2049</backgroundWidth>
+        <backgroundX>0</backgroundX>
+        <backgroundY>705</backgroundY>
+        <backgroundDiffuse>60000000</backgroundDiffuse>
+        <background></background>
+        <showBackground>no</showBackground>
+        <showFrame>no</showFrame>
+        <frame>Picturethumbframe.png</frame>
+        <frameFocus>Picturethumbframe.png</frameFocus>
+        <frameWidth>750</frameWidth>
+        <frameHeight>525</frameHeight>
+        <spinSpeed>8</spinSpeed>
+        <unfocusedAlpha>FF</unfocusedAlpha>
+        <folderPrefix></folderPrefix>
+        <folderSuffix></folderSuffix>
+        <font1>font12tc</font1>
+        <font2>font10</font2>
+        <label1>#WorldWeather.ImageSelectedLabel</label1>
+        <label2></label2>
+        <keepaspectratio>yes</keepaspectratio>
+        <textColor>FF1F1F1F</textColor>
+        <remoteColor>FFFF0000</remoteColor>
+        <playedColor>FFA0D0FF</playedColor>
+        <downloadColor>FF00FF00</downloadColor>
+        <selectedColor>FFFFFFFF</selectedColor>
+        <shadowDistance>1</shadowDistance>
+        <label1YOff>750</label1YOff>
+        <label2YOff>810</label2YOff>
+        <pageSize>100</pageSize>
+        <scrollbarBackground>CoverflowScrollbar.png</scrollbarBackground>
+        <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+        <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+        <scrollbarYOff>780</scrollbarYOff>
+        <showScrollbar>yes</showScrollbar>
+        <ondown>5</ondown>
+        <cards flipY="true" diffuse="diffusemirrorwide.png"></cards>
+        <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Coverflow)</visible>
+      </control>
+    </control>
+    </control>
+  </controls>
+</window>

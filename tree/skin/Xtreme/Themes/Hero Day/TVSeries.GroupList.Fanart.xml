@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+			
+		<control>
+			<description>Selected Category Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>60</posX>
+			<posY>605</posY>
+			<width>1350</width>
+			<label>#selecteditem #TVSeries.Translation.Series_Plural.Label</label>
+			<font>font16tc</font>
+      <textcolor>ff06729D</textcolor>
+			<shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-200</posX>
+      <posY>670</posY>
+      <width>2100</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+    </control>
+
+		<control>
+			<description>Shows in this Group</description>
+			<type>textboxscrollup</type>
+			<id>631</id>
+			<posX>60</posX>
+			<posY>672</posY>
+			<width>810</width>
+			<height>365</height>
+			<textcolor>ff1f1f1f</textcolor>
+			<font>font14</font>
+			<label>#TVSeries.Description</label>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1000</posX>
+      <posY>997</posY>
+      <width>940</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+    </control>
+
+	</controls>
+</window>

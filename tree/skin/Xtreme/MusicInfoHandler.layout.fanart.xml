@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>15</posX>
+      <posY>33</posY>
+      <width>370</width>
+      <height>34</height>
+      <label>#(iif(eq(#currentmodule,''),L(102001),#currentmodule))</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="0,0" end="0,-90" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-90" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+
+		<control>
+		  <description>Backdrop Overlay with Minimal Clock</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1920</width>
+		  <height>1080</height>
+		  <texture>TopRight_Overlay.png</texture>
+		  <visible>string.equals(#skin.topright.wclockType,Minimal Style)+string.equals(#skin.toprightWclock.show,True)</visible>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    <control>
+      <description>Music Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>225</posY>
+      <width>1922</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>CD Case</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>78</posX>
+      <posY>367</posY>
+      <width>532</width>
+      <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>player.hasmedia</visible>
+    </control>
+    <control>
+      <description>Selected Thumb Missing</description>
+      <type>image</type>
+      <posX>147</posX>
+      <posY>388</posY>
+      <width>438</width>
+      <height>429</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">missing_Coverart.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.hasthumb(500)+player.hasmedia</visible>
+    </control>
+    <control>
+      <description>Selected Thumb</description>
+      <type>image</type>
+      <id>500</id>
+      <posX>147</posX>
+      <posY>388</posY>
+      <width>438</width>
+      <height>429</height>
+      <align>center</align>
+      <keepaspectratio>no</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>player.hasmedia</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>78</posX>
+      <posY>367</posY>
+      <width>532</width>
+      <height>460</height>
+      <texture>CDcase2.png</texture>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>player.hasmedia</visible>
+    </control>
+
+    <control>
+      <description>CD Case</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>78</posX>
+      <posY>487</posY>
+      <width>532</width>
+      <height>460</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!player.hasmedia</visible>
+    </control>
+    <control>
+      <description>Selected Thumb Missing</description>
+      <type>image</type>
+      <posX>147</posX>
+      <posY>508</posY>
+      <width>438</width>
+      <height>429</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">missing_Coverart.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.hasthumb(501)+!player.hasmedia</visible>
+    </control>
+    <control>
+      <description>Selected Thumb</description>
+      <type>image</type>
+      <id>501</id>
+      <posX>147</posX>
+      <posY>508</posY>
+      <width>438</width>
+      <height>429</height>
+      <align>center</align>
+      <keepaspectratio>no</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">#selectedthumb</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!player.hasmedia</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>78</posX>
+      <posY>487</posY>
+      <width>532</width>
+      <height>460</height>
+      <texture>CDcase2.png</texture>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!player.hasmedia</visible>
+    </control>
+
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <posX>615</posX>
+      <posY>545</posY>
+      <width>1290</width>
+      <font>font14tc</font>
+      <label>#selecteditem</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#selectedindex / #itemcount</label>
+      <posX>1890</posX>
+      <posY>577</posY>
+      <font>font13</font>
+      <textcolor>ivory</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!string.equals(#selectedindex,)+!string.equals(#itemcount,)</visible>
+    </control>
+
+    <control>
+      <description>Items List</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>730</posX>
+          <posY>620</posY>
+          <height>460</height>
+          <width>1180</width>
+          <onleft>2</onleft>
+					<onright>99000</onright>
+          <onfocus>#(skin.setstring('#skin.NaviBack',50))</onfocus>
+          <scrollOffset>1</scrollOffset>
+          <explicitlyEnableScrollLabel>yes</explicitlyEnableScrollLabel>
+          <PinIconWidth>22</PinIconWidth>
+          <PinIconHeight>22</PinIconHeight>
+          <PinIconXOff>85</PinIconXOff>
+          <PinIconYOff>19</PinIconYOff>
+          <itemWidth>48</itemWidth>
+          <itemHeight>48</itemHeight>
+          <IconXOff>18</IconXOff>
+          <IconYOff>6</IconYOff>
+          <textXOff>37</textXOff>
+          <textYOff>0</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>0</textYOff2>
+          <font2>font10</font2>
+          <keepaspectratio>no</keepaspectratio>
+          <spinPosX>1790</spinPosX>
+          <spinPosY>1030</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffFFFFFF</spinColor>
+					<spinCanFocus>no</spinCanFocus>
+          <spinWidth>51</spinWidth>
+          <spinHeight>42</spinHeight>
+          <dimColor>ffffffff</dimColor>
+        </control>
+      </control>
+    </control>
+
+    </controls>
+</window>
