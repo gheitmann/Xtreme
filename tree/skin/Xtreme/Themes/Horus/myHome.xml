@@ -179,10 +179,10 @@
       <scrollTime>100</scrollTime>
       <scrollTimeMin>60</scrollTimeMin>
       <textureBackground>-</textureBackground>
-      <onright>200</onright>
-      <onleft>200</onleft>
-      <onup>200</onup>
-      <ondown>200</ondown>
+      <onright>210</onright>
+      <onleft>210</onleft>
+      <onup>210</onup>
+      <ondown>210</ondown>
       <hover/>
       <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(79999)</visible>
     </control>
@@ -261,7 +261,7 @@
       <width>960</width>
       <height>33</height>
       <texture>ExitMenu_Indicator.png</texture>
-      <visible>!Control.HasFocus(200)+!Control.HasFocus(16)+!Control.HasFocus(17)+!Control.HasFocus(18)+!Control.HasFocus(19)</visible>
+      <visible>!Control.HasFocus(210)+!Control.HasFocus(16)+!Control.HasFocus(17)+!Control.HasFocus(18)+!Control.HasFocus(19)</visible>
       <animation effect="slide" start="0,-600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
       <animation effect="slide" end="0,-600" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
 			<animation effect="slide" tween="circle" easing="out" time="250" start="0,-45" reversible="false">visible</animation>
@@ -270,7 +270,7 @@
 		<control>
 			<type>actiongroup</type>
 			<description>action menu</description>
-			<defaultcontrol>200</defaultcontrol>
+			<defaultcontrol>210</defaultcontrol>
 			<onexit>0</onexit>
 			<buttonX>890</buttonX>
 			<buttonY>0</buttonY>
@@ -296,7 +296,7 @@
         <height>160</height>
 				<texture>ExitMenu_backslide.png</texture>
 				<colordiffuse>d0ffffff</colordiffuse>
-        <visible>[Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]+!Control.HasFocus(50)</visible>
+        <visible>[Control.HasFocus(210)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]+!Control.HasFocus(50)</visible>
 			  <animation effect="slide" tween="circle" easing="out" time="250" start="0,-45" reversible="false">visible</animation>
 			  <animation effect="fade" time="250" start="75" reversible="false">visible</animation>
 			  <animation effect="slide" tween="circle" easing="out" time="250" end="0,-45" reversible="false">hidden</animation>
@@ -307,11 +307,11 @@
 			<control>
 				<description>group element</description>
 				<type>group</type>
-        <visible>[Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]</visible>
+        <visible>[Control.HasFocus(210)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]</visible>
 				<control>
 					<description>exit button</description>
 					<type>button</type>
-					<id>200</id>
+					<id>210</id>
 					<posX>675</posX>
 					<posY>27</posY>
 					<width>90</width>
@@ -323,7 +323,7 @@
 					<action>97</action>
 					<onleft>19</onleft>
 					<onright>16</onright>
-					<onup>200</onup>
+					<onup>210</onup>
 					<ondown>50</ondown>
           <animation effect="fade" time="400">WindowOpen</animation>
           <animation effect="fade" time="50">WindowClose</animation>
@@ -343,7 +343,7 @@
 					<label>1030</label>
 					<textXOff>4500</textXOff>
 					<action>99</action>
-					<onleft>200</onleft>
+					<onleft>210</onleft>
 					<onright>17</onright>
 					<onup>16</onup>
 					<ondown>50</ondown>
@@ -409,7 +409,7 @@
 					<textXOff>4500</textXOff>
           <hyperlink>4</hyperlink>
 					<onleft>18</onleft>
-					<onright>200</onright>
+					<onright>210</onright>
 					<onup>19</onup>
 					<ondown>50</ondown>
           <animation effect="fade" time="400">WindowOpen</animation>
@@ -433,7 +433,7 @@
       <animation effect="fade" start="200" end="100" time="50">WindowClose</animation>
       <animation effect="fade" start="30" end="100" time="400" reversible="false">Visible</animation>
       <animation effect="fade" start="100" end="0" time="400" reversible="false">Hidden</animation>
-      <visible>Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)</visible>
+      <visible>Control.HasFocus(210)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)</visible>
     </control>
     <control>
       <description>Exit Label</description>
@@ -446,7 +446,7 @@
       <align>center</align>
       <font>font24tc</font>
       <label>#(L(1057))</label>
-      <visible allowhiddenfocus="true">Control.HasFocus(200)</visible>
+      <visible allowhiddenfocus="true">Control.HasFocus(210)</visible>
       <animation effect="fade" time="50">WindowClose</animation>
       <animation effect="fade" time="250" delay="100">Visible</animation>
     </control>
@@ -512,7 +512,6 @@
     </control>
 
     <include condition="#(eq(#skin.smallAnaclock.show,'True'))">myHome.common.time.xml</include>
-    <include condition="#(eq(#skin.smallAnaclock.show,'True'))">myHome.common.time.eXtPack.xml</include>
     <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
     <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
     <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>

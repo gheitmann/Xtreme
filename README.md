@@ -8,8 +8,8 @@ fanart home layouts, themes and its own menu editor.
 
 | Item | Value |
 |---|---|
-| Version | 1.9.1 (port) |
-| Package | `Xtreme-1.9.1-MP139.mpe1`, 100.7 MB, 4,734 files |
+| Version | 1.9.2 (port) |
+| Package | `Xtreme-1.9.2-MP139.mpe1`, 100.7 MB, 4,734 files |
 | Resolution | 1920x1080 layout, all 3,219 images <= 1920x1080 |
 | Architecture | AnyCPU (one package for x86 and x64; one helper plugin is x86 only) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is Xtreme using theme Skin default`) |
@@ -29,6 +29,13 @@ fanart home layouts, themes and its own menu editor.
   - `common.time.eXtPack.xml` was included by 302 windows (only when the small
     analogue clock is switched on) and never existed: the dead includes are removed
     (302 lines in 302 files) - this was the `SKIN: Missing ...` error in the log.
+  - `myHome.common.time.eXtPack.xml` (also only provided by the separate eXtension
+    pack) was included by `myHome.xml`, `myHomePlugIns.xml` and the Hero Day / Horus
+    themes; the four dead includes are removed in 1.9.2.
+- **Home window (1.9.2):** the exit button in `myHome.xml` / `myHomePlugIns.xml`
+  used control id 200, which MediaPortal 1.39 binds to the home date label
+  (`GUIHomeBaseWindow.lblDate`). The button is renumbered to 210 in the root skin
+  and the Hero Day and Horus themes.
 - **Translations:** `SkinTranslations.dll` looks for `Translations\en.xml`; the
   package only shipped `en-US.xml`. `en.xml` is now provided.
 - **Packaging:** the eight bundled legacy installers (`MPInfoService`,
@@ -44,15 +51,15 @@ fanart home layouts, themes and its own menu editor.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Xtreme-1.9.1-MP139.mpe1`, then select *Xtreme* in the skin section.
+`Xtreme-1.9.2-MP139.mpe1`, then select *Xtreme* in the skin section.
 
 ## Verification
 
 | Check | Result |
 |---|---|
 | Static audit against 1.39 | 0 parse errors, 0 missing includes, 0 images > 1920 px, no undefined fonts |
-| x64 client | `Main: Skin is Xtreme using theme Skin default`, Basic Home complete, 0 `SKIN: Missing` lines |
-| x86 client | same result |
+| x64 client | `Main: Skin is Xtreme using theme Skin default`, Basic Home complete, 0 `SKIN: Missing` lines, 0 log errors |
+| x86 client | same result (baseline FilterChecker/SQLiteClient messages only) |
 | Known warnings | `musicOverlay.xml` missing control ids (plugin overlay), `waitcursor` font (other plugin) |
 
 Credits: Xtreme skin by **Gianni aka Marduk65**; 1.39 port, fixes and packaging by

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Builds the MediaPortalExtension.xml for the Xtreme 1.9.1 (MP 1.39) port."""
+"""Builds the MediaPortalExtension.xml for the Xtreme 1.9.2 (MP 1.39) port."""
 from __future__ import annotations
 
 import copy
@@ -15,7 +15,7 @@ ORIGINAL = os.path.join(ROOT, "_incoming", "Xtreme-1.9.mpe1")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("c41d7f83-2a5e-4b96-8e0f-5d3b1c9a7e62")
 SKIN_DEST = r"%Skin%\Xtreme"
-VERSION = (1, 9, 1, 0)
+VERSION = (1, 9, 2, 0)
 
 # Ordner unter tree/dest -> MPEI-Platzhalter
 MAP = {"Base": r"%Base%", "Config": r"%Config%", "Fonts": r"%Fonts%"}
@@ -74,7 +74,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("Xtreme 1.9.1 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("Xtreme 1.9.2 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -83,7 +83,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Xtreme 1.9.1 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Xtreme 1.9.2 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Gianni aka Marduk65; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Xtreme"
@@ -94,6 +94,11 @@ def main() -> None:
         "Xtreme - a modern 1920x1080 skin with themes, fanart home layouts and a dedicated "
         "menu editor. Unofficial MediaPortal 1.39 port (x86 and x64), original by Marduk65.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.9.2: myHome / myHomePlugIns fixes for MediaPortal 1.39: the exit button control "
+        "id 200 collided with the GUIHome lblDate field and is renumbered to 210 (root skin "
+        "and Hero Day / Horus themes); the four remaining dangling includes of "
+        "myHome.common.time.eXtPack.xml (a file only provided by the separate eXtension "
+        "pack) are removed. "
         "1.9.1: MediaPortal 1.39 port. The three font sizes the skin referenced but never "
         "defined (font28tc, font48, font52) are now part of fonts.xml. Missing include "
         "common.settings.xml taken from the 1.39 skins, the never-shipped xxp.nstd.xml added "
@@ -105,7 +110,7 @@ def main() -> None:
         "1.9: last upstream release by Marduk65.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-14T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-18T00:00:00"
     ET.SubElement(general, "Tags").text = "skin,xtreme,1920x1080,themes,mixedwork"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"
@@ -136,7 +141,8 @@ def main() -> None:
                 continue
             name = os.path.basename(local)
             item = ET.SubElement(file_items, "FileItem",
-                                 InstallType="CopyFile", SystemFile="false", Modified="true")
+                                 InstallType="CopyFile", SystemFile="false", Modified="true",
+                                 Condition="PlatformTarget_x86" if name.lower() == "xtrememenueditor.dll" else "None")
             ET.SubElement(item, "Param1")
             ET.SubElement(item, "UpdateOption").text = (
                 "NeverOverwrite" if name.lower() in ("skinsettings.xml", "xtreme.settings.xml")
