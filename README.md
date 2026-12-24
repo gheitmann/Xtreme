@@ -8,11 +8,23 @@ fanart home layouts, themes and its own menu editor.
 
 | Item | Value |
 |---|---|
-| Version | 1.9.2 (port) |
-| Package | `Xtreme-1.9.2-MP139.mpe1`, 100.7 MB, 4,734 files |
+| Version | 1.9.3 (port) |
+| Package | `Xtreme-1.9.3.0-MP139.mpe1`, 113,333,654 bytes, 5,152 files |
 | Resolution | 1920x1080 layout, all 3,219 images <= 1920x1080 |
 | Architecture | AnyCPU (one package for x86 and x64; one helper plugin is x86 only) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is Xtreme using theme Skin default`) |
+
+## Plugin layout ownership (1.9.3)
+
+The plugin layouts and media that plugin packages used to install under
+`%Skin%\Xtreme` are now part of the skin package: 418 missing payload files
+were taken from the plugin packages (no files invented). `movingpictures.xml`,
+`TVSeries.xml` and four mvCentral layouts (`DialogMvMultiSelect.xml`,
+`videoFullScreen.xml`, `videoOSD.xml`,
+`mvcentral.smartdj.selected.fanart.xml`) received the plugins' invisible
+compatibility stub controls. Four plugin packages still log missing control ids
+against Xtreme's own older layouts (MPEIPlugin, MyFilms, MyPrograms, ShowTimes)
+and keep their own layouts until the Xtreme layouts define those controls.
 
 ## What the port changes
 
@@ -51,7 +63,7 @@ fanart home layouts, themes and its own menu editor.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Xtreme-1.9.2-MP139.mpe1`, then select *Xtreme* in the skin section.
+`Xtreme-1.9.3.0-MP139.mpe1`, then select *Xtreme* in the skin section.
 
 ## Verification
 
@@ -61,6 +73,7 @@ MediaPortal Configuration -> Extensions -> **File -> Install package** ->
 | x64 client | `Main: Skin is Xtreme using theme Skin default`, Basic Home complete, 0 `SKIN: Missing` lines, 0 log errors |
 | x86 client | same result (baseline FilterChecker/SQLiteClient messages only) |
 | Known warnings | `musicOverlay.xml` missing control ids (plugin overlay), `waitcursor` font (other plugin) |
+| Plugin sweep (1.9.3) | Standalone install of the skin package into the portable x64 and x86 clients: 56/56 plugin windows open, 0 skin errors, 0 unresolved imports in runtime; 4 plugins log missing control ids from Xtreme's own older layouts (MPEIPlugin, MyFilms, MyPrograms, ShowTimes) |
 
 Credits: Xtreme skin by **Gianni aka Marduk65**; 1.39 port, fixes and packaging by
 gheitmann. MediaPortal is a trademark of its respective owners; not affiliated
