@@ -15,7 +15,7 @@ ORIGINAL = os.path.join(ROOT, "_incoming", "Xtreme-1.9.mpe1")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("c41d7f83-2a5e-4b96-8e0f-5d3b1c9a7e62")
 SKIN_DEST = r"%Skin%\Xtreme"
-VERSION = (1, 9, 3, 1)
+VERSION = (1, 9, 3, 2)
 
 # Ordner unter tree/dest -> MPEI-Platzhalter
 MAP = {"Base": r"%Base%", "Config": r"%Config%", "Fonts": r"%Fonts%"}
@@ -74,7 +74,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("Xtreme 1.9.3.1 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("Xtreme 1.9.3.2 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -83,7 +83,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Xtreme 1.9.3.1 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Xtreme 1.9.3.2 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Gianni aka Marduk65; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Xtreme"
@@ -94,7 +94,7 @@ def main() -> None:
         "Xtreme - a modern 1920x1080 skin with themes, fanart home layouts and a dedicated "
         "menu editor. Unofficial MediaPortal 1.39 port (x86 and x64), original by Marduk65.")
     ET.SubElement(general, "VersionDescription").text = (
-        "1.9.3.1: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
+        "1.9.3.2: myextensions2.xml and its Hero Day theme copy carry the invisible MPEIPlugin compatibility stub controls (10 Show Only Stable, 11 Show Only Compatible). 1.9.3.1: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
         "1.9.3: plugin layouts and media that plugin packages used to install under "
         "%Skin%\\Xtreme are now part of the skin package (418 files added); movingpictures.xml, "
         "TVSeries.xml and four mvCentral layouts received the plugins' compatibility stub controls. "
