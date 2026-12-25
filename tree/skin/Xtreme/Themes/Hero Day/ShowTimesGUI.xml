@@ -1,281 +1,291 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>7111992</id>
-  <defaultcontrol>2</defaultcontrol>
-  <allowoverlay>no</allowoverlay>
-  <define>#header.image:showtimes_logo.png</define>
-  <define>#header.label:#currentmodule</define>
-  <define>#header.hover:hover_showtimes.png</define>
-  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
   <controls>
-    <import>ShowTimesGUI.Dummies.xml</import>
     <control>
-      <description>background image</description>
+      <description>background</description>
       <type>image</type>
-      <id>1</id>
-      <width>1920</width>
-      <height>1083</height>
-      <texture>background5.jpg</texture>
-    </control>
-
-		<!--            :: Dummy Controls For Navigation Dock::             -->
-		<control>
-		  <description>Visibile when Showtimes is on Item1</description>
-		  <type>label</type>
-		  <id>101001</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item1.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item2</description>
-		  <type>label</type>
-		  <id>101002</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item2.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item3</description>
-		  <type>label</type>
-		  <id>101003</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item3.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item4</description>
-		  <type>label</type>
-		  <id>101004</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item4.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item5</description>
-		  <type>label</type>
-		  <id>101005</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item5.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item6</description>
-		  <type>label</type>
-		  <id>101006</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item6.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item7</description>
-		  <type>label</type>
-		  <id>101007</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item7.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item8</description>
-		  <type>label</type>
-		  <id>101008</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item8.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item9</description>
-		  <type>label</type>
-		  <id>101009</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item9.Hyperlink)),' ',''))</label>
-		</control>
-		<control>
-		  <description>Visibile when Showtimes is on Item10</description>
-		  <type>label</type>
-		  <id>101010</id>
-		  <posX>-75</posX>
-		  <posY>-75</posY>
-		  <width>0</width>
-      <label>#(iif(eq(7111992,cint(#skin.CustomMenu.Items.Item10.Hyperlink)),' ',''))</label>
-		</control>
-
-    <include condition="#(eq(#skin.layout,'Standard'))">ShowTimesGUI.layout.normal.xml</include>
-    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">ShowTimesGUI.layout.fanart.xml</include>
-    <include condition="#(eq(#skin.layout,'Simple and Clean'))">ShowTimesGUI.layout.simple.xml</include>
-
-    <include condition="#(eq(#skin.layout,'Standard'))">ShowTimesGUI.Details.xml</include>
-    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">ShowTimesGUI.Details.fanart.xml</include>
-    <include condition="#(eq(#skin.layout,'Simple and Clean'))">ShowTimesGUI.Details.simple.xml</include>
-
-    <include condition="#(eq(#skin.layout,'Standard'))">common.window.xml</include>
-    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">common.window.fanart.xml</include>
-    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.window.simple.xml</include>
-    <include condition="#(and(eq(#skin.layout,'Standard'),eq(#skin.hyde.topbar,'False')))">common.window.topbar.xml</include>
-    <include condition="#(and(eq(#skin.smallAnaclock.show,'True'),eq(#skin.layout,'Standard')))">common.time.xml</include>
-<include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),neq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Minimal Style'),eq(#skin.layout,'Simple and Clean')))">common.weather.topright.minimal2.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
-    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
-
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'10'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.10items.xml</include>
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'9'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.9items.xml</include>
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'8'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.8items.xml</include>
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'7'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.7items.xml</include>
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'6'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.6items.xml</include>
-    <include condition="#(and(eq(#skin.CustomMenu.Items.Count,'5'),eq(#skin.NaviDock.hyde,'False')))">NaviDock.5items.xml</include>
-
-    <control>
-      <description>Hidden Menu Indicator</description>
-      <type>image</type>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
-      <width>37</width>
+      <width>1920</width>
       <height>1080</height>
-      <texture>#Skin.ActionNoFocus.texture</texture>
-      <visible>control.isvisible(50)+!control.isvisible(24)</visible>
+      <texture>ShowTimes_background.png</texture>
     </control>
     <control>
-      <type>actiongroup</type>
-      <description>action menu</description>
-      <defaultcontrol>2</defaultcontrol>
-      <onexit>50</onexit>
-      <buttonX>0</buttonX>
-      <buttonY>-195</buttonY>
-      <buttonwidth>159</buttonwidth>
-      <buttonheight>1080</buttonheight>
+      <description>fanart</description>
+      <type>image</type>
+      <id>56</id>
+      <posX>0</posX>
+      <posY>110</posY>
+      <width>1920</width>
+      <height>970</height>
+      <texture></texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <colorDiffuse>40ffffff</colorDiffuse>
+    </control>
+    <control>
+      <description>content backdrop</description>
+      <type>image</type>
+      <id>57</id>
+      <posX>60</posX>
+      <posY>120</posY>
+      <width>1800</width>
+      <height>850</height>
+      <texture>ShowTimes_background.png</texture>
+      <colorDiffuse>a0000000</colorDiffuse>
+    </control>
+    <control>
+      <description>header</description>
+      <type>label</type>
+      <id>51</id>
+      <posX>80</posX>
+      <posY>26</posY>
+      <width>1760</width>
+      <height>50</height>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>ShowTimes</label>
+    </control>
+    <control>
+      <description>status</description>
+      <type>label</type>
+      <id>53</id>
+      <posX>80</posX>
+      <posY>78</posY>
+      <width>1100</width>
+      <height>30</height>
+      <font>font12</font>
+      <textcolor>ffd8963c</textcolor>
+      <align>left</align>
+      <label>#st_status</label>
+    </control>
+    <control>
+      <description>provider info</description>
+      <type>label</type>
+      <id>58</id>
+      <posX>1200</posX>
+      <posY>26</posY>
+      <width>640</width>
+      <height>30</height>
+      <font>font10</font>
+      <textcolor>ffd8963c</textcolor>
+      <align>right</align>
+      <label>#st_provider</label>
+    </control>
+    <control>
+      <description>api usage</description>
+      <type>label</type>
+      <id>59</id>
+      <posX>1200</posX>
+      <posY>78</posY>
+      <width>640</width>
+      <height>30</height>
+      <font>font10</font>
+      <textcolor>ffd8963c</textcolor>
+      <align>right</align>
+      <label>#st_api_usage</label>
+    </control>
+    <control>
+      <description>schedule list</description>
+      <type>listcontrol</type>
+      <id>50</id>
+      <posX>80</posX>
+      <posY>130</posY>
+      <width>860</width>
+      <height>760</height>
+      <font>font12</font>
+      <font2>font12</font2>
+      <enableScrollLabel>no</enableScrollLabel>
+      <textXOff>8</textXOff>
+      <textYOff>4</textYOff>
+      <textXOff2>680</textXOff2>
+      <textYOff2>18</textYOff2>
+      <textalign2>right</textalign2>
+      <itemWidth>48</itemWidth>
+      <itemHeight>60</itemHeight>
+      <textcolor>ffffffff</textcolor>
+      <textcolor2>ffd8963c</textcolor2>
+      <selectedColor>ffffffff</selectedColor>
+      <dimColor>80ffffff</dimColor>
+      <unfocusedAlpha>240</unfocusedAlpha>
+      <showScrollbar>yes</showScrollbar>
+      <scrollbarHeight>740</scrollbarHeight>
+      <scrollbarWidth>18</scrollbarWidth>
+      <onleft>3</onleft>
+      <onright>52</onright>
+    </control>
+    <control>
+      <description>poster</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>980</posX>
+      <posY>130</posY>
+      <width>280</width>
+      <height>420</height>
+      <texture></texture>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+    <control>
+      <description>details</description>
+      <type>textboxscrollup</type>
+      <id>52</id>
+      <posX>1300</posX>
+      <posY>130</posY>
+      <width>540</width>
+      <height>760</height>
+      <font>font12</font>
+      <textcolor>e0ffffff</textcolor>
+      <align>left</align>
+      <scrollStartDelaySec>3600</scrollStartDelaySec>
+    </control>
+    <control>
+      <description>refresh button</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>80</posX>
+      <posY>920</posY>
+      <width>220</width>
+      <height>46</height>
+      <label>#ShowTimes.Refresh</label>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>ffcccccc</textcolorNoFocus>
+      <onright>4</onright>
+    </control>
+    <control>
+      <description>previous cinema button</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>320</posX>
+      <posY>920</posY>
+      <width>260</width>
+      <height>46</height>
+      <label>#ShowTimes.PreviousCinema</label>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>ffcccccc</textcolorNoFocus>
+      <onleft>2</onleft>
+      <onright>4</onright>
+    </control>
+    <control>
+      <description>next cinema button</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>600</posX>
+      <posY>920</posY>
+      <width>260</width>
+      <height>46</height>
+      <label>#ShowTimes.NextCinema</label>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>ffcccccc</textcolorNoFocus>
+      <onleft>3</onleft>
+    </control>
+    <control>
+      <description>next update</description>
+      <type>label</type>
+      <id>54</id>
+      <posX>1220</posX>
+      <posY>920</posY>
+      <width>620</width>
+      <height>30</height>
+      <font>font12</font>
+      <textcolor>80ffffff</textcolor>
+      <align>right</align>
+      <label>#ShowTimes.NextUpdateLabel: #showtimes_nextupdate</label>
+    </control>
+    <control>
+      <description>legacy details placeholder</description>
+      <type>textboxscrollup</type>
+      <id>34</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>2</width>
+      <height>2</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy poster placeholder</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>2</width>
+      <height>2</height>
+      <texture>-</texture>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy showtimes placeholder</description>
+      <type>fadelabel</type>
+      <id>46</id>
+      <posX>-2000</posX>
+      <posY>0</posY>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy poster border</description>
+      <type>image</type>
+      <id>23</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <texture>-</texture>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy ShowTimes button</description>
+      <type>button</type>
+      <id>40</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
-      <width>412</width>
-      <height>1350</height>
-      <dimColor>00ffffff</dimColor>
-      <visible>!control.isvisible(24)</visible>
-      <control>
-        <type>image</type>
-        <posX>0</posX>
-        <posY>0</posY>
-        <width>540</width>
-        <height>1080</height>
-        <texture>Backslide3.png</texture>
-        <colorDiffuse>fffffffff</colorDiffuse>
-        <visible>!control.hasfocus(50)+control.isvisible(50)+!control.isvisible(24)</visible>
-				<animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
-        <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
-				<animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
-        <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
-      </control>
-        <control>
-          <description>button group</description>
-          <type>group</type>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
-          <posX>30</posX>
-          <posY>181</posY>
-          <layout>StackLayout(1, Vertical, true)</layout>
-          <visible>!control.hasfocus(50)+control.isvisible(50)+!control.isvisible(24)</visible>
-        <control>
-          <type>button</type>
-          <description>Change View</description>
-          <id>2</id>
-          <width>460</width>
-          <label>417</label>
-          <onup>215</onup>
-          <ondown>3</ondown>
-          <onleft>50</onleft>
-          <onright>50</onright>
-          <font>font14b</font>
-          <textcolorNoFocus>ff272727</textcolorNoFocus>
-          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
-          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
-          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
-        </control>
-        <control>
-          <type>button</type>
-          <description>Show Theaters</description>
-          <id>3</id>
-          <width>460</width>
-          <label>-</label>
-          <onup>2</onup>
-          <ondown>4</ondown>
-          <onleft>50</onleft>
-          <onright>50</onright>
-          <font>font14b</font>
-          <textcolorNoFocus>ff272727</textcolorNoFocus>
-          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
-          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
-          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
-        </control>
-        <control>
-          <type>button</type>
-          <description>Show BoxOffice</description>
-          <id>4</id>
-          <width>460</width>
-          <label>Box Office</label>
-          <onup>3</onup>
-          <ondown>2</ondown>
-          <onleft>50</onleft>
-          <onright>50</onright>
-          <font>font14b</font>
-          <textcolorNoFocus>ff272727</textcolorNoFocus>
-          <textureNoFocus>menu_list_nofocus2.png</textureNoFocus>
-          <animation effect="zoom" start="100,100" end="103,103" time="50">focus</animation>
-          <animation effect="zoom" start="103,103" end="100,100" time="0">unfocus</animation>
-        </control>
-      </control>
-        <control>
-         <description>MP Logo</description>
-          <id>0</id>
-          <type>image</type>
-          <posX>135</posX>
-          <posY>45</posY>
-          <width>225</width>
-          <height>225</height>
-          <texture>mplogo_xtreme.png</texture>
-          <keepaspectratio>yes</keepaspectratio>
-          <visible>!control.hasfocus(50)+control.isvisible(50)+!control.isvisible(24)</visible>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
-        </control>
-        <control>
-          <type>textbox</type>
-          <description>Next Refresh</description>
-          <id>0</id>
-          <posX>55</posX>
-          <posY>850</posY>
-          <width>400</width>
-          <onleft>50</onleft>
-          <font>font12</font>
-          <lineSpacing>0.65</lineSpacing>
-          <label>#showtimes_nextupdate</label>
-          <textcolor>ff1F1F1F</textcolor>
-          <visible>[control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)]+!control.isvisible(24)</visible>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">visible</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">hidden</animation>
-				  <animation effect="slide" time="100" start="-550,0" reversible="false">WindowOpen</animation>
-          <animation effect="slide" time="100" end="-550,0" reversible="false">WindowClose</animation>
-        </control>
+      <visible>no</visible>
     </control>
-    <include condition="#(eq(#skin.layout,'Standard'))">ShowTimesGUI.overlay.xml</include>
-    <include condition="#(eq(#skin.layout,'Fanart Oriented'))">ShowTimesGUI.overlay.fanart.xml</include>
-    <include condition="#(eq(#skin.layout,'Simple and Clean'))">common.overlays.simple.xml</include>
-</controls>
+    <control>
+      <description>legacy Play Trailer button</description>
+      <type>button</type>
+      <id>41</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy Next Movie button</description>
+      <type>button</type>
+      <id>42</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>legacy Previous Movie button</description>
+      <type>button</type>
+      <id>43</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+  </controls>
 </window>

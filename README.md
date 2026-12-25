@@ -81,3 +81,9 @@ MediaPortal Configuration -> Extensions -> **File -> Install package** ->
 Credits: Xtreme skin by **Gianni aka Marduk65**; 1.39 port, fixes and packaging by
 gheitmann. MediaPortal is a trademark of its respective owners; not affiliated
 with the MediaPortal team.
+
+## ShowTimes layout (1.9.3.3)
+
+The skin now owns the ShowTimes layout: `tree/skin/Xtreme/ShowTimesGUI.xml` and the Hero Day theme copy carries the per-skin layout ShowTimes 1.5.19 shipped, moved into the skin package. The older skin layout lacked the controls the plugin binds (listcontrol 50, headerLabel 51, detailsText 52, statusLabel 53, posterImage 55, fanartImage 56). ShowTimes 1.5.20 no longer ships skin files.
+
+Package 1.9.3.3 rebuilt with the new layout (same payload file set). P4 sweep after standalone install into both portable clients: ShowTimes window 7111992 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors (logs/sweep-showtimes-fix-x64.log, logs/sweep-showtimes-fix-x86.log).
