@@ -111,3 +111,13 @@ Package 1.9.3.6 rebuilt with the replaced layout member(s); bytes otherwise iden
 Round-2 plugin layout fixes for MediaPortal 1.39: `SleepControl.xml`, `SleepControl.xml`, `mvCentral.xml`, `mvCentral.xml`. Control types in the plugin-owned [SkinControl] layouts match the classes the plugins cast to, missing textures are shipped by the skin, SleepControl (window 3360) and HTPCInfoSummary carry the controls the plugins bind.
 
 Package 1.9.3.7 rebuilt with the replaced/added payload members; bytes otherwise identical to the previous package. Retested in both portable clients after the round-2 fixes; see mp-tools/final-verification for the per-case evidence.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (Xtreme, x64, 1920x1080):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Xtreme | Main window | ![Xtreme - Xtreme - Main window](docs/screenshots/x64-Xtreme-main-01.png) |
+| Xtreme | Interaction state | ![Xtreme - Xtreme - Interaction state](docs/screenshots/x64-Xtreme-interact-02.png) |
