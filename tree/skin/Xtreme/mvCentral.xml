@@ -277,7 +277,7 @@
           <description>Search Youtube.FM</description>
           <id>12</id>
           <width>470</width>
-          <type>button</type>
+          <type>progress</type>
           <label>#mvCentral.Translation.Search.Label Youtube.FM</label>
           <hyperlink>29050</hyperlink>
           <hyperlinkParameter>ARTISTVIDEOS:#mvCentral.ArtistName</hyperlinkParameter>
