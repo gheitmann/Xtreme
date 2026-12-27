@@ -121,3 +121,9 @@ Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification
 | --- | --- | --- |
 | Xtreme | Main window | ![Xtreme - Xtreme - Main window](docs/screenshots/x64-Xtreme-main-01.png) |
 | Xtreme | Interaction state | ![Xtreme - Xtreme - Interaction state](docs/screenshots/x64-Xtreme-interact-02.png) |
+
+## MailTip footer buttons (1.9.4.0)
+
+`MailTip.xml`: the five footer buttons (control ids 2, 3, 4, 5, 9) are wider so "Loeschen/Papierkorb", "Alle loeschen", "Anhaenge speichern" and "Synchronisieren" are no longer clipped.
+
+Package 1.9.4.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
