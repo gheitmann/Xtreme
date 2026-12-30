@@ -154,7 +154,7 @@
         <posY>0</posY>
         <width>540</width>
         <height>1080</height>
-        <texture>Backslide3.png</texture>
+        texturebackslide3.pngBackslide3.png
         <colordiffuse>ffffffff</colordiffuse>
         <visible>!control.hasfocus(10000)+!control.hasfocus(10001)+!control.hasfocus(10002)+!control.hasfocus(10003)+!control.hasfocus(10004)+!control.hasfocus(10099)</visible>
       </control>
