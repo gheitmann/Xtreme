@@ -313,7 +313,7 @@
 		<include condition="#(eq(#TVSeries.Artwork.Type,'SeriesFanart'))">TVSeries.ArtworkChooser.Panels.xml</include>
 		<include condition="#(eq(#TVSeries.Artwork.Type,'SeriesBanner'))">TVSeries.ArtworkChooser.Banners.xml</include>
 
-		<import>common.overlay.xml</import>
+		<import>common.overlays.xml</import>
 
   	<control>
   		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
