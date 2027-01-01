@@ -1,5 +1,13 @@
 # Xtreme for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/xtreme
+- Original author(s): Gianni aka Marduk65
+- Licence: No licence file in the original package; no licence is claimed. All rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Xtreme** skin (upstream 1.9.0.0 by *Gianni aka Marduk65*,
 1920x1080) to MediaPortal 1.39, x86 and x64. Xtreme is a dark blue/gold skin with
 fanart home layouts, themes and its own menu editor.
