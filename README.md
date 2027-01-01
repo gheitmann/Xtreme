@@ -16,8 +16,8 @@ fanart home layouts, themes and its own menu editor.
 
 | Item | Value |
 |---|---|
-| Version | 1.9.3.2 (port) |
-| Package | `Xtreme-1.9.3.2-MP139.mpe1`, 113,333,174 bytes, 5,152 files |
+| Version | 1.9.4.0 (port) |
+| Package | `Xtreme-1.9.4.0-MP139.mpe1`, 113,326,970 bytes, 5,152 files |
 | Resolution | 1920x1080 layout, all 3,219 images <= 1920x1080 |
 | Architecture | AnyCPU (one package for x86 and x64; one helper plugin is x86 only) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is Xtreme using theme Skin default`) |
